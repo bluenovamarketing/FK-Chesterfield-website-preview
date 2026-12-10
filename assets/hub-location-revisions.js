@@ -21,7 +21,7 @@
 
   const reviewProof = () => `<section class="section review-section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Customer reviews</div><h2 class="section-title">Plumbing service backed by local customer feedback.</h2></div><div class="review-summary" aria-label="Google rating summary"><strong>4.7</strong><span>271 Google reviews</span><small>Chesterfield headquarters profile</small></div></div><p class="lead">Read feedback connected to the same Chesterfield team that handles calls across Macomb, Oakland, and Wayne counties.</p><a class="btn btn-outline" href="${pageUrl('reviews')}">Read customer reviews</a></div></section>`;
 
-  const footer = () => `<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><div class="footer-logo-panel"><img src="assets/images/official-primary-horizontal-transparent.png" alt="Frost &amp; Kretsch Plumbing"></div><p>Frost &amp; Kretsch Plumbing</p><p>${business.address}</p><a class="footer-phone" href="${business.phoneHref}">${business.phoneDisplay}</a><a href="mailto:${business.email}">${business.email}</a></div><nav class="footer-col" aria-label="Footer services"><h3>Services</h3><a href="${pageUrl('services')}">All plumbing services</a><a href="${pageUrl('emergency')}">24-Hour emergency plumbing</a><a href="${pageUrl('drain-cleaning')}">Drain cleaning &amp; hydro jetting</a><a href="${pageUrl('sewer-camera')}">Sewer cleaning &amp; camera inspection</a><a href="${pageUrl('commercial')}">Commercial plumbing</a></nav><nav class="footer-col" aria-label="Footer company links"><h3>Company</h3><a href="${pageUrl('about')}">About</a><a href="${pageUrl('reviews')}">Reviews</a><a href="${pageUrl('service-areas')}">Service Area</a><a href="${pageUrl('financing-coupons')}">Financing &amp; Coupons</a><a href="${pageUrl('faq')}">FAQ</a><a href="${pageUrl('blog')}">Blog</a><a href="${pageUrl('contact')}">Contact</a></nav></div><div class="footer-legal"><span>© 2026 Frost &amp; Kretsch Plumbing</span><span class="footer-policy-links"><a href="${pageUrl('privacy')}">Privacy</a><a href="${pageUrl('terms')}">Terms &amp; Conditions</a></span><span>Designed by Blue Nova Marketing</span></div></div></footer>`;
+  footer = () => `<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><div class="footer-logo-panel"><img src="assets/images/official-primary-horizontal-transparent.png" alt="Frost &amp; Kretsch Plumbing"></div><p>Residential, commercial, sewer, drain, and 24/7 emergency plumbing service across Macomb, Oakland, and Wayne counties.</p><a class="footer-phone" href="${business.phoneHref}">${business.phoneDisplay}</a></div><nav class="footer-col" aria-label="Footer services"><h3>Services</h3><a href="${pageUrl('residential')}">Residential plumbing</a><a href="${pageUrl('commercial')}">Commercial plumbing</a><a href="${pageUrl('sewer-camera')}">Sewer &amp; drain</a><a href="${pageUrl('emergency')}">Emergency plumbing</a></nav><nav class="footer-col" aria-label="Footer company links"><h3>Company</h3><a href="${pageUrl('about')}">About</a><a href="${pageUrl('service-areas')}">Service areas</a><a href="${pageUrl('contact')}">Contact</a><a href="${pageUrl('architecture')}">Sitemap</a></nav></div><div class="footer-legal"><span>© 2026 Frost &amp; Kretsch Plumbing, Inc.</span><span class="footer-policy-links"><a href="${pageUrl('privacy')}">Privacy</a><a href="${pageUrl('terms')}">Terms &amp; Conditions</a></span><span>Designed by Blue Nova Marketing</span></div></div></footer>`;
 
   const urgentCallout = () => `<div class="callout"><strong>Call now for an urgent condition:</strong> active water release, sewage entering the property, burst piping, a failed sump system during rising water, or loss of essential plumbing. Avoid electrical hazards, contaminated water, and unsafe access while you wait.</div>`;
 
@@ -45,9 +45,9 @@
         ['Water Softener & Filtration', 'water-treatment'], ['Kitchen, Bath, Toilet & Fixture Plumbing', 'fixtures']
       ]],
       ['Service areas', [
-        ['Service Area Overview', 'service-areas'], ['Chesterfield Headquarters', 'chesterfield'], ['Warren', 'warren'],
+        ['Service Area Overview', 'service-areas'], ['Chesterfield', 'chesterfield'], ['Warren', 'warren'],
         ['Sterling Heights', 'sterling-heights'], ['Clinton Township', 'clinton-township'], ['St. Clair Shores', 'st-clair-shores'],
-        ['Troy', 'troy'], ['Rochester Hills', 'rochester-hills'], ['Southfield', 'southfield'], ['Grosse Pointe Coverage', 'grosse-pointe']
+        ['Troy', 'troy'], ['Rochester Hills', 'rochester-hills'], ['Southfield', 'southfield'], ['Grosse Pointe', 'grosse-pointe']
       ]],
       ['Website information', [
         ['Privacy Policy', 'privacy'], ['Terms & Conditions', 'terms'], ['Careers & Application', 'application']
@@ -136,4 +136,58 @@
 (function expandServiceAreaOverview(){
   const original=renderers['service-areas'];
   renderers['service-areas']=()=>original().replace('</main>',`<section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Service across the property</div><h2 class="section-title">Tell us what is affected—not only the closest city.</h2></div><p class="lead">The plumbing system, property type, access, and urgency help determine the right preparation for the visit.</p></div><div class="principle-grid"><article class="principle-card"><h3>Homes and condominiums</h3><p>Share whether the issue affects one fixture or several, whether the basement or utility area is finished, and whether an association controls shared piping, exterior access, or shutoffs.</p></article><article class="principle-card"><h3>Businesses and facilities</h3><p>Provide operating hours, the on-site contact, affected restrooms or equipment, access requirements, and any shutdown restrictions. Restaurants, offices, retail properties, and facilities can require different scheduling and drain-service planning.</p></article><article class="principle-card"><h3>Managed and multifamily properties</h3><p>Identify every affected unit or suite, common drains or risers, tenant-access needs, prior service history, and who can approve additional work if the technician finds a wider shared-system problem.</p></article></div><p class="lead" style="margin-top:28px">Frost &amp; Kretsch Plumbing provides emergency plumbing, drain cleaning, hydro jetting, sewer camera inspection, underground sewer repair, water-heater service, sump-pump work, leak detection, pipe repair, gas piping, water treatment, fixture plumbing, and commercial service. Call with the exact address so the Chesterfield team can confirm coverage and discuss the most useful next step.</p></div></section></main>`);
+}());
+
+(function cleanHubAndLocationBoilerplate(){
+  const slugs=['architecture','services','residential','commercial','service-areas','chesterfield','warren','sterling-heights','clinton-township','st-clair-shores','troy','rochester-hills','southfield','grosse-pointe'];
+  const boilerplateCard=/^(Chesterfield headquarters|Headquarters|Chesterfield dispatch base|Service base|Dispatched from Chesterfield|Need help choosing\??|Need help choosing a service\??|Urgent commercial condition\??)$/i;
+  const boilerplateParagraph=/does not represent a separate|no separate office or street address|handled from the headquarters|additional offices or street addresses|there is no Frost & Kretsch Plumbing office represented/i;
+
+  function cleanHtml(html){
+    html=html
+      .replace('Frost &amp; Kretsch Plumbing dispatches residential, commercial, drain, sewer, water-heater, and emergency service from its Chesterfield headquarters.','Frost &amp; Kretsch Plumbing provides residential, commercial, drain, sewer, water-heater, and emergency service throughout Macomb, Oakland, and Wayne counties.')
+      .replaceAll('from the Chesterfield headquarters','throughout Macomb, Oakland, and Wayne counties')
+      .replaceAll('The Chesterfield team will confirm whether the address and service can be accommodated.','The team will confirm whether the address and service can be accommodated.')
+      .replaceAll('Call with the exact address so the Chesterfield team can confirm coverage and discuss the most useful next step.','Call with the exact address so the team can confirm coverage and discuss the most useful next step.')
+      .replaceAll('Read feedback connected to the same Chesterfield team that handles calls across Macomb, Oakland, and Wayne counties.','Read feedback from plumbing customers across Macomb, Oakland, and Wayne counties.')
+      .replaceAll('Chesterfield headquarters profile','Google reviews');
+
+    const template=document.createElement('template');
+    template.innerHTML=html;
+
+    template.content.querySelectorAll('a[href^="mailto:"]').forEach(link=>link.remove());
+    template.content.querySelectorAll('.sidebar-card').forEach(card=>{
+      const heading=card.querySelector('h2,h3')?.textContent.trim()||'';
+      if(boilerplateCard.test(heading)||card.querySelector('.btn'))card.remove();
+    });
+    template.content.querySelectorAll('p').forEach(paragraph=>{
+      if(boilerplateParagraph.test(paragraph.textContent))paragraph.remove();
+    });
+    template.content.querySelectorAll('details').forEach(item=>{
+      if(/^Where is Frost & Kretsch Plumbing located\?/i.test(item.querySelector('summary')?.textContent.trim()||''))item.remove();
+    });
+    template.content.querySelectorAll('aside.sidebar').forEach(sidebar=>{
+      if(!sidebar.querySelector('.sidebar-card,iframe,.map-card'))sidebar.remove();
+    });
+    template.content.querySelectorAll('.content-grid').forEach(grid=>{
+      if(!grid.querySelector('aside.sidebar'))grid.classList.remove('content-grid');
+    });
+    template.content.querySelectorAll('.eyebrow').forEach(label=>{
+      const value=label.textContent.trim();
+      if(value==='One verified headquarters')label.textContent='Macomb • Oakland • Wayne';
+      if(value==='Chesterfield headquarters')label.textContent='Chesterfield plumbing';
+    });
+    template.content.querySelectorAll('h2').forEach(heading=>{
+      if(heading.textContent.trim()==='Every service-area call is handled from Chesterfield.')heading.textContent='Coverage planned around the property and the problem.';
+    });
+    template.content.querySelectorAll('p').forEach(paragraph=>{
+      if(paragraph.textContent.trim()===`The headquarters is at ${business.address}.`)paragraph.textContent='Frost & Kretsch Plumbing is based in Chesterfield.';
+    });
+    return template.innerHTML;
+  }
+
+  slugs.forEach(slug=>{
+    const render=renderers[slug];
+    if(render)renderers[slug]=()=>cleanHtml(render());
+  });
 }());
