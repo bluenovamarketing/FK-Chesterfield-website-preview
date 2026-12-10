@@ -1,5 +1,6 @@
 .review-widget-section{padding:18px 0 24px;background:#f4f6fb}
-.reviews-widget-wrap{display:grid;gap:24px;width:100%;margin:0;background:transparent}
+.reviews-widget-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;width:100%;margin:0;background:transparent}
+.reviews-widget-wrap:has(.lc_reviews_widget:only-child){grid-template-columns:1fr;max-width:900px;margin-inline:auto}
 .lc_reviews_widget{display:block;width:100%;min-width:100%;border:0;background:#fff}
 .ghl-form-section{padding:58px 0}
 .embed-section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.7fr);gap:38px;align-items:end;margin-bottom:26px}
@@ -14,6 +15,7 @@
 .map-card--embed .gbp-map-embed{position:absolute;inset:0;width:100%;height:100%;border:0}
 .compact-simple-hero{padding-block:62px}
 @media(max-width:850px){
+  .reviews-widget-wrap{grid-template-columns:1fr}
   .embed-section-head{grid-template-columns:1fr;gap:12px}
   .ghl-service-form{height:820px}
 }
