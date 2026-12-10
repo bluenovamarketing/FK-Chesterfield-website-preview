@@ -1,9 +1,10 @@
-function utilityCardGrid(items){
-  return `<div class="cards offering-grid">${items.map(([title,copy])=>`<article class="card"><div class="card-body"><h3>${esc(title)}</h3><p>${esc(copy)}</p></div></article>`).join('')}</div>`;
+function utilityCardGrid(items,extraClass=''){
+  const classes=['cards','offering-grid',extraClass].filter(Boolean).join(' ');
+  return `<div class="${classes}">${items.map(([title,copy])=>`<article class="card"><div class="card-body"><h3>${esc(title)}</h3><p>${esc(copy)}</p></div></article>`).join('')}</div>`;
 }
 
 function utilityFaqGroup(title,items){
-  return `<section class="section section-alt"><div class="wrap faq-wrap"><div><div class="eyebrow">${esc(title)}</div><h2 class="section-title">Helpful answers before you call.</h2></div><div class="faq-list">${items.map(([question,answer])=>`<details><summary>${esc(question)}</summary><p>${esc(answer)}</p></details>`).join('')}</div></div></section>`;
+  return `<section class="section section-alt faq-topic-section"><div class="wrap faq-wrap"><div><div class="eyebrow">Plumbing FAQ</div><h2 class="section-title">${esc(title)}</h2></div><div class="faq-list">${items.map(([question,answer])=>`<details><summary>${esc(question)}</summary><p>${esc(answer)}</p></details>`).join('')}</div></div></section>`;
 }
 
 function reviewsPageCustomer(){
@@ -134,3 +135,142 @@ Object.assign(pageMeta,{
   '404':['Page Not Found | Frost & Kretsch Plumbing','Find plumbing services, service coverage, FAQs, and contact information from Frost & Kretsch Plumbing.'],
   application:['Careers & Employment Interest | Frost & Kretsch Plumbing','Share general employment interest with Frost & Kretsch Plumbing in Chesterfield, Michigan.']
 });
+
+(function polishUtilityLayouts(){
+  const utilitySlugs=['financing-coupons','faq','blog','contact','404','application'];
+
+  utilitySlugs.forEach(slug=>{
+    const render=renderers[slug];
+    if(!render)return;
+    renderers[slug]=()=>{
+      const template=document.createElement('template');
+      template.innerHTML=render();
+
+      if(['financing-coupons','faq','blog','404'].includes(slug)){
+        template.content.querySelectorAll('.simple-hero .btn-outline').forEach(button=>{
+          button.classList.remove('btn-outline');
+          button.classList.add('btn-secondary');
+        });
+      }
+
+      if(slug==='faq'){
+        template.content.querySelectorAll('.faq-topic-section').forEach((section,index)=>{
+          if(index%2===1)section.classList.remove('section-alt');
+        });
+      }
+
+      if(slug==='blog'){
+        template.content.querySelectorAll('.offering-grid').forEach(grid=>grid.classList.add('balanced-six-grid'));
+      }
+
+      if(slug==='contact'){
+        template.content.querySelector('.contact-layout')?.classList.add('contact-page-layout');
+      }
+
+      if(slug==='application'){
+        template.content.querySelectorAll('a[href^="mailto:"]').forEach(link=>link.remove());
+        const layout=template.content.querySelector('#employment-interest .contact-layout');
+        const panel=template.content.querySelector('#employment-interest .contact-form-panel');
+        const form=template.content.querySelector('#employment-interest .contact-form');
+        layout?.classList.add('application-layout');
+        panel?.classList.add('application-form-panel');
+
+        if(form){
+          form.classList.add('application-form');
+          const children=[...form.children];
+          const contactGrid=children[0];
+          const areaLabel=children[1];
+          const experienceGrid=children[2];
+          const experienceLabel=children[3];
+          const eligibilityGrid=children[4];
+          const consent=children[5];
+          const submitButton=children[6];
+
+          const createGroup=title=>{
+            const fieldset=document.createElement('fieldset');
+            fieldset.className='application-fieldset';
+            const legend=document.createElement('legend');
+            legend.textContent=title;
+            fieldset.append(legend);
+            return fieldset;
+          };
+
+          const contactGroup=createGroup('Contact information');
+          contactGrid?.classList.add('application-contact-grid');
+          if(contactGrid)contactGroup.append(contactGrid);
+
+          const experienceGroup=createGroup('Experience and area of interest');
+          [areaLabel,experienceGrid,experienceLabel].forEach(node=>{if(node)experienceGroup.append(node);});
+
+          const eligibilityGroup=createGroup('Work eligibility');
+          [eligibilityGrid,consent].forEach(node=>{if(node)eligibilityGroup.append(node);});
+
+          [contactGroup,experienceGroup,eligibilityGroup].forEach(group=>form.insertBefore(group,submitButton||null));
+          const textarea=form.querySelector('textarea');
+          if(textarea)textarea.rows=4;
+        }
+      }
+
+      return template.innerHTML;
+    };
+  });
+}());
+
+(function polishAssignedContentPages(){
+  const slugs=['southfield','grosse-pointe','about','privacy','terms'];
+
+  slugs.forEach(slug=>{
+    const render=renderers[slug];
+    if(!render)return;
+    renderers[slug]=()=>{
+      const template=document.createElement('template');
+      template.innerHTML=render();
+
+      if(slug==='southfield'){
+        const heading=template.content.querySelector('.hero h1');
+        if(heading)heading.textContent='Plumbing service for Southfield homes and businesses.';
+      }
+
+      if(slug==='grosse-pointe'){
+        const eyebrow=template.content.querySelector('.hero .eyebrow');
+        const intro=template.content.querySelector('.hero-content>p');
+        if(eyebrow)eyebrow.textContent='Grosse Pointe service coverage';
+        if(intro)intro.textContent='Call with the property address and plumbing problem to confirm current service availability before scheduling.';
+        template.content.querySelector('.principle-grid')?.classList.add('principle-grid--two');
+        template.content.querySelectorAll('details').forEach(item=>{
+          const summary=item.querySelector('summary');
+          if(summary?.textContent.trim()==='Is this a Grosse Pointe office page?'){
+            summary.textContent='How is service for a Grosse Pointe property arranged?';
+            const answer=item.querySelector('p');
+            if(answer)answer.textContent='Call with the exact address and plumbing problem. The team will confirm current coverage and the appropriate next step before scheduling.';
+          }
+        });
+      }
+
+      if(slug==='about'){
+        template.content.querySelectorAll('.eyebrow').forEach(label=>{
+          if(label.textContent.trim()==='A working plumbing company—not a directory')label.textContent='People, equipment, and follow-through';
+        });
+        template.content.querySelectorAll('p').forEach(paragraph=>{
+          if(paragraph.textContent.includes('Location pages on this website describe service coverage')){
+            paragraph.textContent='Customers across Macomb, Oakland, and Wayne counties work with the same Frost & Kretsch Plumbing team and main phone number.';
+          }
+        });
+      }
+
+      if(slug==='privacy'||slug==='terms'){
+        const section=template.content.querySelector('main>.section');
+        const copy=section?.querySelector('.article-copy');
+        section?.classList.add('legal-section');
+        copy?.classList.add('legal-copy');
+        template.content.querySelectorAll('p').forEach(paragraph=>{
+          if(paragraph.textContent.includes(business.email)){
+            paragraph.innerHTML=`Frost &amp; Kretsch Plumbing<br>${business.address}<br>${business.phoneDisplay}`;
+          }
+        });
+      }
+
+      return template.innerHTML;
+    };
+  });
+}());

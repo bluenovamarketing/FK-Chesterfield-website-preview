@@ -4,15 +4,15 @@
   const mapUrl='https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5869.302012443156!2d-82.80931!3d42.647558000000004!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882519e5b9fdd91d%3A0x760daffb5e4f2cb0!2sFrost%20%26%20Kretsch%20Plumbing!5e0!3m2!1sen!2sus!4v1749573435742!5m2!1sen!2sus';
 
   function reviewWidgetMarkup(){
-    return `<div class="reviews-widget-wrap" aria-label="Recent Frost and Kretsch Plumbing Google reviews"><iframe class="lc_reviews_widget" src="${reviewWidgetUrl}" scrolling="no" title="Recent Frost and Kretsch Plumbing Google reviews" loading="lazy"></iframe></div>`;
+    return `<div class="reviews-widget-wrap" aria-label="Recent Frost and Kretsch Plumbing Google reviews"><iframe class="lc_reviews_widget" src="${reviewWidgetUrl}" scrolling="no" title="Recent Frost and Kretsch Plumbing Google reviews" loading="eager"></iframe></div>`;
   }
 
   function serviceFormMarkup(){
-    return `<div class="ghl-form-wrap"><iframe class="ghl-service-form" src="${serviceFormUrl}" id="inline-nVsMCOUhPkvo3rHpCYxf" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="FK Plumbing" data-height="728" data-layout-iframe-id="inline-nVsMCOUhPkvo3rHpCYxf" data-form-id="nVsMCOUhPkvo3rHpCYxf" title="Request plumbing service from Frost and Kretsch Plumbing" loading="lazy"></iframe></div>`;
+    return `<div class="ghl-form-wrap"><iframe class="ghl-service-form" src="${serviceFormUrl}" id="inline-nVsMCOUhPkvo3rHpCYxf" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="FK Plumbing" data-height="728" data-layout-iframe-id="inline-nVsMCOUhPkvo3rHpCYxf" data-form-id="nVsMCOUhPkvo3rHpCYxf" title="Request plumbing service from Frost and Kretsch Plumbing" loading="eager"></iframe></div>`;
   }
 
   function mapMarkup(){
-    return `<iframe class="gbp-map-embed" src="${mapUrl}" title="Frost and Kretsch Plumbing at 47212 Jefferson Ave in Chesterfield, Michigan" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+    return `<iframe class="gbp-map-embed" src="${mapUrl}" title="Frost and Kretsch Plumbing at 47212 Jefferson Ave in Chesterfield, Michigan" loading="eager" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>`;
   }
 
   reviewsSection=function ghlReviewWidgetSection(){

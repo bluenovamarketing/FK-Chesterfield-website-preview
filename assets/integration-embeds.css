@@ -1,7 +1,6 @@
 .review-widget-section{padding:18px 0 24px;background:#f4f6fb}
-.reviews-widget-wrap{display:block;width:100%;margin:0;background:#fff}
+.reviews-widget-wrap{display:block;width:min(100%,1040px);min-height:370px;margin:0 auto;overflow:hidden;background:#fff}
 .lc_reviews_widget{display:block;width:100%;min-width:100%;border:0;background:#fff}
-.lc_reviews_widget+.lc_reviews_widget{border-top:1px solid var(--line)}
 .ghl-form-section{padding:58px 0}
 .embed-section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.7fr);gap:38px;align-items:end;margin-bottom:26px}
 .embed-section-head h2{font-size:clamp(2.5rem,4.5vw,4.2rem);margin:6px 0 0}
@@ -17,4 +16,5 @@
 @media(max-width:850px){
   .embed-section-head{grid-template-columns:1fr;gap:12px}
   .ghl-service-form{height:820px}
+  .reviews-widget-wrap{min-height:590px}
 }

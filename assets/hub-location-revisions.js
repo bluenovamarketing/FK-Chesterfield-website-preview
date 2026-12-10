@@ -133,6 +133,83 @@
   });
 }());
 
+(function finalizePages13Through23(){
+  const serviceData=window.FKServiceRevisionData||{};
+  if(serviceData['gas-line']){
+    Object.assign(serviceData['gas-line'],{
+      heroPosition:'center 56%',
+      decisionImage:'images/team-crew-vans-wide-v16.jpg'
+    });
+  }
+  if(serviceData['water-treatment']){
+    Object.assign(serviceData['water-treatment'],{
+      hero:'images/tech-patrick-van-v16.jpg',
+      heroPosition:'center 46%',
+      supportImage:'images/softener-service.jpg'
+    });
+  }
+
+  const cityHeroUpdates={
+    warren:['images/dsc09538.webp','center 48%'],
+    'sterling-heights':['images/team-office-staff-wide-v5.jpg','center 44%'],
+    'clinton-township':['images/tech-andrew-vans-v16.jpg','center 52%'],
+    'st-clair-shores':['images/team-six-techs-v16.jpg','center 56%'],
+    troy:['images/team-full-v4.jpg','center 48%'],
+    'rochester-hills':['images/team-gray-two-rows-v16.jpg','center 52%']
+  };
+  Object.entries(cityHeroUpdates).forEach(([slug,[hero,position]])=>{
+    if(!locationPages[slug])return;
+    locationPages[slug].hero=hero;
+    locationPages[slug].position=position;
+  });
+  if(locationPages['clinton-township']){
+    locationPages['clinton-township'].local=locationPages['clinton-township'].local.replace('George George Memorial Park',"the township's memorial park");
+  }
+
+  ['gas-line','water-treatment','fixtures'].forEach(slug=>{
+    const render=renderers[slug];
+    if(!render)return;
+    renderers[slug]=()=>{
+      const template=document.createElement('template');
+      template.innerHTML=render();
+      template.content.querySelector('.hero')?.classList.add('service-qa-hero',`service-qa-hero--${slug}`);
+      return template.innerHTML;
+    };
+  });
+
+  const locationSlugs=['chesterfield','warren','sterling-heights','clinton-township','st-clair-shores','troy','rochester-hills'];
+  locationSlugs.forEach(slug=>{
+    const render=renderers[slug];
+    if(!render)return;
+    renderers[slug]=()=>{
+      const template=document.createElement('template');
+      template.innerHTML=render();
+      const hero=template.content.querySelector('.hero');
+      hero?.classList.add('location-qa-hero');
+      if(slug==='chesterfield'&&hero){
+        hero.style.setProperty('--hero',"url('images/team-street-line-v16.jpg')");
+        hero.style.setProperty('--hero-position','center 62%');
+      }
+      return template.innerHTML;
+    };
+  });
+
+  const serviceAreasRender=renderers['service-areas'];
+  if(serviceAreasRender){
+    renderers['service-areas']=()=>{
+      const template=document.createElement('template');
+      template.innerHTML=serviceAreasRender();
+      const main=template.content.querySelector('main');
+      const hero=main?.querySelector('.hero');
+      hero?.classList.add('service-area-qa-hero');
+      const finalInformationSection=[...(main?.querySelectorAll(':scope > .section')||[])].find(section=>section.textContent.includes('Tell us what is affected'));
+      const finalCta=main?.querySelector(':scope > .cta');
+      if(finalInformationSection&&finalCta)main.insertBefore(finalInformationSection,finalCta);
+      return template.innerHTML;
+    };
+  }
+}());
+
 (function expandServiceAreaOverview(){
   const original=renderers['service-areas'];
   renderers['service-areas']=()=>original().replace('</main>',`<section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Service across the property</div><h2 class="section-title">Tell us what is affected—not only the closest city.</h2></div><p class="lead">The plumbing system, property type, access, and urgency help determine the right preparation for the visit.</p></div><div class="principle-grid"><article class="principle-card"><h3>Homes and condominiums</h3><p>Share whether the issue affects one fixture or several, whether the basement or utility area is finished, and whether an association controls shared piping, exterior access, or shutoffs.</p></article><article class="principle-card"><h3>Businesses and facilities</h3><p>Provide operating hours, the on-site contact, affected restrooms or equipment, access requirements, and any shutdown restrictions. Restaurants, offices, retail properties, and facilities can require different scheduling and drain-service planning.</p></article><article class="principle-card"><h3>Managed and multifamily properties</h3><p>Identify every affected unit or suite, common drains or risers, tenant-access needs, prior service history, and who can approve additional work if the technician finds a wider shared-system problem.</p></article></div><p class="lead" style="margin-top:28px">Frost &amp; Kretsch Plumbing provides emergency plumbing, drain cleaning, hydro jetting, sewer camera inspection, underground sewer repair, water-heater service, sump-pump work, leak detection, pipe repair, gas piping, water treatment, fixture plumbing, and commercial service. Call with the exact address so the Chesterfield team can confirm coverage and discuss the most useful next step.</p></div></section></main>`);
@@ -190,4 +267,18 @@
     const render=renderers[slug];
     if(render)renderers[slug]=()=>cleanHtml(render());
   });
+}());
+
+(function placeServiceAreaDetailsBeforeFinalCta(){
+  const render=renderers['service-areas'];
+  if(!render)return;
+  renderers['service-areas']=()=>{
+    const template=document.createElement('template');
+    template.innerHTML=render();
+    const main=template.content.querySelector('main');
+    const details=[...(main?.querySelectorAll(':scope > .section')||[])].find(section=>section.textContent.includes('Tell us what is affected'));
+    const cta=main?.querySelector(':scope > .cta');
+    if(details&&cta)main.insertBefore(details,cta);
+    return template.innerHTML;
+  };
 }());

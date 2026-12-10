@@ -3,7 +3,8 @@ window.FKServiceRevisionData = window.FKServiceRevisionData || {};
 window.FKServiceRevisionData['water-heater'] = {
   hero: 'images/water-heater-uniform-v5.png',
   heroPosition: 'center 45%',
-  supportImage: 'images/water-heater-service.jpg',
+  supportImage: 'images/dsc09358.webp',
+  decisionImage: 'images/tech-andrew-vans-v16.jpg',
   eyebrow: 'Tank and tankless water heater service',
   h1: 'Get dependable hot water back—with a repair or replacement plan that fits the property.',
   lead: 'Frost & Kretsch Plumbing diagnoses, repairs, replaces, and installs tank and tankless water heaters for homes and businesses throughout Macomb, Oakland, and Wayne counties.',
@@ -78,7 +79,8 @@ window.FKServiceRevisionData['water-heater'] = {
 window.FKServiceRevisionData['sump-pump'] = {
   hero: 'images/sump-uniform-v3.png',
   heroPosition: 'center 48%',
-  supportImage: 'images/sump-service.jpg',
+  supportImage: 'images/dsc09538.webp',
+  decisionImage: 'images/team-six-techs-v16.jpg',
   eyebrow: 'Sump pumps and backup protection',
   h1: 'Keep the sump system ready before the water starts rising.',
   lead: 'Pump testing, repair, replacement, alarms, discharge corrections, and backup planning for basements and lower levels throughout Macomb, Oakland, and Wayne counties.',
@@ -151,7 +153,8 @@ window.FKServiceRevisionData['sump-pump'] = {
 window.FKServiceRevisionData['leak-pipe'] = {
   hero: 'images/leak-detection-v5.png',
   heroPosition: 'center 48%',
-  supportImage: 'images/leak-service.jpg',
+  supportImage: 'images/leak-shutoff-v4.jpg',
+  decisionImage: 'images/dsc09367.webp',
   eyebrow: 'Leak detection and pipe repair',
   h1: 'Find the source of hidden water and repair the pipe that failed.',
   lead: 'Careful leak investigation and pipe repair for water appearing in walls, ceilings, floors, cabinets, utility areas, and below concrete slabs.',
