@@ -2,6 +2,7 @@ window.FKServiceRevisionData = window.FKServiceRevisionData || {};
 
 window.FKServiceRevisionData.emergency = {
   hero: 'images/emergency-van-wrap-v16.jpg',
+  supportImage: 'images/emergency-service.jpg',
   eyebrow: '24/7 emergency plumbing',
   h1: 'Emergency plumbing when water, sewage, or a critical fixture cannot wait.',
   lead: 'Active leaks, burst pipes, sewage backups, failed sump pumps, and sudden loss of essential plumbing can become more expensive by the hour. Call Frost & Kretsch Plumbing any time for practical guidance and an emergency service response from the Chesterfield team.',
@@ -86,6 +87,7 @@ window.FKServiceRevisionData.emergency = {
 
 window.FKServiceRevisionData['drain-cleaning'] = {
   hero: 'images/zdpK0a1s.webp',
+  supportImage: 'images/sewer-service.jpg',
   eyebrow: 'Drain cleaning, cabling, and hydro jetting',
   h1: 'Clear the blockage—and find out why it happened.',
   lead: 'Frost & Kretsch Plumbing clears kitchen, bathroom, laundry, floor, commercial, and main-line stoppages. The cleaning method is selected around the affected line, the type of buildup, safe access, and the condition of the pipe.',

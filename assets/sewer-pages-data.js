@@ -2,6 +2,7 @@ window.FKServiceRevisionData = window.FKServiceRevisionData || {};
 
 window.FKServiceRevisionData['sewer-camera'] = {
   hero: 'images/sewer-hydro-jetting-hero-v1.png',
+  supportImage: 'images/sewer-service.jpg',
   eyebrow: 'Sewer cleaning and camera inspection',
   h1: 'Find the cause of recurring sewer backups.',
   lead: 'When the same drain or sewer problem keeps coming back, clearing the blockage is only the first step. Frost & Kretsch Plumbing can restore flow, inspect accessible sewer piping, and explain whether the line needs further cleaning, monitoring, or repair.',
@@ -78,6 +79,7 @@ window.FKServiceRevisionData['sewer-camera'] = {
 
 window.FKServiceRevisionData['sewer-line'] = {
   hero: 'images/excavation-uniform-v3.png',
+  supportImage: 'images/excavation-service.jpg',
   eyebrow: 'Sewer repair and replacement',
   h1: 'Repair the failed section—or replace the line when the condition calls for it.',
   lead: 'Frost & Kretsch Plumbing connects camera findings, line location, pipe condition, and property access to a practical sewer repair plan. The goal is to fix the documented failure with the least disruptive method that can provide a durable result.',

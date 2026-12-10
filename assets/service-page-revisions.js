@@ -33,19 +33,26 @@
     return `<ul class="checklist">${(items||[]).map(item=>`<li>${esc(item)}</li>`).join('')}</ul>`;
   }
 
-  function cards(items,className='offering-grid'){
-    return `<div class="cards ${className}">${(items||[]).map((item,index)=>{
+  function serviceOptions(items){
+    return `<div class="service-option-accordion">${(items||[]).map((item,index)=>{
       const title=Array.isArray(item)?item[0]:item.title;
       const copy=Array.isArray(item)?item[1]:item.copy;
-      return `<article class="card"><div class="card-body"><div class="service-icon">${String(index+1).padStart(2,'0')}</div><h3>${esc(title)}</h3><p>${esc(copy)}</p></div></article>`;
+      return `<details${index===0?' open':''}><summary><span>${String(index+1).padStart(2,'0')}</span>${esc(title)}</summary><p>${esc(copy)}</p></details>`;
     }).join('')}</div>`;
+  }
+
+  function conciseProcessCopy(value){
+    const text=String(value||'').trim();
+    const sentences=text.match(/[^.!?]+[.!?]+/g)||[text];
+    const first=(sentences[0]||text).trim();
+    return first.split(/\s+/).length<18&&sentences[1]?`${first} ${sentences[1].trim()}`:first;
   }
 
   function steps(items){
     return `<div class="process">${(items||[]).map(item=>{
       const title=Array.isArray(item)?item[0]:item.title;
       const copy=Array.isArray(item)?item[1]:item.copy;
-      return `<div class="step"><h3>${esc(title)}</h3><p>${esc(copy)}</p></div>`;
+      return `<div class="step"><h3>${esc(title)}</h3><p>${esc(conciseProcessCopy(copy))}</p></div>`;
     }).join('')}</div>`;
   }
 
@@ -60,17 +67,18 @@
     const propertyTitle=data.propertyTitle||'Service for homes, businesses, and managed properties.';
     const preparationItems=data.preparation||data.questions||[];
     const related=data.related||data.relatedSlugs||[];
-    const rawPropertyCopy=Array.isArray(data.propertyTypes)?data.propertyTypes.join(' '):(data.propertyTypes||'Frost & Kretsch Plumbing serves residential, commercial, and managed properties across Macomb, Oakland, and Wayne counties.');
+    const rawPropertyCopy=Array.isArray(data.propertyTypes)?data.propertyTypes.map(item=>Array.isArray(item)?`${item[0]}: ${item[1]}`:item).join(' '):(data.propertyTypes||'Frost & Kretsch Plumbing serves residential, commercial, and managed properties across Macomb, Oakland, and Wayne counties.');
     const propertyCopy=rawPropertyCopy.replace(/ Every call is handled from the Frost & Kretsch Plumbing headquarters at 47212 Jefferson Ave, Chesterfield, MI 48047; service-area pages are not separate offices\./,' Service is coordinated through the Frost & Kretsch Plumbing headquarters in Chesterfield.');
     const supportImage=(data.supportImage||'team-crew-vans-wide-v16.jpg').replace(/^images\//,'');
+    const decisionImage=(data.decisionImage||'team-crew-van-close-v16.jpg').replace(/^images\//,'');
     return `${header()}<main id="main">
       <section class="hero" style="--hero:url('${data.hero}');--hero-position:${data.heroPosition||'center 48%'}"><div class="wrap"><div class="hero-content"><div class="eyebrow">${esc(data.eyebrow)}</div><h1>${esc(data.h1)}</h1><p>${esc(data.lead)}</p><div class="hero-actions"><a class="btn btn-primary phone-cta" href="${business.phoneHref}">Call ${business.phoneDisplay}</a><a class="btn btn-secondary" href="${pageUrl('contact')}">Request service</a></div></div></div></section>
       ${trustBar()}
-      <section class="section"><div class="wrap content-grid"><article class="article-copy"><div class="eyebrow">Start with the complete problem</div><h2>${esc(data.introTitle)}</h2>${paragraphList(data.paragraphs)}<div class="callout"><strong>Call promptly:</strong> ${esc(callout)}</div></article><aside class="sidebar"><div class="sidebar-card"><h3>Signs it is time to call</h3>${bulletList(data.warningSigns)}</div><div class="sidebar-card"><h3>Related plumbing services</h3>${relatedLinks(related)}</div></aside></div></section>
-      <section class="section section-alt"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Service options</div><h2 class="section-title">What the work may involve.</h2></div><p class="lead">The technician matches the equipment and repair plan to the property, the accessible system, and what the inspection confirms.</p></div>${cards(data.serviceOptions)}</div></section>
+      <section class="section"><div class="wrap service-intro-layout"><article class="article-copy"><div class="eyebrow">Start with the complete problem</div><h2>${esc(data.introTitle)}</h2>${paragraphList(data.paragraphs)}<div class="callout"><strong>Call promptly:</strong> ${esc(callout)}</div></article><aside class="service-alert-panel"><h3>Signs it is time to call</h3>${bulletList(data.warningSigns)}<div class="service-related-links"><h3>Related plumbing services</h3>${relatedLinks(related)}</div></aside></div></section>
+      <section class="section section-alt"><div class="wrap service-options-layout"><figure class="service-options-visual"><img src="assets/images/${supportImage}" alt="Frost and Kretsch Plumbing service"></figure><div class="service-options-copy"><div class="eyebrow">Service options</div><h2>What the work may involve.</h2><p class="lead">The technician matches the equipment and repair plan to the property, the accessible system, and what the inspection confirms.</p>${serviceOptions(data.serviceOptions)}</div></div></section>
       <section class="section section-dark"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What to expect</div><h2 class="section-title">A clear process from symptoms to next steps.</h2></div><p class="lead">You should understand what was checked, what was found, and why the proposed work fits the condition.</p></div>${steps(data.process)}</div></section>
-      <section class="section"><div class="wrap split"><div class="split-copy"><div class="eyebrow">Making the right decision</div><h2>${esc(decisionTitle)}</h2>${paragraphList(data.decisionParagraphs)}${data.decisionBullets?.length?bulletList(data.decisionBullets):''}</div><div class="split-media"><img src="assets/images/${supportImage}" alt="Frost and Kretsch Plumbing service"></div></div></section>
-      <section class="section section-alt"><div class="wrap content-grid"><article class="article-copy"><div class="eyebrow">Prepare for the visit</div><h2>${esc(preparationTitle)}</h2>${data.preparationIntro?`<p>${esc(data.preparationIntro)}</p>`:''}${bulletList(preparationItems)}</article><aside class="sidebar"><div class="sidebar-card"><h3>${esc(propertyTitle)}</h3><p>${esc(propertyCopy)}</p></div><div class="sidebar-card"><h3>Chesterfield headquarters</h3><p>Frost &amp; Kretsch Plumbing<br>${business.address}</p><a href="${business.phoneHref}">${business.phoneDisplay}</a><a href="mailto:${business.email}">${business.email}</a></div></aside></div></section>
+      <section class="section"><div class="wrap split"><div class="split-copy"><div class="eyebrow">Making the right decision</div><h2>${esc(decisionTitle)}</h2>${paragraphList(data.decisionParagraphs)}${data.decisionBullets?.length?bulletList(data.decisionBullets):''}</div><div class="split-media"><img src="assets/images/${decisionImage}" alt="Frost and Kretsch Plumbing technician and service vehicle"></div></div></section>
+      <section class="section section-alt"><div class="wrap service-prep-layout"><article class="article-copy"><div class="eyebrow">Prepare for the visit</div><h2>${esc(preparationTitle)}</h2>${data.preparationIntro?`<p>${esc(data.preparationIntro)}</p>`:''}${bulletList(preparationItems)}</article><aside class="service-contact-panel"><div class="eyebrow">Service base</div><h3>Chesterfield headquarters</h3><p>${esc(propertyCopy)}</p><address>Frost &amp; Kretsch Plumbing<br>${business.address}</address><a class="service-contact-phone" href="${business.phoneHref}">${business.phoneDisplay}</a><a href="mailto:${business.email}">${business.email}</a></aside></div></section>
       ${faq(data.faqs||[])}
       ${reviewsSection()}
       ${requestFormSection()}
@@ -109,16 +117,16 @@
   renderReviewHubV4=function renderClientReviewHub(){
     originalReviewHub();
     const revisions={
-      emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.3'],
-      'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.3'],
-      'sewer-camera':['Sewer Cleaning & Camera Inspection','A customer-focused explanation of sewer cleaning, useful camera inspection, and evidence-based next steps.','v1.3'],
-      'sewer-line':['Sewer Line Repair & Replacement','Clear comparisons of spot repair, trenchless work, excavation, replacement, and site planning.','v1.3'],
-      'water-heater':['Water Heater Service','Detailed tank and tankless diagnosis, repair, replacement, sizing, installation, and maintenance guidance.','v1.4'],
-      'sump-pump':['Sump Pump & Backup Protection','Pump testing, repair, replacement, discharge corrections, alarms, and backup planning.','v1.3'],
-      'leak-pipe':['Leak Detection & Pipe Repair','Hidden-leak investigation, access planning, slab-leak decisions, pipe repair, and follow-up guidance.','v1.3'],
-      'gas-line':['Gas Line Service','Safety-first gas piping evaluation, repair, appliance-line installation, testing, and inspection planning.','v1.3'],
-      'water-treatment':['Water Softener & Filtration','Plain-language comparisons of softening, filtration, testing, equipment selection, and maintenance.','v1.3'],
-      fixtures:['Fixture, Toilet, Kitchen & Bath','Detailed toilet, faucet, sink, vanity, shutoff, supply, drain, and fixture-installation guidance.','v1.3']
+      emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.4'],
+      'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.4'],
+      'sewer-camera':['Sewer Cleaning & Camera Inspection','A customer-focused explanation of sewer cleaning, useful camera inspection, and evidence-based next steps.','v1.4'],
+      'sewer-line':['Sewer Line Repair & Replacement','Clear comparisons of spot repair, trenchless work, excavation, replacement, and site planning.','v1.4'],
+      'water-heater':['Water Heater Service','Detailed tank and tankless diagnosis, repair, replacement, sizing, installation, and maintenance guidance.','v1.5'],
+      'sump-pump':['Sump Pump & Backup Protection','Pump testing, repair, replacement, discharge corrections, alarms, and backup planning.','v1.4'],
+      'leak-pipe':['Leak Detection & Pipe Repair','Hidden-leak investigation, access planning, slab-leak decisions, pipe repair, and follow-up guidance.','v1.4'],
+      'gas-line':['Gas Line Service','Safety-first gas piping evaluation, repair, appliance-line installation, testing, and inspection planning.','v1.4'],
+      'water-treatment':['Water Softener & Filtration','Plain-language comparisons of softening, filtration, testing, equipment selection, and maintenance.','v1.4'],
+      fixtures:['Fixture, Toilet, Kitchen & Bath','Detailed toilet, faucet, sink, vanity, shutoff, supply, drain, and fixture-installation guidance.','v1.4']
     };
     document.querySelectorAll('#review-grid .review-card').forEach(card=>{
       const slug=new URL(card.href).searchParams.get('slug');
@@ -132,9 +140,9 @@
     const clientCards={
       home:['Homepage','Company page','Emergency, residential, commercial, drain, sewer, and full-service plumbing from the Chesterfield team.','v1.7'],
       architecture:['Website Pages','Website guide','A plain-language directory of the planned company, service, service-area, resource, and contact pages.','v1.5'],
-      services:['Plumbing Services','Service overview','Choose plumbing help by symptom, system, property type, or urgency.','v1.7'],
-      residential:['Residential Plumbing','Residential services','Home plumbing guidance covering fixtures, piping, equipment, drains, sewers, sump systems, and urgent problems.','v1.5'],
-      commercial:['Commercial Plumbing','Commercial services','Plumbing support for businesses, facilities, multifamily buildings, and managed properties.','v1.5'],
+      services:['Plumbing Services','Service overview','Choose plumbing help by symptom, system, property type, or urgency.','v1.8'],
+      residential:['Residential Plumbing','Residential services','Home plumbing guidance covering fixtures, piping, equipment, drains, sewers, sump systems, and urgent problems.','v1.6'],
+      commercial:['Commercial Plumbing','Commercial services','Plumbing support for businesses, facilities, multifamily buildings, and managed properties.','v1.6'],
       'service-areas':['Service Area','Service-area overview','Plumbing coverage across Macomb, Oakland, and Wayne counties from the Chesterfield headquarters.','v1.6'],
       chesterfield:['Chesterfield','Headquarters','Full-service plumbing from the Frost & Kretsch Plumbing headquarters in Chesterfield.','v1.5'],
       warren:['Warren','Service-area page','Plumbing guidance for Warren homes, businesses, and managed properties.','v1.4'],
@@ -145,7 +153,7 @@
       'rochester-hills':['Rochester Hills','Service-area page','Plumbing guidance for established neighborhoods, newer homes, and larger properties.','v1.4'],
       southfield:['Southfield','Service-area page','Plumbing guidance for homes, offices, multifamily buildings, and managed properties.','v1.4'],
       'grosse-pointe':['Grosse Pointe Coverage','Service-area page','Confirm eligible plumbing service for a Grosse Pointe address from the Chesterfield team.','v1.4'],
-      reviews:['Customer Reviews','Customer reviews','Live review cards from Chesterfield and Warren, presented separately by location.','v1.3'],
+      reviews:['Customer Reviews','Customer reviews','Live review cards from Chesterfield and Warren, presented separately by location.','v1.4'],
       'financing-coupons':['Financing & Coupons','Savings and payment options','Current plumbing offers, redemption guidance, and information about available payment options.','v1.3'],
       faq:['Plumbing FAQ','Customer resource','Helpful answers about emergencies, drains, sewers, equipment, repairs, scheduling, and service coverage.','v1.3'],
       blog:['Plumbing Advice & Resources','Customer resource','Practical plumbing articles organized around drains, sewers, equipment, repairs, and property care.','v1.3'],
@@ -164,6 +172,12 @@
       card.querySelector('h2').textContent=name;
       card.querySelector('p').textContent=description;
       card.querySelector('.version-badge').textContent=`${version} • Ready for review`;
+    });
+    document.querySelectorAll('#review-grid .review-card').forEach((card,index)=>{
+      const pageNumber=String(index+1).padStart(2,'0');
+      card.dataset.pageNumber=pageNumber;
+      card.setAttribute('aria-label',`Page ${index+1}: ${card.querySelector('h2').textContent}`);
+      card.insertAdjacentHTML('afterbegin',`<span class="review-page-number" aria-hidden="true">Page ${pageNumber}</span>`);
     });
   };
 })();
