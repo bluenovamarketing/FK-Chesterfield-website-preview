@@ -7,7 +7,7 @@
   const mapUrl='https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5869.302012443156!2d-82.80931!3d42.647558000000004!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882519e5b9fdd91d%3A0x760daffb5e4f2cb0!2sFrost%20%26%20Kretsch%20Plumbing!5e0!3m2!1sen!2sus!4v1749573435742!5m2!1sen!2sus';
 
   function reviewWidgetMarkup(){
-    return `<div class="reviews-widget-wrap"><iframe class="lc_reviews_widget" src="${reviewWidgetUrls.chesterfield}" scrolling="no" title="Recent Frost and Kretsch Plumbing Chesterfield Google reviews" loading="lazy"></iframe><iframe class="lc_reviews_widget" src="${reviewWidgetUrls.warren}" scrolling="no" title="Recent Frost and Kretsch Plumbing Warren Google reviews" loading="lazy"></iframe></div>`;
+    return `<div class="reviews-widget-wrap" aria-label="Recent Frost and Kretsch Plumbing Google reviews from Chesterfield and Macomb"><iframe class="lc_reviews_widget" src="${reviewWidgetUrls.chesterfield}" scrolling="no" title="Recent Frost and Kretsch Plumbing Chesterfield Google reviews" loading="lazy"></iframe><iframe class="lc_reviews_widget" src="${reviewWidgetUrls.warren}" scrolling="no" title="Recent Frost and Kretsch Plumbing Macomb Google reviews" loading="lazy"></iframe></div>`;
   }
 
   function serviceFormMarkup(){
@@ -36,12 +36,6 @@
     document.querySelectorAll('.review-section').forEach(section=>{
       if(!section.querySelector('.lc_reviews_widget'))section.outerHTML=reviewsSection();
     });
-    if(slug==='chesterfield'){
-      document.querySelectorAll(`.lc_reviews_widget[src="${reviewWidgetUrls.warren}"]`).forEach(frame=>frame.remove());
-    }
-    if(slug==='warren'){
-      document.querySelectorAll(`.lc_reviews_widget[src="${reviewWidgetUrls.chesterfield}"]`).forEach(frame=>frame.remove());
-    }
     if(slug==='contact'){
       document.querySelectorAll('.contact-form-panel').forEach(panel=>{
         if(panel.querySelector('.contact-form'))panel.outerHTML=serviceFormMarkup();

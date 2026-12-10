@@ -60,7 +60,106 @@
     return (slugs||[]).map(slug=>`<a href="${pageUrl(slug)}">${esc(serviceNames[slug]||slug)} →</a>`).join('');
   }
 
-  function serviceRevisionPage(data){
+  const serviceDecisionGuides={
+    emergency:{
+      title:'Know when the problem needs immediate help.',
+      lead:'Some plumbing problems can be scheduled. Others can damage the property, contaminate occupied areas, or remove essential plumbing if they are allowed to continue.',
+      cards:[
+        ['Call immediately','Active water release, sewage entering the property, a burst pipe, a failed sump pump during rising water, a gas odor, or loss of all essential fixtures should be treated as urgent. Move away from electrical, gas, or contaminated-water hazards and call from a safe area.'],
+        ['Same-day attention','A contained leak, a toilet that will not stop running, a rapidly worsening drain, or a water heater that has stopped working may still need prompt service even when the property is not actively flooding. Explain what is usable and what is getting worse.'],
+        ['Planned repair','A slow drip, aging shutoff, recurring but inactive symptom, or fixture upgrade can usually be scheduled after the team understands the property, access, and repair history. Do not wait if the condition changes or begins spreading.']
+      ]
+    },
+    'drain-cleaning':{
+      title:'Match the cleaning method to the blockage and the pipe.',
+      lead:'Drain cabling and hydro jetting solve different problems. The useful choice depends on where the restriction is, what is causing it, the condition of the piping, and whether the same drain has failed before.',
+      cards:[
+        ['Fixture or branch drain','One slow sink, tub, shower, or floor drain may point to a local trap or branch restriction. The technician checks which fixtures are affected before assuming the main sewer is involved.'],
+        ['Cabling or mechanical clearing','A cable can open many common stoppages and help restore flow. It does not automatically remove every deposit from the pipe wall, and recurring blockages may need a wider inspection.'],
+        ['Hydro jetting eligibility','High-pressure water can remove grease, sludge, roots, and buildup when the pipe condition and access support it. Camera findings, cleanout access, material, and known damage help determine whether jetting is appropriate.']
+      ]
+    },
+    'sewer-camera':{
+      title:'Use cleaning, camera inspection, and repair for the right purpose.',
+      lead:'A sewer camera is most useful when the line is open enough to inspect and the findings are connected to the symptoms, access points, and location of the problem.',
+      cards:[
+        ['Cleaning restores access','Heavy blockage or standing water can prevent a useful view. The line may need to be cleared before the camera can document pipe material, joints, offsets, roots, deposits, or visible damage.'],
+        ['The camera documents conditions','A camera can show visible pipe conditions and help locate an accessible section of the line. It cannot see through soil or prove the condition of material hidden behind deposits or standing water.'],
+        ['Repair follows evidence','Recurring backups do not automatically require replacement. Cleaning history, camera findings, line location, pipe condition, access, and the pattern of failure guide whether maintenance, spot repair, trenchless work, or excavation makes sense.']
+      ]
+    },
+    'sewer-line':{
+      title:'Plan the full sewer project—not only the pipe repair.',
+      lead:'Sewer-line work depends on the damaged section, pipe material, depth, route, access, nearby utilities, surface restoration, and whether a trenchless method is technically suitable.',
+      cards:[
+        ['Trenchless eligibility','Lining or pipe-bursting may reduce open excavation, but bends, collapsed sections, offsets, diameter changes, connection points, access, and existing material can limit the available method.'],
+        ['Excavation and access','Traditional excavation may be required when the line is collapsed, badly offset, inaccessible, or unsuitable for trenchless work. The plan should identify equipment access, utility marking, spoil handling, and protection of nearby surfaces.'],
+        ['Restoration and responsibility','Ask what plumbing work, permits, inspection, backfill, concrete, pavement, landscaping, or interior restoration is included. The final scope should separate confirmed pipe work from owner or third-party restoration.']
+      ]
+    },
+    'water-heater':{
+      title:'Compare the complete hot-water system.',
+      lead:'A tank or tankless unit must fit the property’s demand, utilities, venting, drainage, water quality, available space, and maintenance expectations.',
+      cards:[
+        ['Capacity and recovery','Sizing begins with simultaneous demand, fixture use, occupancy, and recovery needs. A larger tank or higher input is not automatically the best fit if the utilities, venting, or space cannot support it.'],
+        ['Tank versus tankless','Tank systems store hot water and depend on recovery rate. Tankless systems heat on demand but may require gas, electrical, venting, condensate, or water-treatment changes. The existing installation should be checked before comparing equipment.'],
+        ['Maintenance and warranty','Flushing, scale control, anode inspection, filter service, and manufacturer requirements vary by system and water conditions. Ask what routine care protects performance and what registration or maintenance the warranty requires.']
+      ]
+    },
+    'sump-pump':{
+      title:'Build protection around the pump, power, and discharge path.',
+      lead:'A sump system is only dependable when the basin, primary pump, check valve, discharge route, power source, alarm, and backup plan work together.',
+      cards:[
+        ['Primary pump and sizing','Pump capacity should match basin inflow and the vertical and horizontal lift required to discharge water. Short cycling, continuous running, vibration, or failure to empty the basin can point to equipment, switch, check-valve, or discharge problems.'],
+        ['Battery or water-powered backup','A battery backup can operate during many power failures but requires battery testing and replacement. Water-powered options depend on compatible municipal water conditions and installation requirements. The right backup depends on the property and available utilities.'],
+        ['Discharge and routine testing','Frozen, blocked, disconnected, or poorly routed discharge piping can defeat a working pump. Test the system before wet seasons, confirm the alarm, inspect visible connections, and keep the discharge outlet clear without entering unsafe areas.']
+      ]
+    },
+    'leak-pipe':{
+      title:'Use the least disruptive method that can answer the right question.',
+      lead:'Water can travel away from its source. Leak detection combines the symptom, meter behavior, pressure, fixture isolation, moisture patterns, pipe routing, and focused testing before access is recommended.',
+      cards:[
+        ['Isolation and pressure testing','Meter checks, fixture isolation, valve tests, and pressure behavior can help separate a supply leak from a drain, fixture, appliance, or exterior-water problem. Results must be interpreted around the property’s actual piping.'],
+        ['Moisture, acoustic, and thermal tools','Moisture meters, listening equipment, and thermal or infrared imaging may narrow a search area when conditions support them. They show patterns and temperature differences—not a guaranteed photograph of the exact failed pipe.'],
+        ['Slab and concealed-pipe access','A suspected slab or concealed leak may require line tracing, sectional testing, or a focused opening. The repair plan should explain why access is needed, what pipe is affected, and whether rerouting or a localized repair is practical.']
+      ]
+    },
+    'gas-line':{
+      title:'Coordinate the piping, appliance load, testing, and inspection.',
+      lead:'Gas piping work must fit the connected appliances, total demand, pipe size and route, shutoff arrangement, regulator conditions, and applicable permit or inspection requirements.',
+      cards:[
+        ['Utility versus plumber responsibility','If gas service is interrupted or a leak is suspected, the utility may control the meter or service side while a licensed plumber addresses customer-owned piping. Leave the area and contact the utility or emergency services if you smell gas.'],
+        ['Sizing and routing','Adding an appliance can require more than extending a nearby line. Total connected load, developed length, pressure, pipe material, shutoffs, sediment traps, exterior exposure, and equipment requirements affect the route and size.'],
+        ['Testing and approval','New or repaired piping may require pressure testing, permits, inspection, and coordination before service is restored. The scope should identify the piping included and any appliance, utility, or inspection work handled by others.']
+      ]
+    },
+    'water-treatment':{
+      title:'Choose treatment from the water condition—not the equipment label.',
+      lead:'Hardness, iron, odor, sediment, chlorine, taste, staining, and drinking-water concerns are different problems and may require different testing and treatment methods.',
+      cards:[
+        ['Test and identify the concern','A useful recommendation starts with the water source, observed symptoms, household demand, existing equipment, and appropriate test information. One device does not remove every mineral or contaminant.'],
+        ['Softening, filtration, and reverse osmosis','Softeners address hardness through ion exchange. Whole-home filters target selected sediment, taste, odor, or other conditions. Reverse osmosis is generally a point-of-use drinking-water option with separate flow and maintenance considerations.'],
+        ['Sizing and ongoing ownership','Flow rate, household size, plumbing space, drain access, bypass arrangement, salt use, filter intervals, sanitizing, and replacement parts affect long-term performance. Ask what maintenance the selected system will require.']
+      ]
+    },
+    fixtures:{
+      title:'Treat kitchen plumbing as a connected system.',
+      lead:'The kitchen sink, faucet, shutoffs, supply tubes, drain, disposal, dishwasher, refrigerator line, and cabinet surfaces are close together, so one symptom can have several possible sources.',
+      cards:[
+        ['Sink drainage and recurring clogs','Slow drainage may involve the trap, branch line, disposal connection, venting, or a wider drain problem. Note whether both bowls, the dishwasher, or nearby fixtures are affected and whether the problem returns after cleaning.'],
+        ['Under-sink leaks','Water under a sink can come from the faucet, rim, sprayer, supply line, shutoff, disposal, basket strainer, trap, dishwasher hose, or drain connection. Drying the cabinet and observing when moisture returns can help narrow the source safely.'],
+        ['Fixtures, appliances, and remodels','Faucet, disposal, dishwasher, ice-maker, sink, and shutoff work must match the existing water and drain connections. Remodels may also involve rough-in location, cabinet clearance, countertop openings, venting, and coordination with other trades.']
+      ]
+    }
+  };
+
+  function serviceDecisionGuide(slug){
+    const guide=serviceDecisionGuides[slug];
+    if(!guide)return '';
+    return `<section class="section section-alt service-decision-guide"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Practical planning details</div><h2 class="section-title">${esc(guide.title)}</h2></div><p class="lead">${esc(guide.lead)}</p></div><div class="principle-grid">${guide.cards.map(([title,copy])=>`<article class="principle-card"><h3>${esc(title)}</h3><p>${esc(copy)}</p></article>`).join('')}</div></div></section>`;
+  }
+
+  function serviceRevisionPage(data,slug){
     const callout=data.callout||'Call promptly when water or sewage is actively spreading, essential plumbing cannot be used, or waiting may increase property damage.';
     const decisionTitle=data.decisionTitle||'Choose the work that fits the confirmed condition.';
     const preparationTitle=data.preparationTitle||data.questionsTitle||'Helpful details to have ready when you call.';
@@ -81,6 +180,7 @@
       <section class="section section-alt"><div class="wrap service-options-layout"><figure class="service-options-visual"><img src="assets/images/${supportImage}" alt="Frost and Kretsch Plumbing service"></figure><div class="service-options-copy"><div class="eyebrow">Service options</div><h2>What the work may involve.</h2><p class="lead">The technician matches the equipment and repair plan to the property, the accessible system, and what the inspection confirms.</p>${serviceOptions(data.serviceOptions)}</div></div></section>
       <section class="section section-dark"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What to expect</div><h2 class="section-title">A clear process from symptoms to next steps.</h2></div><p class="lead">You should understand what was checked, what was found, and why the proposed work fits the condition.</p></div>${steps(data.process)}</div></section>
       <section class="section"><div class="wrap split"><div class="split-copy"><div class="eyebrow">Making the right decision</div><h2>${esc(decisionTitle)}</h2>${paragraphList(data.decisionParagraphs)}${data.decisionBullets?.length?bulletList(data.decisionBullets):''}</div><div class="split-media"><img src="assets/images/${decisionImage}" alt="Frost and Kretsch Plumbing technician and service vehicle"></div></div></section>
+      ${serviceDecisionGuide(slug)}
       <section class="section section-alt"><div class="wrap"><article class="article-copy"><div class="eyebrow">Prepare for the visit</div><h2>${esc(preparationTitle)}</h2>${data.preparationIntro?`<p>${esc(data.preparationIntro)}</p>`:''}${bulletList(preparationItems)}<h3>${esc(propertyTitle)}</h3><p>${esc(propertyCopy)}</p></article></div></section>
       ${faq(data.faqs||[])}
       ${reviewsSection()}
@@ -90,7 +190,7 @@
 
   const data=window.FKServiceRevisionData||{};
   Object.keys(data).forEach(slug=>{
-    if(renderers[slug])renderers[slug]=()=>serviceRevisionPage(data[slug]);
+    if(renderers[slug])renderers[slug]=()=>serviceRevisionPage(data[slug],slug);
   });
 
   const originalPrivacy=renderers.privacy;
