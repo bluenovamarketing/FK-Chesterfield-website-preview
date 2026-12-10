@@ -34,6 +34,8 @@
 .review-placeholder p{max-width:720px;margin:0}
 .consent-field{display:grid!important;grid-template-columns:auto 1fr;align-items:start;gap:10px;font-size:.88rem;font-weight:500!important}
 .consent-field input{width:18px!important;height:18px;margin-top:2px}
+.contact-form select,.contact-form input[type="file"]{width:100%;border:1px solid #b9c1d4;border-radius:8px;background:#fff;padding:13px 14px;color:#1c2130;font:inherit;box-sizing:border-box}
+.contact-form select:focus,.contact-form input[type="file"]:focus{outline:3px solid rgba(23,93,174,.2);border-color:#175dae}
 
 @media(min-width:981px){
   .nav-item:hover>.nav-submenu,.nav-item:focus-within>.nav-submenu,.nav-item.submenu-open>.nav-submenu{display:grid}
