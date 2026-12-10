@@ -14,7 +14,7 @@
   };
 
   reviewsSection=function customerReviewSection(){
-    return `<section class="section review-section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Customer reviews</div><h2 class="section-title">Plumbing service customers recommend.</h2></div><div class="review-summary" aria-label="Google rating summary"><strong>4.7</strong><span>271 Google reviews</span><small>Frost &amp; Kretsch Plumbing in Chesterfield</small></div></div><div class="principle-grid"><article class="principle-card"><h3>Clear communication</h3><p>Customers consistently value knowing what the technician found, what work is recommended, and what to expect next.</p></article><article class="principle-card"><h3>Care around the property</h3><p>Respectful work areas, practical explanations, and attention to the surrounding home or business matter throughout the visit.</p></article><article class="principle-card"><h3>Help when problems are urgent</h3><p>Reviews frequently reflect the importance of reaching a plumbing team when a leak, backup, or equipment failure cannot wait.</p></article></div><p style="text-align:center;margin-top:28px"><a class="btn btn-outline" href="${pageUrl('reviews')}">Read customer reviews</a></p></div></section>`;
+    return `<section class="section review-section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Customer reviews</div><h2 class="section-title">Plumbing service customers recommend.</h2></div><div class="review-summary" aria-label="Google rating summary"><strong>4.7</strong><span>271 Google reviews</span><small>Frost &amp; Kretsch Plumbing in Chesterfield</small></div></div><div class="principle-grid"><article class="principle-card"><h3>Clear communication</h3><p>Customers consistently value knowing what the technician found, what work is recommended, and what to expect next.</p></article><article class="principle-card"><h3>Care around the property</h3><p>Respectful work areas, practical explanations, and attention to the surrounding home or business matter throughout the visit.</p></article><article class="principle-card"><h3>Help when problems are urgent</h3><p>Reviews frequently reflect the importance of reaching a plumbing team when a leak, backup, or equipment failure cannot wait.</p></article></div></div></section>`;
   };
 
   requestFormSection=function customerRequestFormSection(){
@@ -218,6 +218,11 @@
   const originalReviewHub=renderReviewHubV4;
   renderReviewHubV4=function renderClientReviewHub(){
     originalReviewHub();
+    document.querySelectorAll('#review-grid .review-card').forEach(card=>{
+      if(new URL(card.href).searchParams.get('slug')==='reviews')card.remove();
+    });
+    const statusCount=document.querySelector('.review-status-summary .status-changed');
+    if(statusCount)statusCount.textContent='34 pages ready for review';
     const revisions={
       emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.4'],
       'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.4'],
@@ -255,7 +260,6 @@
       'rochester-hills':['Rochester Hills','Service-area page','Plumbing guidance for established neighborhoods, newer homes, and larger properties.','v1.4'],
       southfield:['Southfield','Service-area page','Plumbing guidance for homes, offices, multifamily buildings, and managed properties.','v1.4'],
       'grosse-pointe':['Grosse Pointe Coverage','Service-area page','Confirm eligible plumbing service for a Grosse Pointe address.','v1.5'],
-      reviews:['Customer Reviews','Customer reviews','One continuous review panel with live feedback from Chesterfield and Macomb.','v1.6'],
       'financing-coupons':['Financing & Coupons','Savings and payment options','Current plumbing offers, redemption guidance, and information about available payment options.','v1.3'],
       faq:['Plumbing FAQ','Customer resource','Helpful answers about emergencies, drains, sewers, equipment, repairs, scheduling, and service coverage.','v1.3'],
       blog:['Plumbing Advice & Resources','Customer resource','Practical plumbing articles organized around drains, sewers, equipment, repairs, and property care.','v1.3'],
