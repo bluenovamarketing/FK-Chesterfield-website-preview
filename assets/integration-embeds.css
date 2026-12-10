@@ -1,0 +1,21 @@
+.review-widget-section{padding:46px 0;background:#f4f6fb}
+.reviews-widget-wrap{overflow:hidden;width:100%;min-height:390px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 14px 34px rgba(23,25,78,.07)}
+.review-source-tabs{display:flex;gap:10px;padding:16px 18px 0;background:#fff}
+.review-source-tab{min-height:42px;padding:9px 18px;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font:800 .92rem/1 var(--display);text-transform:uppercase;letter-spacing:.035em;cursor:pointer}
+.review-source-tab.is-active{background:var(--navy);color:#fff}
+.lc_reviews_widget{display:block;width:100%;height:390px;border:0;background:#fff}
+.ghl-form-section{padding:58px 0}
+.embed-section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.7fr);gap:38px;align-items:end;margin-bottom:26px}
+.embed-section-head h2{font-size:clamp(2.5rem,4.5vw,4.2rem);margin:6px 0 0}
+.embed-section-head p{margin:0;color:var(--muted);font-size:1.08rem}
+.ghl-form-wrap{overflow:hidden;width:100%;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 14px 34px rgba(23,25,78,.07)}
+.ghl-service-form{display:block;width:100%;height:760px;border:0;background:#fff}
+.map-card.map-card--embed{min-height:420px;padding:0;background:#d7eaf4}
+.map-card.map-card--embed::before{display:none}
+.map-card--embed .gbp-map-embed{position:absolute;inset:0;width:100%;height:100%;border:0}
+.compact-simple-hero{padding-block:62px}
+@media(max-width:850px){
+  .embed-section-head{grid-template-columns:1fr;gap:12px}
+  .lc_reviews_widget{height:620px}
+  .ghl-service-form{height:820px}
+}

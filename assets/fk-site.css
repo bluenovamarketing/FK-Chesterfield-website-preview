@@ -66,3 +66,35 @@
 }
 
 .split-media .owner-team-photo img,.split-media.owner-team-photo img{aspect-ratio:2/3;object-fit:cover;object-position:center}
+
+/* Dense client-review rhythm: keep information visually connected and avoid
+   tall, empty columns when a sidebar contains more material than the article. */
+.section{padding:64px 0}
+.section-head{margin-bottom:26px}
+.section-head .lead{margin-top:8px}
+.cards{gap:16px}
+.card-body,.principle-card{padding:22px}
+.split{gap:42px}
+.checklist{margin:18px 0;gap:10px}
+.article-copy{max-width:none;margin:0}
+.article-copy h2:first-of-type{margin-top:12px}
+.article-copy .callout{margin:24px 0 0;padding:22px}
+.content-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+.content-grid>.sidebar{
+  position:static;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+.content-grid>.sidebar .sidebar-card{height:100%;margin:0}
+.content-grid>.sidebar .sidebar-card:only-child{grid-column:1/-1}
+.sidebar-card{padding:22px}
+.review-placeholder{min-height:0;padding:24px}
+
+@media(max-width:650px){
+  .section{padding:50px 0}
+  .section-head{margin-bottom:22px}
+  .content-grid>.sidebar{grid-template-columns:1fr;gap:14px}
+  .content-grid>.sidebar .sidebar-card:only-child{grid-column:auto}
+  .card-body,.principle-card,.sidebar-card{padding:19px}
+}

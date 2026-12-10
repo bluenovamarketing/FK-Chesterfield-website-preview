@@ -34,11 +34,19 @@
   }
 
   function cards(items,className='offering-grid'){
-    return `<div class="cards ${className}">${(items||[]).map((item,index)=>`<article class="card"><div class="card-body"><div class="service-icon">${String(index+1).padStart(2,'0')}</div><h3>${esc(item.title)}</h3><p>${esc(item.copy)}</p></div></article>`).join('')}</div>`;
+    return `<div class="cards ${className}">${(items||[]).map((item,index)=>{
+      const title=Array.isArray(item)?item[0]:item.title;
+      const copy=Array.isArray(item)?item[1]:item.copy;
+      return `<article class="card"><div class="card-body"><div class="service-icon">${String(index+1).padStart(2,'0')}</div><h3>${esc(title)}</h3><p>${esc(copy)}</p></div></article>`;
+    }).join('')}</div>`;
   }
 
   function steps(items){
-    return `<div class="process">${(items||[]).map(item=>`<div class="step"><h3>${esc(item.title)}</h3><p>${esc(item.copy)}</p></div>`).join('')}</div>`;
+    return `<div class="process">${(items||[]).map(item=>{
+      const title=Array.isArray(item)?item[0]:item.title;
+      const copy=Array.isArray(item)?item[1]:item.copy;
+      return `<div class="step"><h3>${esc(title)}</h3><p>${esc(copy)}</p></div>`;
+    }).join('')}</div>`;
   }
 
   function relatedLinks(slugs){
@@ -101,16 +109,16 @@
   renderReviewHubV4=function renderClientReviewHub(){
     originalReviewHub();
     const revisions={
-      emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.2'],
-      'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.2'],
-      'sewer-camera':['Sewer Cleaning & Camera Inspection','A customer-focused explanation of sewer cleaning, useful camera inspection, and evidence-based next steps.','v1.2'],
-      'sewer-line':['Sewer Line Repair & Replacement','Clear comparisons of spot repair, trenchless work, excavation, replacement, and site planning.','v1.2'],
-      'water-heater':['Water Heater Service','Detailed tank and tankless diagnosis, repair, replacement, sizing, installation, and maintenance guidance.','v1.3'],
-      'sump-pump':['Sump Pump & Backup Protection','Pump testing, repair, replacement, discharge corrections, alarms, and backup planning.','v1.2'],
-      'leak-pipe':['Leak Detection & Pipe Repair','Hidden-leak investigation, access planning, slab-leak decisions, pipe repair, and follow-up guidance.','v1.2'],
-      'gas-line':['Gas Line Service','Safety-first gas piping evaluation, repair, appliance-line installation, testing, and inspection planning.','v1.2'],
-      'water-treatment':['Water Softener & Filtration','Plain-language comparisons of softening, filtration, testing, equipment selection, and maintenance.','v1.2'],
-      fixtures:['Fixture, Toilet, Kitchen & Bath','Detailed toilet, faucet, sink, vanity, shutoff, supply, drain, and fixture-installation guidance.','v1.2']
+      emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.3'],
+      'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.3'],
+      'sewer-camera':['Sewer Cleaning & Camera Inspection','A customer-focused explanation of sewer cleaning, useful camera inspection, and evidence-based next steps.','v1.3'],
+      'sewer-line':['Sewer Line Repair & Replacement','Clear comparisons of spot repair, trenchless work, excavation, replacement, and site planning.','v1.3'],
+      'water-heater':['Water Heater Service','Detailed tank and tankless diagnosis, repair, replacement, sizing, installation, and maintenance guidance.','v1.4'],
+      'sump-pump':['Sump Pump & Backup Protection','Pump testing, repair, replacement, discharge corrections, alarms, and backup planning.','v1.3'],
+      'leak-pipe':['Leak Detection & Pipe Repair','Hidden-leak investigation, access planning, slab-leak decisions, pipe repair, and follow-up guidance.','v1.3'],
+      'gas-line':['Gas Line Service','Safety-first gas piping evaluation, repair, appliance-line installation, testing, and inspection planning.','v1.3'],
+      'water-treatment':['Water Softener & Filtration','Plain-language comparisons of softening, filtration, testing, equipment selection, and maintenance.','v1.3'],
+      fixtures:['Fixture, Toilet, Kitchen & Bath','Detailed toilet, faucet, sink, vanity, shutoff, supply, drain, and fixture-installation guidance.','v1.3']
     };
     document.querySelectorAll('#review-grid .review-card').forEach(card=>{
       const slug=new URL(card.href).searchParams.get('slug');
@@ -122,31 +130,31 @@
       card.querySelector('.version-badge').textContent=`${version} • Ready for review`;
     });
     const clientCards={
-      home:['Homepage','Company page','Emergency, residential, commercial, drain, sewer, and full-service plumbing from the Chesterfield team.','v1.6'],
-      architecture:['Website Pages','Website guide','A plain-language directory of the planned company, service, service-area, resource, and contact pages.','v1.4'],
-      services:['Plumbing Services','Service overview','Choose plumbing help by symptom, system, property type, or urgency.','v1.6'],
-      residential:['Residential Plumbing','Residential services','Home plumbing guidance covering fixtures, piping, equipment, drains, sewers, sump systems, and urgent problems.','v1.4'],
-      commercial:['Commercial Plumbing','Commercial services','Plumbing support for businesses, facilities, multifamily buildings, and managed properties.','v1.4'],
-      'service-areas':['Service Area','Service-area overview','Plumbing coverage across Macomb, Oakland, and Wayne counties from the Chesterfield headquarters.','v1.5'],
-      chesterfield:['Chesterfield','Headquarters','Full-service plumbing from the Frost & Kretsch Plumbing headquarters in Chesterfield.','v1.4'],
-      warren:['Warren','Service-area page','Plumbing guidance for Warren homes, businesses, and managed properties.','v1.3'],
-      'sterling-heights':['Sterling Heights','Service-area page','Plumbing guidance for Sterling Heights homes, condominiums, businesses, and managed properties.','v1.3'],
-      'clinton-township':['Clinton Township','Service-area page','Plumbing guidance for older corridors, newer subdivisions, businesses, and managed properties.','v1.3'],
-      'st-clair-shores':['St. Clair Shores','Service-area page','Plumbing guidance for lakefront, canal-side, and inland properties.','v1.3'],
-      troy:['Troy','Service-area page','Residential and commercial plumbing guidance for Troy properties.','v1.3'],
-      'rochester-hills':['Rochester Hills','Service-area page','Plumbing guidance for established neighborhoods, newer homes, and larger properties.','v1.3'],
-      southfield:['Southfield','Service-area page','Plumbing guidance for homes, offices, multifamily buildings, and managed properties.','v1.3'],
-      'grosse-pointe':['Grosse Pointe Coverage','Service-area page','Confirm eligible plumbing service for a Grosse Pointe address from the Chesterfield team.','v1.3'],
-      reviews:['Customer Reviews','Customer reviews','Customer feedback themes, service information, and ways to contact the Chesterfield team.','v1.2'],
-      'financing-coupons':['Financing & Coupons','Savings and payment options','Current plumbing offers, redemption guidance, and information about available payment options.','v1.2'],
-      faq:['Plumbing FAQ','Customer resource','Helpful answers about emergencies, drains, sewers, equipment, repairs, scheduling, and service coverage.','v1.2'],
-      blog:['Plumbing Advice & Resources','Customer resource','Practical plumbing articles organized around drains, sewers, equipment, repairs, and property care.','v1.2'],
-      privacy:['Privacy Policy','Website policy','How Frost & Kretsch Plumbing may collect, use, protect, and share information.','v1.2'],
-      terms:['Terms & Conditions','Website policy','Terms governing use of the Frost & Kretsch Plumbing website.','v1.2'],
-      '404':['Page Not Found','Website page','Helpful links when a requested page cannot be found.','v1.2'],
-      about:['About Frost & Kretsch','Company page','Company history, capabilities, leadership, service approach, and customer commitments.','v1.8'],
-      contact:['Contact','Contact page','Call, email, or request service from the Chesterfield plumbing team.','v1.4'],
-      application:['Careers & Application','Careers','Learn about working with Frost & Kretsch Plumbing and submit general employment interest.','v1.3']
+      home:['Homepage','Company page','Emergency, residential, commercial, drain, sewer, and full-service plumbing from the Chesterfield team.','v1.7'],
+      architecture:['Website Pages','Website guide','A plain-language directory of the planned company, service, service-area, resource, and contact pages.','v1.5'],
+      services:['Plumbing Services','Service overview','Choose plumbing help by symptom, system, property type, or urgency.','v1.7'],
+      residential:['Residential Plumbing','Residential services','Home plumbing guidance covering fixtures, piping, equipment, drains, sewers, sump systems, and urgent problems.','v1.5'],
+      commercial:['Commercial Plumbing','Commercial services','Plumbing support for businesses, facilities, multifamily buildings, and managed properties.','v1.5'],
+      'service-areas':['Service Area','Service-area overview','Plumbing coverage across Macomb, Oakland, and Wayne counties from the Chesterfield headquarters.','v1.6'],
+      chesterfield:['Chesterfield','Headquarters','Full-service plumbing from the Frost & Kretsch Plumbing headquarters in Chesterfield.','v1.5'],
+      warren:['Warren','Service-area page','Plumbing guidance for Warren homes, businesses, and managed properties.','v1.4'],
+      'sterling-heights':['Sterling Heights','Service-area page','Plumbing guidance for Sterling Heights homes, condominiums, businesses, and managed properties.','v1.4'],
+      'clinton-township':['Clinton Township','Service-area page','Plumbing guidance for older corridors, newer subdivisions, businesses, and managed properties.','v1.4'],
+      'st-clair-shores':['St. Clair Shores','Service-area page','Plumbing guidance for lakefront, canal-side, and inland properties.','v1.4'],
+      troy:['Troy','Service-area page','Residential and commercial plumbing guidance for Troy properties.','v1.4'],
+      'rochester-hills':['Rochester Hills','Service-area page','Plumbing guidance for established neighborhoods, newer homes, and larger properties.','v1.4'],
+      southfield:['Southfield','Service-area page','Plumbing guidance for homes, offices, multifamily buildings, and managed properties.','v1.4'],
+      'grosse-pointe':['Grosse Pointe Coverage','Service-area page','Confirm eligible plumbing service for a Grosse Pointe address from the Chesterfield team.','v1.4'],
+      reviews:['Customer Reviews','Customer reviews','Live review cards from Chesterfield and Warren, presented separately by location.','v1.3'],
+      'financing-coupons':['Financing & Coupons','Savings and payment options','Current plumbing offers, redemption guidance, and information about available payment options.','v1.3'],
+      faq:['Plumbing FAQ','Customer resource','Helpful answers about emergencies, drains, sewers, equipment, repairs, scheduling, and service coverage.','v1.3'],
+      blog:['Plumbing Advice & Resources','Customer resource','Practical plumbing articles organized around drains, sewers, equipment, repairs, and property care.','v1.3'],
+      privacy:['Privacy Policy','Website policy','How Frost & Kretsch Plumbing may collect, use, protect, and share information.','v1.3'],
+      terms:['Terms & Conditions','Website policy','Terms governing use of the Frost & Kretsch Plumbing website.','v1.3'],
+      '404':['Page Not Found','Website page','Helpful links when a requested page cannot be found.','v1.3'],
+      about:['About Frost & Kretsch','Company page','Company history, capabilities, leadership, service approach, and customer commitments.','v1.9'],
+      contact:['Contact','Contact page','Call, email, or use the connected service-request form for the Chesterfield plumbing team.','v1.5'],
+      application:['Careers & Application','Careers','Learn about working with Frost & Kretsch Plumbing and review the proposed employment-interest form.','v1.4']
     };
     document.querySelectorAll('#review-grid .review-card').forEach(card=>{
       const slug=new URL(card.href).searchParams.get('slug');
