@@ -1,5 +1,5 @@
 .review-widget-section{padding:18px 0 24px;background:#f4f6fb}
-.reviews-widget-wrap{display:block;width:100%;margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 34px rgba(23,25,78,.07)}
+.reviews-widget-wrap{display:block;width:100%;margin:0;background:#fff}
 .lc_reviews_widget{display:block;width:100%;min-width:100%;border:0;background:#fff}
 .lc_reviews_widget+.lc_reviews_widget{border-top:1px solid var(--line)}
 .ghl-form-section{padding:58px 0}

@@ -71,7 +71,7 @@
 
 /* Dense client-review rhythm: keep information visually connected and avoid
    tall, empty columns when a sidebar contains more material than the article. */
-.section{padding:52px 0}
+.section{padding:44px 0}
 .section-head{margin-bottom:26px}
 .section-head .lead{margin-top:8px}
 .cards{gap:16px}

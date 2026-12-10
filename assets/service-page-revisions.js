@@ -255,7 +255,7 @@
       'rochester-hills':['Rochester Hills','Service-area page','Plumbing guidance for established neighborhoods, newer homes, and larger properties.','v1.4'],
       southfield:['Southfield','Service-area page','Plumbing guidance for homes, offices, multifamily buildings, and managed properties.','v1.4'],
       'grosse-pointe':['Grosse Pointe Coverage','Service-area page','Confirm eligible plumbing service for a Grosse Pointe address.','v1.5'],
-      reviews:['Customer Reviews','Customer reviews','Live review cards from both Chesterfield and Warren.','v1.5'],
+      reviews:['Customer Reviews','Customer reviews','One continuous review panel with live feedback from Chesterfield and Macomb.','v1.6'],
       'financing-coupons':['Financing & Coupons','Savings and payment options','Current plumbing offers, redemption guidance, and information about available payment options.','v1.3'],
       faq:['Plumbing FAQ','Customer resource','Helpful answers about emergencies, drains, sewers, equipment, repairs, scheduling, and service coverage.','v1.3'],
       blog:['Plumbing Advice & Resources','Customer resource','Practical plumbing articles organized around drains, sewers, equipment, repairs, and property care.','v1.3'],
