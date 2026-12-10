@@ -1,5 +1,5 @@
 .review-widget-section{padding:18px 0 24px;background:#f4f6fb}
-.reviews-widget-wrap{overflow:hidden;width:100%;max-width:960px;min-height:390px;margin:0 auto;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 14px 34px rgba(23,25,78,.07)}
+.reviews-widget-wrap{overflow:hidden;width:100%;max-width:1180px;min-height:390px;margin:0 auto;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 14px 34px rgba(23,25,78,.07)}
 .review-source-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:12px 12px 0;background:#fff}
 .review-source-tab{min-height:42px;padding:9px 18px;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font:800 .92rem/1 var(--display);text-transform:uppercase;letter-spacing:.035em;cursor:pointer}
 .review-source-tab.is-active{background:var(--navy);color:#fff}
