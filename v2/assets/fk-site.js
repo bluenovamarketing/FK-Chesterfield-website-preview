@@ -289,7 +289,7 @@ function renderReviewHubV4(){
     ['rochester-hills','Rochester Hills','Location — service area','Local plumbing notes replace reviewer-only language.','v1.2'],
     ['southfield','Southfield','Location — service area','Local plumbing notes replace reviewer-only language.','v1.2'],
     ['grosse-pointe','Grosse Pointe Coverage','Location — light coverage','Light service-area confirmation avoids competing with the separate site.','v1.2'],
-    ['reviews','Reviews','Trust page','Chesterfield headquarters profile only—271 reviews, not Warren.','v1.1'],
+    ['reviews','Reviews','Trust page','Live Google reviews from both the Chesterfield and Warren locations.','v1.7'],
     ['financing-coupons','Financing & Coupons','Conversion page','Four verified current offers plus cautious financing language.','v1.1'],
     ['faq','Standalone FAQ','Utility content','Consolidated emergency, drain, sewer, equipment, company, and coverage FAQs.','v1.1'],
     ['blog','Consolidated Blog Hub','Content hub','One topic-led blog stream with no per-city duplicate posts.','v1.1'],
