@@ -37,7 +37,7 @@
     return `<div class="service-option-accordion">${(items||[]).map((item,index)=>{
       const title=Array.isArray(item)?item[0]:item.title;
       const copy=Array.isArray(item)?item[1]:item.copy;
-      return `<details${index===0?' open':''}><summary><span>${String(index+1).padStart(2,'0')}</span>${esc(title)}</summary><p>${esc(copy)}</p></details>`;
+      return `<details open><summary><span>${String(index+1).padStart(2,'0')}</span>${esc(title)}</summary><p>${esc(copy)}</p></details>`;
     }).join('')}</div>`;
   }
 

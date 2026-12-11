@@ -16,7 +16,7 @@
   }
 
   reviewsSection=function ghlReviewWidgetSection(){
-    return `<section class="section review-section review-widget-section"><div class="wrap"><div class="review-band"><div class="review-band-head"><div class="review-score" aria-label="Rated 4.7 out of 5 from 271 Google reviews"><strong>4.7</strong><span class="review-stars" aria-hidden="true">★★★★★</span><small>271 Google reviews</small></div><div class="review-band-copy"><div class="eyebrow">What customers say</div><h2>Trusted by homeowners and businesses across the Tri-County area.</h2></div></div>${reviewWidgetMarkup()}</div></div></section>`;
+    return `<section class="section review-section review-widget-section"><div class="wrap"><div class="review-band"><div class="review-band-head"><div class="review-band-copy"><div class="eyebrow">What customers say</div><h2>Trusted by homeowners and businesses across the Tri-County area.</h2></div></div>${reviewWidgetMarkup()}</div></div></section>`;
   };
 
   requestFormSection=function ghlServiceRequestSection(){
