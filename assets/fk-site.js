@@ -27,15 +27,15 @@ const priorityCities={
 };
 
 const pageMeta={
-  home:['24/7 Plumbing Across Southeast Michigan | Frost & Kretsch','Frost & Kretsch Plumbing provides 24/7 emergency, residential, commercial, drain, sewer, water-heater, and full-service plumbing across Macomb, Oakland, and Wayne counties.'],
+  home:['Plumber in Chesterfield, MI | 24/7 Service | Frost & Kretsch','Serving Southeast Michigan since 2009. 24/7 emergency, drain, sewer, and water heater service across Macomb, Oakland & Wayne. Call (586) 675-0097.'],
   architecture:['Proposed Sitemap | FKplumbing.com Redesign','Review the proposed lean FKplumbing.com page architecture, service URLs, service-area structure, and consolidation rules.'],
-  services:['Plumbing Services | Frost & Kretsch Plumbing','Explore focused plumbing service pages for emergencies, drains, sewers, water heaters, sump pumps, leaks, gas lines, water treatment, fixtures, and commercial plumbing.'],
-  residential:['Residential Plumbing Services | Frost & Kretsch Plumbing','Explore residential emergency, drain, sewer, water-heater, sump-pump, pipe, gas-line, water-treatment, and fixture plumbing services.'],
-  commercial:['Commercial Plumbing Services | Frost & Kretsch Plumbing','Commercial plumbing support for businesses, facilities, and managed properties across Macomb, Oakland, and Wayne counties.'],
-  'water-heater':['Water Heater Repair & Installation | Frost & Kretsch Plumbing','Tank and tankless water-heater repair, replacement, and installation across Macomb, Oakland, and Wayne counties.'],
-  'service-areas':['Plumbing Service Area | Frost & Kretsch Plumbing','Frost & Kretsch Plumbing serves priority communities across Macomb, Oakland, and Wayne counties from Chesterfield, Michigan.'],
-  chesterfield:['Plumber in Chesterfield, MI | Frost & Kretsch Plumbing','Call Frost & Kretsch Plumbing for residential, commercial, drain, sewer, water-heater, and 24/7 emergency plumbing service in Chesterfield, Michigan.'],
-  about:['About Frost & Kretsch Plumbing | Chesterfield, MI','Serving Southeast Michigan since 2009, Frost & Kretsch Plumbing is a licensed and insured Chesterfield plumbing company for homes and businesses.'],
+  services:['Plumbing Services | Chesterfield, MI | Frost & Kretsch','Emergency plumbing, drain cleaning, sewer repair, water heaters, sump pumps, leaks, gas lines, and fixtures for homes and businesses in Southeast Michigan.'],
+  residential:['Residential Plumbing | Chesterfield, MI | Frost & Kretsch','Home plumbing repairs and installations across Macomb, Oakland, and Wayne counties: drains, sewers, water heaters, sump pumps, leaks, and fixtures. Call (586) 675-0097.'],
+  commercial:['Commercial Plumbing | Chesterfield, MI | Frost & Kretsch','Commercial plumbing for businesses, restaurants, offices, and managed properties across Macomb, Oakland, and Wayne counties. 24/7 service. Call (586) 675-0097.'],
+  'water-heater':['Water Heater Repair & Installation | Chesterfield, MI | F&K','No hot water or a leaking tank? Tank and tankless water heater repair and replacement across Macomb, Oakland, and Wayne counties. Call (586) 675-0097.'],
+  'service-areas':['Service Area: Macomb, Oakland & Wayne | Frost & Kretsch Plumbing','Frost & Kretsch Plumbing serves homes and businesses across Macomb, Oakland, and Wayne counties from our Chesterfield, MI headquarters. Call (586) 675-0097.'],
+  chesterfield:['Plumber in Chesterfield, MI | Frost & Kretsch Plumbing','Chesterfield\'s local plumber since 2009. 24/7 emergency, drain, sewer, water heater, and sump pump service from our shop on Jefferson Ave. Call (586) 675-0097.'],
+  about:['About Us | Chesterfield, MI Plumbers Since 2009 | Frost & Kretsch','Owner-led and serving Southeast Michigan since 2009, Frost & Kretsch Plumbing is a licensed, insured, A+ BBB-rated plumbing company based in Chesterfield, MI.'],
   contact:['Contact Frost & Kretsch Plumbing','Call Frost & Kretsch Plumbing at (586) 675-0097 or request plumbing service from the Chesterfield team.']
 };
 
@@ -118,16 +118,16 @@ function aboutPageV4(){return aboutPageV3()
   .replace('Business records document Frost &amp; Kretsch Plumbing serving Southeast Michigan since November 2011.','The Frost &amp; Kretsch Plumbing name has been in use since March 2009, and the current Michigan corporation was formed in November 2011.');}
 
 Object.assign(pageMeta,{
-  emergency:['Same-Day Plumber Near Me | 24-Hour Emergency Plumbing','Call Frost & Kretsch Plumbing for a same-day plumber near me or 24-hour emergency plumber serving Macomb, Oakland, and Wayne counties.'],
-  'drain-cleaning':['Drain Cleaning Near Me & Hydro Jetting | Frost & Kretsch','Professional drain cleaning, drain jetting, and hydro jet drain cleaning for recurring clogs and backups across Southeast Michigan.'],
-  'sewer-camera':['Sewer Line Cleaning Near Me & Camera Inspection','Sewer line cleaning near me, hydro jetting, and camera inspection from Frost & Kretsch Plumbing in Southeast Michigan.'],
-  warren:['Plumbing Service in Warren, MI | Frost & Kretsch','Plumbing service for Warren homes and businesses, dispatched from the Frost & Kretsch Plumbing headquarters in Chesterfield.'],
-  'sterling-heights':['Plumbing Service in Sterling Heights, MI | Frost & Kretsch','Plumbing service for Sterling Heights subdivisions, condos, homes, and businesses from Frost & Kretsch Plumbing.'],
-  'clinton-township':['Plumbing Service in Clinton Township, MI | Frost & Kretsch','Plumbing service for Clinton Township homes and businesses, including drains, sewers, sump pumps, and water heaters.'],
-  'st-clair-shores':['Plumbing Service in St. Clair Shores, MI | Frost & Kretsch','Plumbing service for St. Clair Shores lakefront, canal-side, and inland properties from Frost & Kretsch Plumbing.'],
-  troy:['Plumbing Service in Troy, MI | Frost & Kretsch','Plumbing service for Troy neighborhoods, businesses, and managed properties, dispatched from Chesterfield.'],
-  'rochester-hills':['Plumbing Service in Rochester Hills, MI | Frost & Kretsch','Plumbing service for Rochester Hills homes and businesses from Brooklands to newer residential neighborhoods.'],
-  southfield:['Plumbing Service in Southfield, MI | Frost & Kretsch','Plumbing service for Southfield mid-century homes, offices, multifamily properties, and businesses.'],
+  emergency:['24-Hour Emergency Plumber | Chesterfield, MI | Frost & Kretsch','Burst pipe, sewage backup, or failed sump pump? Same-day and 24/7 emergency plumbing across Macomb, Oakland, and Wayne counties. Call (586) 675-0097 any time.'],
+  'drain-cleaning':['Drain Cleaning & Hydro Jetting | Chesterfield, MI | F&K','Clogged or backed-up drain? Drain cleaning, cabling, and hydro jetting for homes and businesses across Southeast Michigan. Call Frost & Kretsch at (586) 675-0097.'],
+  'sewer-camera':['Sewer Cleaning & Camera Inspection | Chesterfield, MI | F&K','Recurring sewer backups? We clean the line and run a camera to show you the cause. Sewer service across Macomb, Oakland, and Wayne. Call (586) 675-0097.'],
+  warren:['Plumber in Warren, MI | Frost & Kretsch Plumbing','Plumbing for Warren homes and businesses: basement backups, drain cleaning, sewer repair, water heaters, and 24/7 emergencies. Call (586) 675-0097.'],
+  'sterling-heights':['Plumber in Sterling Heights, MI | Frost & Kretsch Plumbing','Plumbing for Sterling Heights homes, condos, and businesses: drains, sewers, water heaters, sump pumps, and 24/7 emergencies. Call (586) 675-0097.'],
+  'clinton-township':['Plumber in Clinton Township, MI | Frost & Kretsch Plumbing','Plumbing for Clinton Township homes and businesses: drains, sewers, sump pumps, water heaters, and 24/7 emergencies. Call (586) 675-0097.'],
+  'st-clair-shores':['Plumber in St. Clair Shores, MI | Frost & Kretsch Plumbing','Plumbing for St. Clair Shores lakefront, canal-side, and inland homes: sump pumps, drains, sewers, water heaters, and 24/7 emergencies. Call (586) 675-0097.'],
+  troy:['Plumber in Troy, MI | Frost & Kretsch Plumbing','Plumbing for Troy homes, businesses, and managed properties: drains, sewers, water heaters, leaks, and 24/7 emergencies. Call (586) 675-0097.'],
+  'rochester-hills':['Plumber in Rochester Hills, MI | Frost & Kretsch Plumbing','Plumbing for Rochester Hills homes and businesses: drains, sewers, water heaters, sump pumps, and 24/7 emergencies. Call (586) 675-0097.'],
+  southfield:['Plumber in Southfield, MI | Frost & Kretsch Plumbing','Plumbing for Southfield homes, offices, and multifamily buildings: drains, sewers, water heaters, leaks, and 24/7 emergencies. Call (586) 675-0097.'],
   'grosse-pointe':['Grosse Pointe Service Coverage | Frost & Kretsch','Confirm limited Frost & Kretsch Plumbing service coverage for Grosse Pointe properties from the Chesterfield headquarters.']
 });
 
@@ -162,12 +162,12 @@ function seoServicePage(data){return `${header()}<main id="main"><section class=
 function serviceAreasPageV2(){const linked=Object.fromEntries(Object.entries(priorityCities).map(([county,cities])=>[county,cities.map(city=>{const slug=city.toLowerCase().replace(/\./g,'').replace(/\s+/g,'-');return `<a href="${pageUrl(slug)}">${esc(city)}</a>`;}).join(' • ')]));return serviceAreasPage().replace(/\$\{cities\.map[\s\S]*?join\(''\)\}/,'').replace('Communities served across three counties.','Nine focused community pages—one headquarters and eight true service areas.').replace('These local pages help customers confirm service coverage and connect directly to the plumbing service that fits the problem.','Each page reflects local housing, drainage, and infrastructure context. Only Chesterfield is an office; all other communities are served from that headquarters.').replace(/<div class="county-grid">[\s\S]*?<\/div><\/div><\/section><section class="section">/,`<div class="county-grid">${Object.entries(linked).map(([county,links])=>`<article class="county-card"><h3>${county}</h3><p>${links}</p></article>`).join('')}</div></div></section><section class="section">`);}
 
 Object.assign(pageMeta,{
-  'sewer-line':['Sewer Line Replacement & Trenchless Sewer Repair','Sewer line replacement, trenchless sewer repair, spot repair, and excavation planning from Frost & Kretsch Plumbing in Southeast Michigan.'],
-  'sump-pump':['Sump Pump Repair Near Me & Battery Backup Installation','Sump pump repair, sump pump replacement, battery-backup planning, and discharge diagnosis from Frost & Kretsch Plumbing.'],
-  'leak-pipe':['Water Leak Detection, Slab Leak & Pipe Repair','Water leak detection, slab-leak diagnosis, and pipe repair for homes and businesses across Southeast Michigan.'],
-  'gas-line':['Gas Line Installation & Gas Line Repair','Gas line installation, gas line repair, appliance connection planning, and leak-response guidance from Frost & Kretsch Plumbing.'],
-  'water-treatment':['Water Softener Installation & Whole-Home Filtration','Water softener installation and whole-home water filtration options matched to the property and verified water concern.'],
-  fixtures:['Toilet Installation, Toilet Repair & Faucet Repair','Toilet repair, toilet installation, faucet repair, fixture replacement, and kitchen and bathroom plumbing service.'],
+  'sewer-line':['Sewer Line Repair & Replacement | Chesterfield, MI | F&K','Sewer line spot repair, trenchless replacement, and in-house excavation across Southeast Michigan, backed by camera findings. Call Frost & Kretsch at (586) 675-0097.'],
+  'sump-pump':['Sump Pump Repair & Battery Backup | Chesterfield, MI | F&K','Sump pump repair, replacement, battery backups, and alarms to keep Southeast Michigan basements dry. Call Frost & Kretsch Plumbing at (586) 675-0097.'],
+  'leak-pipe':['Leak Detection & Pipe Repair | Chesterfield, MI | Frost & Kretsch','Hidden water leak, slab leak, or high water bill? We find the leak and repair the pipe with minimal damage. Serving Southeast Michigan. Call (586) 675-0097.'],
+  'gas-line':['Gas Line Installation & Repair | Chesterfield, MI | Frost & Kretsch','Gas line installation for new appliances, gas line repair, and pressure testing by a licensed Michigan plumbing contractor. Call Frost & Kretsch at (586) 675-0097.'],
+  'water-treatment':['Water Softener & Filtration | Chesterfield, MI | Frost & Kretsch','Water softener installation and whole-home water filtration matched to your water. Serving Macomb, Oakland, and Wayne counties. Call (586) 675-0097.'],
+  fixtures:['Toilet & Faucet Repair | Chesterfield, MI | Frost & Kretsch','Toilet repair and installation, faucet repair, sinks, disposals, and kitchen and bath plumbing across Southeast Michigan. Call Frost & Kretsch at (586) 675-0097.'],
   reviews:['Frost & Kretsch Plumbing Reviews | Chesterfield HQ','Read verified customer feedback from the Frost & Kretsch Plumbing Chesterfield headquarters Google profile.'],
   'financing-coupons':['Plumbing Financing & Coupons | Frost & Kretsch','Review current plumbing coupons and ask about available payment or financing options before service begins.'],
   faq:['Plumbing FAQ | Frost & Kretsch Plumbing','Answers about emergency plumbing, drains, sewers, water heaters, sump pumps, leaks, scheduling, and service coverage.'],
@@ -313,22 +313,56 @@ function initNavigation(){
   document.addEventListener('click',()=>closeSubmenus());
   document.addEventListener('keydown',event=>{if(event.key==='Escape')closeSubmenus();});
 }
+// SEO layer: production URL for each page, used for canonical, Open Graph, and structured data.
+const productionUrls={"home": "/", "about": "/about/", "contact": "/contact-us/", "service-areas": "/service-area/", "faq": "/faq/", "blog": "/blog/", "privacy": "/privacy/", "terms": "/terms/", "services": "/services/", "residential": "/services/residential-plumbing/", "commercial": "/services/commercial-plumbing/", "emergency": "/services/24-hour-emergency-plumbing/", "drain-cleaning": "/services/drain-cleaning/", "sewer-camera": "/services/sewer-camera-inspection/", "sewer-line": "/services/sewer-line-repair-replacement/", "water-heater": "/services/water-heater-repair-installation/", "sump-pump": "/services/sump-pump-repair-installation/", "leak-pipe": "/services/leak-detection-pipe-repair/", "gas-line": "/services/gas-line-service/", "water-treatment": "/services/water-softener-filtration/", "fixtures": "/services/fixture-toilet-kitchen-bath-plumbing/", "chesterfield": "/service-area/chesterfield/", "warren": "/service-area/warren/", "sterling-heights": "/service-area/sterling-heights/", "clinton-township": "/service-area/clinton-township/", "st-clair-shores": "/service-area/st-clair-shores/", "troy": "/service-area/troy/", "rochester-hills": "/service-area/rochester-hills/", "southfield": "/service-area/southfield/", "grosse-pointe": "/service-area/grosse-pointe/"};
+const siteOrigin='https://fkplumbing.com';
+function setHeadTag(selector,create,attrs){let el=document.head.querySelector(selector);if(!el){el=document.createElement(create);document.head.appendChild(el);}Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));}
 function applyBusinessSchema(){
+  const slug=document.documentElement.dataset.mockup||'home';
+  const path=productionUrls[slug];
+  const pageUrlAbs=path?siteOrigin+path:siteOrigin+'/';
+  if(path){
+    setHeadTag('link[rel="canonical"]','link',{rel:'canonical',href:pageUrlAbs});
+    setHeadTag('meta[property="og:url"]','meta',{property:'og:url',content:pageUrlAbs});
+  }
+  setHeadTag('meta[property="og:type"]','meta',{property:'og:type',content:'website'});
+  setHeadTag('meta[property="og:site_name"]','meta',{property:'og:site_name',content:'Frost & Kretsch Plumbing'});
+  setHeadTag('meta[property="og:title"]','meta',{property:'og:title',content:document.title});
+  setHeadTag('meta[property="og:description"]','meta',{property:'og:description',content:(document.querySelector('meta[name="description"]')||{}).content||''});
+  setHeadTag('meta[property="og:image"]','meta',{property:'og:image',content:siteOrigin+'/wp-content/uploads/team-full-plus-two-polos-v5.jpg'});
   const previous=document.getElementById('fk-plumber-schema');
   if(previous)previous.remove();
+  const business={
+    '@type':['LocalBusiness','Plumber'],
+    '@id':siteOrigin+'/#plumber',
+    name:'Frost & Kretsch Plumbing',
+    url:siteOrigin+'/',
+    telephone:'+1-586-675-0097',
+    logo:siteOrigin+'/wp-content/uploads/official-primary-horizontal-transparent.png',
+    image:siteOrigin+'/wp-content/uploads/team-full-plus-two-polos-v5.jpg',
+    foundingDate:'2009',
+    founder:{'@type':'Person',name:'Dave Kretsch'},
+    address:{'@type':'PostalAddress',streetAddress:'47212 Jefferson Ave',addressLocality:'Chesterfield',addressRegion:'MI',postalCode:'48047',addressCountry:'US'},
+    openingHoursSpecification:[{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],opens:'00:00',closes:'23:59'}],
+    areaServed:[...['Macomb County','Oakland County','Wayne County'].map(name=>({'@type':'AdministrativeArea',name:`${name}, Michigan`})),...['Chesterfield','Warren','Sterling Heights','Clinton Township','St. Clair Shores','Troy','Rochester Hills','Southfield','Grosse Pointe'].map(name=>({'@type':'City',name:`${name}, Michigan`}))]
+  };
+  const graph=[business];
+  const crumbs=[{'@type':'ListItem',position:1,name:'Home',item:siteOrigin+'/'}];
+  if(path&&path!=='/'){
+    const h1=(document.querySelector('#app h1')||{}).textContent||document.title;
+    if(path.startsWith('/services/')&&path!=='/services/')crumbs.push({'@type':'ListItem',position:2,name:'Services',item:siteOrigin+'/services/'});
+    if(path.startsWith('/service-area/')&&path!=='/service-area/')crumbs.push({'@type':'ListItem',position:2,name:'Service Area',item:siteOrigin+'/service-area/'});
+    crumbs.push({'@type':'ListItem',position:crumbs.length+1,name:document.title.split(' | ')[0],item:pageUrlAbs});
+    if(path.startsWith('/services/')&&path!=='/services/'){
+      graph.push({'@type':'Service','@id':pageUrlAbs+'#service',name:document.title.split(' | ')[0],serviceType:document.title.split(' | ')[0],description:(document.querySelector('meta[name="description"]')||{}).content||'',provider:{'@id':siteOrigin+'/#plumber'},areaServed:business.areaServed.slice(0,3),url:pageUrlAbs});
+    }
+  }
+  graph.push({'@type':'WebPage','@id':pageUrlAbs+'#webpage',url:pageUrlAbs,name:document.title,isPartOf:{'@id':siteOrigin+'/#website'},about:{'@id':siteOrigin+'/#plumber'},breadcrumb:{'@type':'BreadcrumbList',itemListElement:crumbs}});
+  graph.push({'@type':'WebSite','@id':siteOrigin+'/#website',url:siteOrigin+'/',name:'Frost & Kretsch Plumbing',publisher:{'@id':siteOrigin+'/#plumber'}});
   const schema=document.createElement('script');
   schema.id='fk-plumber-schema';
   schema.type='application/ld+json';
-  schema.textContent=JSON.stringify({
-    '@context':'https://schema.org',
-    '@type':['LocalBusiness','Plumber'],
-    '@id':'https://fkplumbing.com/#plumber',
-    name:'Frost & Kretsch Plumbing',
-    url:'https://fkplumbing.com/',
-    telephone:'(586) 675-0097',
-    address:{'@type':'PostalAddress',streetAddress:'47212 Jefferson Ave',addressLocality:'Chesterfield',addressRegion:'MI',postalCode:'48047',addressCountry:'US'},
-    areaServed:['Chesterfield','Warren','Sterling Heights','Clinton Township','St. Clair Shores','Troy','Rochester Hills','Southfield','Grosse Pointe'].map(name=>({'@type':'City',name:`${name}, Michigan`}))
-  });
+  schema.textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph});
   document.head.appendChild(schema);
 }
 function renderPage(slug){const active=renderers[slug]?slug:'home';const [title,description]=pageMeta[active];document.title=title;const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=description;let markup=renderers[active]();if(active==='architecture')markup=markup.replace('locally built careers/application draft; unlinked, noindex, non-sending, and excluded from the final sitemap until publication approval','review-hub careers/application mockup; noindex, non-sending, and excluded from the production sitemap until content and publication approval');document.getElementById('app').innerHTML=markup;document.documentElement.dataset.mockup=active;applyBusinessSchema();initNavigation();}

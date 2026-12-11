@@ -129,11 +129,11 @@ renderers.application=applicationPageCustomer;
 Object.assign(pageMeta,{
   reviews:['Customer Reviews | Frost & Kretsch Plumbing','Read current customer feedback for Frost & Kretsch Plumbing in Chesterfield, Michigan.'],
   'financing-coupons':['Plumbing Coupons & Payment Options | Frost & Kretsch','Review current plumbing coupons and ask about available payment options for qualifying work.'],
-  faq:['Plumbing FAQ | Frost & Kretsch Plumbing','Get answers about emergency plumbing, drains, sewers, equipment, leaks, fixtures, scheduling, and service coverage.'],
-  blog:['Plumbing Advice & Resources | Frost & Kretsch Plumbing','Practical plumbing guidance for drains, sewers, water heaters, sump pumps, leaks, fixtures, emergencies, and maintenance.'],
-  contact:['Contact Frost & Kretsch Plumbing | Chesterfield, MI','Call or request plumbing service from Frost & Kretsch Plumbing in Chesterfield, Michigan.'],
+  faq:['Plumbing FAQ | Frost & Kretsch Plumbing | Chesterfield, MI','Answers to common questions about emergency plumbing, drains, sewers, water heaters, sump pumps, scheduling, and service areas from Frost & Kretsch Plumbing.'],
+  blog:['Plumbing Tips & Advice Blog | Frost & Kretsch Plumbing','Plumbing tips from Frost & Kretsch Plumbing: drains, sewers, water heaters, sump pumps, leaks, and how to handle plumbing emergencies in Southeast Michigan.'],
+  contact:['Contact Us | Frost & Kretsch Plumbing | Chesterfield, MI','Call (586) 675-0097 or request service online. Frost & Kretsch Plumbing, 47212 Jefferson Ave, Chesterfield, MI 48047. 24/7 emergency plumbing available.'],
   '404':['Page Not Found | Frost & Kretsch Plumbing','Find plumbing services, service coverage, FAQs, and contact information from Frost & Kretsch Plumbing.'],
-  application:['Careers & Employment Interest | Frost & Kretsch Plumbing','Share general employment interest with Frost & Kretsch Plumbing in Chesterfield, Michigan.']
+  application:['Plumbing Jobs in Chesterfield, MI | Frost & Kretsch Plumbing','Looking for a plumbing job in Southeast Michigan? Learn about working at Frost & Kretsch Plumbing in Chesterfield and send us your information.']
 });
 
 (function polishUtilityLayouts(){

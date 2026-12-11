@@ -23,7 +23,9 @@
     return '';
   };
 
-  renderers.reviews=()=>renderers['404']();
+  // Removed pages (Reviews, Financing & Coupons) show the 404 page. Old live URLs get redirects at launch.
+  renderers.reviews=renderers['financing-coupons']=()=>renderers['404']();
+  pageMeta.reviews=pageMeta['financing-coupons']=pageMeta['404'];
 
   const previousRenderPage=renderPage;
   renderPage=function renderWithProductionEmbeds(slug){
