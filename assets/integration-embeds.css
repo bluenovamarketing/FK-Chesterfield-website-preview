@@ -31,3 +31,8 @@
   .reviews-widget-wrap{min-height:590px}
   .review-band-head{flex-direction:column;align-items:flex-start;gap:16px;padding:22px}
 }
+
+/* City page local content block (Dec 11, 2026) */
+.city-extra{padding-top:0}
+.city-extra .article-copy{max-width:860px;margin:0 auto}
+.city-extra .article-copy h2{margin-top:0}
