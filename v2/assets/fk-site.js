@@ -300,6 +300,7 @@ function renderReviewHubV4(){
     ['contact','Contact','Contact / form','Phone-first contact path with the exact headquarters NAP and email.','v1.3'],
     ['application','Careers & Application','Draft utility page','Proposed non-sending application experience; legacy form and benefit claims are clearly identified for review.','v1.2']
   ];
+  items.push(...(window.FKExtraHubItems||[]));
   const grid=document.getElementById('review-grid');
   grid.innerHTML=items.map(([slug,name,family,description,version])=>`<a class="review-card review-changed" href="${pageUrl(slug)}" target="_blank" rel="noopener"><small>${esc(family)}</small><h2>${esc(name)}</h2><p>${esc(description)}</p><span class="version-badge status-changed">${version} • Ready for review</span><span class="new-tab-note">Opens in a new tab ↗</span></a>`).join('');
 }
@@ -344,7 +345,7 @@ function applyBusinessSchema(){
     founder:{'@type':'Person',name:'Dave Kretsch'},
     address:{'@type':'PostalAddress',streetAddress:'47212 Jefferson Ave',addressLocality:'Chesterfield',addressRegion:'MI',postalCode:'48047',addressCountry:'US'},
     openingHoursSpecification:[{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],opens:'00:00',closes:'23:59'}],
-    areaServed:[...['Macomb County','Oakland County','Wayne County'].map(name=>({'@type':'AdministrativeArea',name:`${name}, Michigan`})),...['Chesterfield','Warren','Sterling Heights','Clinton Township','St. Clair Shores','Troy','Rochester Hills','Southfield','Grosse Pointe'].map(name=>({'@type':'City',name:`${name}, Michigan`}))]
+    areaServed:[...['Macomb County','Oakland County','Wayne County'].map(name=>({'@type':'AdministrativeArea',name:`${name}, Michigan`})),...Object.values(priorityCities).flat().map(name=>({'@type':'City',name:`${name}, Michigan`}))]
   };
   const graph=[business];
   const crumbs=[{'@type':'ListItem',position:1,name:'Home',item:siteOrigin+'/'}];
