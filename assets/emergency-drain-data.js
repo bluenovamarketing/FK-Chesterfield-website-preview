@@ -5,7 +5,7 @@ window.FKServiceRevisionData.emergency = {
   supportImage: 'images/emergency-service.jpg',
   decisionImage: 'images/tech-patrick-van-v16.jpg',
   eyebrow: '24/7 emergency plumber · Chesterfield, MI',
-  h1: '24-Hour Emergency Plumber in Chesterfield & Southeast Michigan.',
+  h1: '24-Hour Emergency Plumber in Chesterfield, MI.',
   lead: 'Burst pipe, sewage backup, failed sump pump, or no water at all? Call Frost & Kretsch Plumbing any time, day or night. Our Chesterfield-based team responds across Macomb, Oakland, and Wayne counties.',
   introTitle: 'The first priority is protecting people and property.',
   paragraphs: [
@@ -92,7 +92,7 @@ window.FKServiceRevisionData['drain-cleaning'] = {
   supportImage: 'images/vthiqh7u.webp',
   decisionImage: 'images/tech-jake-transit-v16.jpg',
   eyebrow: 'Drain cleaning · cabling · hydro jetting',
-  h1: 'Drain Cleaning & Hydro Jetting in Macomb County and Metro Detroit.',
+  h1: 'Drain Cleaning & Hydro Jetting.',
   lead: 'Kitchen sink, floor drain, or main line backing up? Frost & Kretsch Plumbing clears the clog and tells you why it happened, so it doesn\'t keep coming back.',
   introTitle: 'One slow fixture or a problem deeper in the system?',
   paragraphs: [
