@@ -87,7 +87,7 @@
     const countyGroups = [
       ['Macomb County', [['Chesterfield', 'chesterfield'], ['Warren', 'warren'], ['Sterling Heights', 'sterling-heights'], ['Clinton Township', 'clinton-township'], ['St. Clair Shores', 'st-clair-shores']]],
       ['Oakland County', [['Troy', 'troy'], ['Rochester Hills', 'rochester-hills'], ['Southfield', 'southfield']]],
-      ['Wayne County', [['Grosse Pointe coverage', 'grosse-pointe']]]
+      ['Wayne County', [['Grosse Pointe', 'grosse-pointe']]]
     ];
     (window.FKNewCitySlugs || []).forEach(slug => { const group = countyGroups.find(([county]) => county === locationPages[slug].county); if (group) group[1].push([locationPages[slug].city, slug]); });
     const otherCommunities = window.FKOtherCommunities || {};
@@ -262,7 +262,7 @@
   renderers.troy = () => richerLocationPage(locationPages.troy);
   renderers['rochester-hills'] = () => richerLocationPage(locationPages['rochester-hills']);
   renderers.southfield = () => richerLocationPage(locationPages.southfield);
-  renderers['grosse-pointe'] = () => grossePointeCoveragePage(locationPages['grosse-pointe']);
+  renderers['grosse-pointe'] = () => richerLocationPage(locationPages['grosse-pointe']);
   (window.FKNewCitySlugs || []).forEach(slug => { renderers[slug] = () => richerLocationPage(locationPages[slug]); });
 
   ['architecture', 'services', 'residential', 'commercial', 'service-areas', 'chesterfield', 'warren', 'sterling-heights', 'clinton-township', 'st-clair-shores', 'troy', 'rochester-hills', 'southfield', 'grosse-pointe'].forEach(slug => {

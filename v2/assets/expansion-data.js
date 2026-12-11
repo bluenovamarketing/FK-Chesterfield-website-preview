@@ -49,3 +49,39 @@
   window.FKExtraHubItems.push(...Object.entries(newCities).map(([slug,c])=>[slug,c.city,'Location page','Local plumbing page for '+c.city+' homes and businesses.','v1.0']));
   window.FKOtherCommunities={"Oakland County": ["Clarkston", "Commerce Township", "Davisburg", "Franklin", "Highland", "Huntington Woods", "Keego Harbor", "Leonard", "Oakland Township", "Ortonville", "Oxford", "Pleasant Ridge", "South Lyon", "Union Lake", "Wixom"], "Wayne County": ["Grosse Pointe Farms", "Grosse Pointe Park", "Grosse Pointe Shores", "Grosse Pointe Woods", "Garden City", "New Boston", "Northville", "Redford", "River Rouge"]};
 })();
+
+// Added Dec 11, 2026: full Grosse Pointe page (FK has a Grosse Pointe location), replacing the old light "coverage" page.
+(function(){
+  Object.assign(locationPages['grosse-pointe'],{
+    hero:'images/team-gray-two-rows-v16.jpg',
+    position:'center 45%',
+    eyebrow:'Plumber in Grosse Pointe, MI',
+    h1:'Plumber in Grosse Pointe, MI.',
+    intro:'The Grosse Pointes are full of well-built older homes, many from the early 1900s through the 1950s. Beautiful as they are, many still have original drains, older water lines, and plumbing that has been updated in pieces over the years.',
+    local:'We serve all five Pointes: Grosse Pointe City, Park, Farms, Woods, and Shores. We work around Kercheval Avenue and the Village, Mack Avenue, Jefferson Avenue, and Lake Shore Road, from the lakefront homes to the neighborhood streets inland.',
+    issues:[
+      ['Older drains and sewer lines','Many homes still have cast-iron drains and clay sewer lines. Roots, cracks, and buildup cause slow drains and basement backups.'],
+      ['Basements near the lake','Finished basements and a high water table near Lake St. Clair make a working sump pump and a battery backup important.'],
+      ['Care for finished homes','Plaster walls, tile, and original woodwork are worth protecting. We find the problem first so we open as little as possible.']
+    ],
+    calls:['Basement floor drain backing up','Slow or gurgling main sewer line','Water heater failing or leaking','Old fixtures, shutoffs, or water lines that need replacing'],
+    faqs:[
+      ['Do you have a Grosse Pointe location?','Yes. Frost & Kretsch Plumbing has a Grosse Pointe location, and our plumbers work in all five Pointes.'],
+      ['Can you inspect an old sewer line before digging?','Yes. A sewer camera inspection shows roots, cracks, or a collapse, so you know what is wrong before any digging starts.'],
+      ['Do you offer emergency plumbing in Grosse Pointe?','Yes. Emergency plumbing is available 24 hours a day, 7 days a week.']
+    ]
+  });
+  pageMeta['grosse-pointe']=['Plumber in Grosse Pointe, MI | Frost & Kretsch Plumbing','Plumber in Grosse Pointe, MI for drain cleaning, sewer repair, water heaters, and sump pumps in all five Pointes. 24/7 emergency service. Call (586) 675-0097.'];
+  window.FKCityExtras['Grosse Pointe']={
+    h2:'Plumbing help for all five Grosse Pointes.',
+    paras:[
+      'Frost & Kretsch Plumbing is owner-led and has served Southeast Michigan since 2009. Our first location was in Warren, our headquarters is in Chesterfield, and we have a location in Grosse Pointe, with Troy coming soon. That puts our plumbers close to Grosse Pointe City, Park, Farms, Woods, and Shores. We serve homes and businesses across the Tri-County area, and we explain what we find in plain English before any work starts.',
+      'Many Grosse Pointe homes were built before the 1950s. Behind the plaster and tile you can still find cast-iron drains, clay sewer lines, and older galvanized water lines, often mixed with newer copper or PVC from past remodels. Over time old pipe rusts, cracks, or fills with roots. A sewer camera inspection shows the real condition of the line. If it has failed, we can repair or replace the sewer line and handle the excavation ourselves, with care for mature trees and landscaping.',
+      'We also handle the everyday work. That includes drain cleaning and hydro jetting, tank and tankless water heaters, sump pumps with battery backups, leak detection and pipe repair, gas lines, and water softeners and filtration. We install toilets, faucets, and kitchen and bath fixtures, and we test backflow devices for homes and businesses on Kercheval and Mack. Neighbors in Harper Woods and St. Clair Shores call us too, and we answer 24/7 for emergencies.'
+    ],
+    faqs:[
+      ['Why do older Grosse Pointe basements back up?','Old clay or cast-iron sewer lines can crack or fill with roots, and heavy rain adds pressure. A camera inspection finds the cause, and a backwater valve or sump upgrade may help.'],
+      ['Can you work in a finished or historic home?','Yes. We diagnose before opening walls or floors, protect finishes while we work, and explain the options before any repair begins.']
+    ]
+  };
+})();
