@@ -23,7 +23,7 @@
 .balanced-six-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .principle-grid--two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin-inline:auto}
 .faq-topic-section+.faq-topic-section{border-top:1px solid var(--line)}
-.legal-copy{max-width:900px;margin-inline:auto}
+.legal-section .wrap.article-copy.legal-copy{width:min(900px,calc(100% - 48px));max-width:900px;margin-inline:auto}
 .legal-copy h2{margin-top:34px}
 .legal-copy p,.legal-copy li{max-width:76ch}
 .application-layout{grid-template-columns:minmax(0,1fr) 280px;gap:26px}
