@@ -281,9 +281,9 @@
   }
 
   const cityHeroUpdates={
-    warren:['images/dsc09538.webp','center 48%'],
+    warren:['images/dsc09538.webp','center 30%'],
     'sterling-heights':['images/team-crew-vans-wide-v16.jpg','center 44%'],
-    'clinton-township':['images/tech-andrew-vans-v16.jpg','center 52%'],
+    'clinton-township':['images/tech-andrew-vans-v16.jpg','center 44%'],
     'st-clair-shores':['images/team-six-techs-v16.jpg','center 56%'],
     troy:['images/team-full-v4.jpg','center 48%'],
     'rochester-hills':['images/team-gray-two-rows-v16.jpg','center 52%']
