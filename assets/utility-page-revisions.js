@@ -228,7 +228,7 @@ Object.assign(pageMeta,{
 
       if(slug==='southfield'){
         const heading=template.content.querySelector('.hero h1');
-        if(heading)heading.textContent='Plumber in Southfield, MI, for homes and businesses.';
+        if(heading)heading.textContent='Plumber in Southfield, MI.';
       }
 
       if(slug==='grosse-pointe'){
