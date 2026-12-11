@@ -23,6 +23,12 @@
 
   footer = () => `<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><div class="footer-logo-panel"><img src="assets/images/official-primary-horizontal-transparent.png" alt="Frost &amp; Kretsch Plumbing"></div><p>Residential, commercial, sewer, drain, and 24/7 emergency plumbing service across Macomb, Oakland, and Wayne counties.</p><a class="footer-phone" href="${business.phoneHref}">${business.phoneDisplay}</a></div><nav class="footer-col" aria-label="Footer services"><h3>Services</h3><a href="${pageUrl('residential')}">Residential plumbing</a><a href="${pageUrl('commercial')}">Commercial plumbing</a><a href="${pageUrl('sewer-camera')}">Sewer &amp; drain</a><a href="${pageUrl('emergency')}">Emergency plumbing</a></nav><nav class="footer-col" aria-label="Footer company links"><h3>Company</h3><a href="${pageUrl('about')}">About</a><a href="${pageUrl('service-areas')}">Service areas</a><a href="${pageUrl('contact')}">Contact</a><a href="${pageUrl('architecture')}">Sitemap</a></nav></div><div class="footer-legal"><span>© 2026 Frost &amp; Kretsch Plumbing, Inc.</span><span class="footer-policy-links"><a href="${pageUrl('privacy')}">Privacy</a><a href="${pageUrl('terms')}">Terms &amp; Conditions</a></span><span>Designed by Blue Nova Marketing</span></div></div></footer>`;
 
+  const footerWithBlog = footer;
+  footer = () => footerWithBlog().replace(
+    `<a href="${pageUrl('about')}">About</a>`,
+    `<a href="${pageUrl('about')}">About</a><a href="${pageUrl('blog')}">Blog</a>`
+  );
+
   const urgentCallout = () => `<div class="callout"><strong>Call now for an urgent condition:</strong> active water release, sewage entering the property, burst piping, a failed sump system during rising water, or loss of essential plumbing. Avoid electrical hazards, contaminated water, and unsafe access while you wait.</div>`;
 
   const allCoreSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'sump-pump', 'leak-pipe', 'gas-line', 'water-treatment', 'fixtures', 'commercial'];
