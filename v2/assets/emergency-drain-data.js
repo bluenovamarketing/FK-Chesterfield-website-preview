@@ -4,13 +4,13 @@ window.FKServiceRevisionData.emergency = {
   hero: 'images/emergency-van-wrap-v16.jpg',
   supportImage: 'images/emergency-service.jpg',
   decisionImage: 'images/tech-patrick-van-v16.jpg',
-  eyebrow: '24/7 emergency plumber · Chesterfield, MI',
-  h1: '24-Hour Emergency Plumber in Chesterfield, MI.',
-  lead: 'Burst pipe, sewage backup, failed sump pump, or no water at all? Call Frost & Kretsch Plumbing any time, day or night. Our Chesterfield-based team responds across Macomb, Oakland, and Wayne counties.',
+  eyebrow: '24/7 emergency plumber · Tri-County area',
+  h1: '24-Hour Emergency Plumber.',
+  lead: 'Burst pipe, sewage backup, failed sump pump, or no water at all? Call Frost & Kretsch Plumbing any time, day or night. Our plumbers respond across Macomb, Oakland, and Wayne counties, including Warren, Sterling Heights, Troy, Clinton Township, St. Clair Shores, and Grosse Pointe.',
   introTitle: 'The first priority is protecting people and property.',
   paragraphs: [
     'Plumbing emergencies get more expensive by the hour. Our first job is to stop the damage: shut off the water, contain the backup, and get your home or business safe and usable again.',
-    'Once things are stable, we find what actually failed and tell you straight whether it needs a permanent repair now or can be scheduled. Owner Dave Kretsch has run the company out of Chesterfield since 2009, and our trucks carry the drain, sewer, and repair equipment most emergencies need.'
+    'Once things are stable, we find what actually failed and tell you straight whether it needs a permanent repair now or can be scheduled. Owner Dave Kretsch has run the company since 2009, and our trucks carry the drain, sewer, and repair equipment most emergencies need.'
   ],
   warningSigns: [
     'Water is actively flowing from a pipe, valve, fixture, appliance connection, or water heater.',
@@ -88,7 +88,7 @@ window.FKServiceRevisionData.emergency = {
 };
 
 window.FKServiceRevisionData['drain-cleaning'] = {
-  hero: 'images/zdpK0a1s.webp',
+  hero: 'images/sewer-service.jpg',
   supportImage: 'images/vthiqh7u.webp',
   decisionImage: 'images/tech-jake-transit-v16.jpg',
   eyebrow: 'Drain cleaning · cabling · hydro jetting',

@@ -16,7 +16,7 @@
   }
 
   reviewsSection=function ghlReviewWidgetSection(){
-    return `<section class="section review-section review-widget-section"><div class="wrap"><h2 class="sr-only">Recent customer reviews</h2>${reviewWidgetMarkup()}</div></section>`;
+    return `<section class="section review-section review-widget-section"><div class="wrap"><div class="review-band"><div class="review-band-head"><div class="review-score" aria-label="Rated 4.7 out of 5 from 271 Google reviews"><strong>4.7</strong><span class="review-stars" aria-hidden="true">★★★★★</span><small>271 Google reviews</small></div><div class="review-band-copy"><div class="eyebrow">What customers say</div><h2>Trusted by homeowners and businesses across the Tri-County area.</h2></div></div>${reviewWidgetMarkup()}</div></div></section>`;
   };
 
   requestFormSection=function ghlServiceRequestSection(){
@@ -33,6 +33,10 @@
     document.querySelectorAll('.review-section').forEach(section=>{
       if(!section.querySelector('.lc_reviews_widget'))section.outerHTML=reviewsSection();
     });
+    // Move customer reviews up: right after the trust bar, or after the first section on pages without one.
+    const reviewSection=document.querySelector('#app .review-section');
+    const anchor=document.querySelector('#app main > .trust-bar')||document.querySelector('#app main > section:first-of-type');
+    if(reviewSection&&anchor&&anchor!==reviewSection)anchor.after(reviewSection);
     if(slug==='contact'){
       document.querySelectorAll('.contact-form-panel').forEach(panel=>{
         if(panel.querySelector('.contact-form'))panel.outerHTML=serviceFormMarkup();
@@ -66,13 +70,13 @@
           .replace(/Chesterfield headquarters/gi,'Chesterfield location')
           .replace(/ across Macomb, Oakland, and Wayne counties from its Chesterfield location/gi,' across Macomb, Oakland, and Wayne counties')
           .replace(/Chesterfield-based plumbing company/gi,'local plumbing company')
-          .replace(/A Chesterfield-based plumbing team\./gi,'A local plumbing team.')
+          .replace(/A Tri-County plumbing team\./gi,'A local plumbing team.')
           .replace(/the Chesterfield team/gi,'the plumbing team')
           .replace(/All calls are coordinated through Frost & Kretsch Plumbing at 47212 Jefferson Ave, Chesterfield, MI 48047\. Call \(586\) 675-0097/gi,'Call (586) 675-0097');
       });
       root.querySelectorAll('.sidebar-card').forEach(card=>{
         const heading=card.querySelector('h2,h3')?.textContent.trim()||'';
-        if(/^(Company headquarters|Service base|Chesterfield dispatch base)$/i.test(heading))card.remove();
+        if(/^(Company headquarters|Service base|Our locations)$/i.test(heading))card.remove();
       });
       root.querySelectorAll('aside.sidebar').forEach(sidebar=>{
         if(!sidebar.children.length)sidebar.remove();

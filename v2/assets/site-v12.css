@@ -1,8 +1,8 @@
 .topbar .wrap{align-items:center}
 .topbar a,.topbar a:hover,.topbar a:focus,.topbar a:visited{color:#fff;text-decoration:none}
 .topbar-phone,.phone-cta,.footer-phone{white-space:nowrap}
-.btn-primary,.btn-primary:visited{background:var(--red);color:#fff}
-.btn-primary:hover,.btn-primary:focus{background:#df173f;color:#fff}
+.btn-primary,.btn-primary:visited{background:var(--blue);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--blue-dark);color:#fff}
 .btn-secondary,.btn-secondary:visited{background:#fff;color:var(--navy);border-color:#fff}
 .btn-secondary:hover,.btn-secondary:focus{background:#f3f5fb;color:var(--navy)}
 .btn-outline,.btn-outline:visited{color:var(--navy)}
