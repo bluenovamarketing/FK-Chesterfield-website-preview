@@ -231,7 +231,7 @@ Object.assign(pageMeta,{
         if(heading)heading.textContent='Plumber in Southfield, MI.';
       }
 
-      if(slug==='grosse-pointe'){
+      if(slug==='grosse-pointe-legacy-coverage'){
         const eyebrow=template.content.querySelector('.hero .eyebrow');
         const intro=template.content.querySelector('.hero-content>p');
         if(eyebrow)eyebrow.textContent='Grosse Pointe service coverage';
