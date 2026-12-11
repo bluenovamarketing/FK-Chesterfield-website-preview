@@ -6,7 +6,7 @@ window.FKServiceRevisionData['water-heater'] = {
   supportImage: 'images/dsc09358.webp',
   decisionImage: 'images/tech-andrew-vans-v16.jpg',
   eyebrow: 'Tank & tankless water heaters',
-  h1: 'Water Heater Repair & Installation in Chesterfield and Macomb County.',
+  h1: 'Water Heater Repair & Installation.',
   lead: 'No hot water, a leaking tank, or a tankless unit throwing error codes? Frost & Kretsch Plumbing repairs and replaces tank and tankless water heaters for homes and businesses across Macomb, Oakland, and Wayne counties.',
   introTitle: 'Hot-water problems are not all caused by the same part.',
   paragraphs: [

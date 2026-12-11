@@ -5,7 +5,7 @@ window.FKServiceRevisionData['sewer-camera'] = {
   supportImage: 'images/sewer-uniform-v3.png',
   decisionImage: 'images/tech-rich-shop-v16.jpg',
   eyebrow: 'Sewer cleaning · camera inspection',
-  h1: 'Sewer Line Cleaning & Camera Inspection in Southeast Michigan.',
+  h1: 'Sewer Line Cleaning & Camera Inspection.',
   lead: 'If your sewer keeps backing up, clearing it again isn\'t the answer. Frost & Kretsch Plumbing cleans the line, runs a camera through it, and shows you exactly what\'s causing the problem.',
   introTitle: 'One slow drain and a whole-building backup are different problems.',
   paragraphs: [
@@ -84,7 +84,7 @@ window.FKServiceRevisionData['sewer-line'] = {
   supportImage: 'images/zwlvebck.webp',
   decisionImage: 'images/tech-steve-ford-hood-v17.jpg',
   eyebrow: 'Sewer repair · trenchless · excavation',
-  h1: 'Sewer Line Repair & Replacement, Including Trenchless Options.',
+  h1: 'Sewer Line Repair & Replacement.',
   lead: 'A failing sewer line doesn\'t always mean tearing up the whole yard. Frost & Kretsch Plumbing uses camera findings to fix just the damaged section when we can, and handles full replacement and excavation in-house when we can\'t.',
   introTitle: 'A recurring backup does not automatically mean the entire sewer must be replaced.',
   paragraphs: [
