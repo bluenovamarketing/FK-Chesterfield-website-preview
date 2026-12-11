@@ -4,14 +4,13 @@ window.FKServiceRevisionData.emergency = {
   hero: 'images/emergency-van-wrap-v16.jpg',
   supportImage: 'images/emergency-service.jpg',
   decisionImage: 'images/tech-patrick-van-v16.jpg',
-  eyebrow: '24/7 emergency plumbing',
-  h1: 'Emergency plumbing when water, sewage, or a critical fixture cannot wait.',
-  lead: 'Active leaks, burst pipes, sewage backups, failed sump pumps, and sudden loss of essential plumbing can become more expensive by the hour. Call Frost & Kretsch Plumbing any time for practical guidance and an emergency service response from the Chesterfield team.',
+  eyebrow: '24/7 emergency plumber · Chesterfield, MI',
+  h1: '24-Hour Emergency Plumber in Chesterfield & Southeast Michigan.',
+  lead: 'Burst pipe, sewage backup, failed sump pump, or no water at all? Call Frost & Kretsch Plumbing any time, day or night. Our Chesterfield-based team responds across Macomb, Oakland, and Wayne counties.',
   introTitle: 'The first priority is protecting people and property.',
   paragraphs: [
-    'An urgent plumbing problem is stressful, especially when water is spreading or the source is not obvious. Start by moving people and pets away from standing water, sewage, and any area where water may be near electrical equipment. If you know which shutoff controls the affected fixture or water line and can reach it safely, turn it off. Do not enter standing water to reach a valve, breaker, appliance, or sump pump.',
-    'When you call, describe what is happening now—not only what happened earlier. Tell the dispatcher whether water is still flowing, sewage is entering the building, the sump basin is rising, or the property has lost all usable toilets or hot water. Those details help the team understand the urgency and prepare for the likely system involved.',
-    'If you smell gas, leave the area and contact the gas utility or emergency services from a safe location. A gas odor is not a routine plumbing appointment.'
+    'Plumbing emergencies get more expensive by the hour. Our first job is to stop the damage: shut off the water, contain the backup, and get your home or business safe and usable again.',
+    'Once things are stable, we find what actually failed and tell you straight whether it needs a permanent repair now or can be scheduled. Owner Dave Kretsch has run the company out of Chesterfield since 2009, and our trucks carry the drain, sewer, and repair equipment most emergencies need.'
   ],
   warningSigns: [
     'Water is actively flowing from a pipe, valve, fixture, appliance connection, or water heater.',
@@ -24,23 +23,23 @@ window.FKServiceRevisionData.emergency = {
   serviceOptions: [
     {
       title: 'Active water leaks and burst piping',
-      copy: 'A supply line, valve, fitting, appliance connection, or frozen pipe can release a large amount of water quickly. The immediate goal is to stop the flow safely, identify the failed section, and determine whether a localized repair is enough or surrounding pipe has also been damaged.'
+      copy: 'A supply line, valve, fitting, appliance connection, or frozen pipe can release a large amount of water quickly.'
     },
     {
       title: 'Sewage backups',
-      copy: 'Wastewater entering a fixture or lower level is a contamination hazard. Stop using fixtures throughout the property and keep people and pets away. Cleaning may restore flow, but recurring backups often require a closer look at the branch drain or building sewer.'
+      copy: 'Wastewater entering a fixture or lower level is a contamination hazard. Stop using fixtures throughout the property and keep people and pets away.'
     },
     {
       title: 'Failed sump systems',
-      copy: 'A sump pump that does not start, runs without lowering the water, cycles constantly, or loses power during wet weather can leave a basement exposed. The pump, float, check valve, basin, power supply, and discharge path all need to work together.'
+      copy: 'A sump pump that does not start, runs without lowering the water, cycles constantly, or loses power during wet weather can leave a basement exposed.'
     },
     {
       title: 'Leaking water heaters',
-      copy: 'Water around a heater may come from the tank, valve, supply connection, drain, relief line, or nearby piping. Call when water is spreading, the tank appears damaged, or the unit is operating abnormally, and stay away from unsafe gas or electrical components.'
+      copy: 'Water around a heater may come from the tank, valve, supply connection, drain, relief line, or nearby piping.'
     },
     {
       title: 'Loss of essential plumbing',
-      copy: 'Loss of all toilets, a whole-building drain stoppage, or loss of an essential water supply can make a home or business unusable. Explain how many fixtures are affected and whether neighboring units or suites share the same system.'
+      copy: 'Loss of all toilets, a whole-building drain stoppage, or loss of an essential water supply can make a home or business unusable.'
     }
   ],
   process: [
@@ -63,9 +62,9 @@ window.FKServiceRevisionData.emergency = {
   ],
   decisionTitle: 'What to do while help is on the way.',
   decisionParagraphs: [
-    'Stop using any fixture connected to a backed-up drain or sewer. Use a known local or main water shutoff only when it is safe and you understand what it controls. Keep children and pets away from sewage, standing water, open cleanouts, and work areas.',
-    'Move valuables away from spreading water without entering an electrical hazard. Do not mix drain chemicals or pour chemicals into a backed-up line. If conditions are safe, take a few photos and clear a path to the affected fixture, mechanical room, basement, cleanout, or shutoff.',
-    'All calls are coordinated through Frost & Kretsch Plumbing at 47212 Jefferson Ave, Chesterfield, MI 48047. Call (586) 675-0097 for the current response plan for your address.'
+    'Stop using any fixture connected to a backed-up drain or sewer. Use a known local or main water shutoff only when it is safe and you understand what it controls.',
+    'Move valuables away from spreading water without entering an electrical hazard. Do not mix drain chemicals or pour chemicals into a backed-up line.',
+    'All calls are coordinated through Frost & Kretsch Plumbing at 47212 Jefferson Ave, Chesterfield, MI 48047.'
   ],
   preparation: [
     'Exact service address and the type of property',
@@ -75,29 +74,30 @@ window.FKServiceRevisionData.emergency = {
     'Any recent freezing, construction, excavation, storm, power loss, drain cleaning, or repair',
     'For businesses or multifamily properties, the site contact, affected units, access rules, and shutdown restrictions'
   ],
-  propertyTypes: 'Frost & Kretsch Plumbing responds to urgent residential, commercial, and managed-property plumbing problems across Macomb, Oakland, and Wayne counties. Commercial emergencies may require coordination with building management, tenants, maintenance staff, utilities, or other trades. Accurate site information helps the team plan access and reduce disruption.',
+  propertyTypes: 'Frost & Kretsch Plumbing responds to urgent residential, commercial, and managed-property plumbing problems across Macomb, Oakland, and Wayne counties.',
   faqs: [
-    ['Do you answer emergency plumbing calls overnight?', 'Yes. Call the main number at any hour for an urgent plumbing condition. Response timing depends on the service address, safety, access, the type of failure, and other calls already underway.'],
-    ['Can I get help the same day if the problem is not actively flooding?', 'Call and describe the full condition. A leaking fixture, clogged drain, failed water heater, or loss of essential plumbing may still need prompt service even when water is not actively spreading. The team will explain the current scheduling options.'],
-    ['Should I shut off water to the whole building?', 'Only use a shutoff you can reach safely and understand. A local fixture valve may control the problem without interrupting the entire property. If you are unsure, tell the dispatcher what you can see and wait for guidance.'],
-    ['What should I do during a sewage backup?', 'Stop using water and fixtures, keep people and pets away, and call for service. Do not add chemical drain cleaners. Sewage exposure and cleanup may require specialized sanitation beyond the plumbing repair.'],
-    ['Will the emergency visit include a permanent repair?', 'Many failures can be repaired during the visit. Others require additional access, special materials, camera inspection, excavation, equipment replacement, or restoration work. The technician will distinguish immediate stabilization from the permanent repair plan.']
+    ['Do you answer emergency plumbing calls overnight?', 'Yes. Call the main number at any hour for an urgent plumbing condition.'],
+    ['Can I get help the same day if the problem is not actively flooding?', 'Call and describe the full condition. A leaking fixture, clogged drain, failed water heater, or loss of essential plumbing may still need prompt service even when water is not actively spreading.'],
+    ['Should I shut off water to the whole building?', 'Only use a shutoff you can reach safely and understand. A local fixture valve may control the problem without interrupting the entire property.'],
+    ['What should I do during a sewage backup?', 'Stop using water and fixtures, keep people and pets away, and call for service.'],
+    ['Will the emergency visit include a permanent repair?', 'Many failures can be repaired during the visit. Others require additional access, special materials, camera inspection, excavation, equipment replacement, or restoration work.']
   ],
-  relatedSlugs: ['drain-cleaning', 'sewer-camera', 'leak-pipe', 'sump-pump', 'water-heater']
+  relatedSlugs: ['drain-cleaning', 'sewer-camera', 'leak-pipe', 'sump-pump', 'water-heater'],
+  callout: 'If water or sewage is spreading, call (586) 675-0097 now. If you smell gas, leave the building first and call the gas utility from outside.',
+  cta: 'Plumbing emergency right now? Call us 24/7.'
 };
 
 window.FKServiceRevisionData['drain-cleaning'] = {
   hero: 'images/zdpK0a1s.webp',
   supportImage: 'images/vthiqh7u.webp',
   decisionImage: 'images/tech-jake-transit-v16.jpg',
-  eyebrow: 'Drain cleaning, cabling, and hydro jetting',
-  h1: 'Clear the blockage—and find out why it happened.',
-  lead: 'Frost & Kretsch Plumbing clears kitchen, bathroom, laundry, floor, commercial, and main-line stoppages. The cleaning method is selected around the affected line, the type of buildup, safe access, and the condition of the pipe.',
+  eyebrow: 'Drain cleaning · cabling · hydro jetting',
+  h1: 'Drain Cleaning & Hydro Jetting in Macomb County and Metro Detroit.',
+  lead: 'Kitchen sink, floor drain, or main line backing up? Frost & Kretsch Plumbing clears the clog and tells you why it happened, so it doesn\'t keep coming back.',
   introTitle: 'One slow fixture or a problem deeper in the system?',
   paragraphs: [
-    'A single slow sink may have a localized trap or branch-drain restriction. Several fixtures changing at once can point to a larger branch or main sewer problem. A lower-level shower or floor drain that backs up when an upstairs fixture runs is especially important to mention because it helps identify how far downstream the restriction may be.',
-    'The technician begins with the pattern: which fixtures are affected, how quickly water returns, whether the problem has happened before, and what cleaning or repairs have already been attempted. That information guides the safest access point and cleaning method.',
-    'Temporary improvement does not always mean the cause is gone. Grease, soap residue, scale, roots, foreign material, damaged piping, and poor alignment can all allow a drain to reopen briefly and then clog again.'
+    'One slow sink is usually a local clog. Several drains gurgling or backing up at once usually means the problem is deeper, in the main line. We check which fixtures are affected before we pick a method.',
+    'Our technicians carry drain cables, hydro jetters, and sewer cameras. Cabling opens most everyday clogs. Hydro jetting scours grease, sludge, and roots off the pipe walls. If the same drain keeps failing, a camera shows us what is really going on.'
   ],
   warningSigns: [
     'Water drains slowly even after the trap or stopper has been cleaned.',
@@ -112,19 +112,19 @@ window.FKServiceRevisionData['drain-cleaning'] = {
   serviceOptions: [
     {
       title: 'Mechanical cabling',
-      copy: 'A professional cable machine can open many fixture, branch, and main-line blockages. Different heads may be selected for soft stoppages, roots, or other material. Cabling is often the practical first step when a line needs to be reopened quickly, but it may not remove buildup coating the full pipe wall.'
+      copy: 'A professional cable machine can open many fixture, branch, and main-line blockages. Different heads may be selected for soft stoppages, roots, or other material.'
     },
     {
       title: 'Hydro jetting',
-      copy: 'Hydro jetting uses controlled high-pressure water and purpose-selected nozzles to scour suitable piping. It can be effective for grease, sludge, soft scale, and recurring wall buildup. Pipe material, structural condition, access, diameter, fittings, and the obstruction must be considered before high-pressure cleaning begins.'
+      copy: 'Hydro jetting uses controlled high-pressure water and purpose-selected nozzles to scour suitable piping. It can be effective for grease, sludge, soft scale, and recurring wall buildup.'
     },
     {
       title: 'Camera inspection',
-      copy: 'A sewer camera can help document roots, offsets, separated joints, standing water, corrosion, breaks, or other conditions after the line is open enough to view. The camera is most useful when the footage answers a specific question—especially after repeated clogs or before a larger repair.'
+      copy: 'A sewer camera can help document roots, offsets, separated joints, standing water, corrosion, breaks, or other conditions after the line is open enough to view.'
     },
     {
       title: 'Repair instead of repeated cleaning',
-      copy: 'If cleaning restores flow but the same defect keeps collecting material, another round of cleaning may not be the durable answer. Observable pipe damage, poor alignment, collapse, or a failed section may require spot repair, trenchless work, excavation, or replacement.'
+      copy: 'If cleaning restores flow but the same defect keeps collecting material, another round of cleaning may not be the durable answer.'
     }
   ],
   process: [
@@ -147,8 +147,8 @@ window.FKServiceRevisionData['drain-cleaning'] = {
   ],
   decisionTitle: 'The cleaning method should fit the line—not a sales script.',
   decisionParagraphs: [
-    'Kitchen lines often collect grease, food residue, soap, and scale. Bathroom drains can accumulate hair, soap residue, and foreign material. Laundry lines may be affected by lint, detergent buildup, or a restricted branch. Floor drains can dry out, collect debris, or reveal a larger backup elsewhere in the system.',
-    'When several fixtures back up together, the restriction may be in the building sewer. Roots, grease, scale, offsets, breaks, and collapsed piping can produce similar symptoms. Cleaning may restore flow, but recurring history is a reason to document the interior of the line before recommending a major repair.',
+    'Kitchen lines often collect grease, food residue, soap, and scale. Bathroom drains can accumulate hair, soap residue, and foreign material.',
+    'When several fixtures back up together, the restriction may be in the building sewer.',
     'All drain service is coordinated through Frost & Kretsch Plumbing at 47212 Jefferson Ave, Chesterfield, MI 48047, serving properties across Macomb, Oakland, and Wayne counties.'
   ],
   preparation: [
@@ -159,14 +159,16 @@ window.FKServiceRevisionData['drain-cleaning'] = {
     'Mention prior roots, grease, foreign objects, camera findings, or pipe repairs.',
     'Stop using fixtures during an active sewage backup and do not add chemical cleaners.'
   ],
-  propertyTypes: 'Frost & Kretsch Plumbing cleans drains for homes, restaurants, offices, retail properties, multifamily buildings, and managed facilities. Commercial and shared systems may require tenant coordination, grease-heavy line planning, restricted service windows, or documented preventive cleaning based on actual use and buildup.',
+  propertyTypes: 'Frost & Kretsch Plumbing cleans drains for homes, restaurants, offices, retail properties, multifamily buildings, and managed facilities.',
   faqs: [
-    ['Is hydro jetting better than snaking a drain?', 'Neither method is universally better. Cabling can open many blockages efficiently. Hydro jetting can remove more buildup from the pipe wall when the line is structurally suitable. Access, pipe condition, obstruction type, and the purpose of the cleaning determine the method.'],
-    ['Can hydro jetting damage old pipes?', 'High-pressure cleaning should not be used blindly. Older or already damaged pipe may need camera evaluation, lower-pressure cleaning, mechanical methods, or repair instead. The line and access should be evaluated before jetting.'],
-    ['Why does the same drain keep clogging?', 'Recurring clogs can come from remaining buildup, roots, foreign material, poor slope, offsets, damaged pipe, a problem farther downstream, or use patterns that continue to load the line. The recurrence pattern helps determine whether cleaning, camera inspection, or repair is next.'],
-    ['Do chemical drain cleaners work?', 'They may produce limited temporary movement in some small clogs, but they can create chemical exposure risks, damage certain materials, and make professional service more hazardous. Do not use them in a fully backed-up line or mix different products.'],
-    ['When is a camera inspection useful?', 'A camera is useful after recurring stoppages, when cleaning reveals roots or heavy debris, before a major sewer repair, or when the technician needs to locate a suspected defect. A fully blocked or sewage-filled line may need to be opened first.'],
-    ['Can you clean commercial kitchen and floor drains?', 'Yes. Share the property type, affected fixtures, access points, operating schedule, and prior cleaning history. Commercial grease and shared drainage often require different planning than a single residential fixture.']
+    ['Is hydro jetting better than snaking a drain?', 'Neither method is universally better. Cabling can open many blockages efficiently.'],
+    ['Can hydro jetting damage old pipes?', 'High-pressure cleaning should not be used blindly. Older or already damaged pipe may need camera evaluation, lower-pressure cleaning, mechanical methods, or repair instead.'],
+    ['Why does the same drain keep clogging?', 'Recurring clogs can come from remaining buildup, roots, foreign material, poor slope, offsets, damaged pipe, a problem farther downstream, or use patterns that continue to load the line.'],
+    ['Do chemical drain cleaners work?', 'They may produce limited temporary movement in some small clogs, but they can create chemical exposure risks, damage certain materials, and make professional service more hazardous.'],
+    ['When is a camera inspection useful?', 'A camera is useful after recurring stoppages, when cleaning reveals roots or heavy debris, before a major sewer repair, or when the technician needs to locate a suspected defect.'],
+    ['Can you clean commercial kitchen and floor drains?', 'Yes. Share the property type, affected fixtures, access points, operating schedule, and prior cleaning history.']
   ],
-  relatedSlugs: ['sewer-camera', 'sewer-line', 'emergency', 'fixtures', 'commercial']
+  relatedSlugs: ['sewer-camera', 'sewer-line', 'emergency', 'fixtures', 'commercial'],
+  callout: 'Water backing up into a tub, floor drain, or basement? Stop running water and call (586) 675-0097. Skip the chemical drain cleaners.',
+  cta: 'Drain backing up? We can clear it today.'
 };

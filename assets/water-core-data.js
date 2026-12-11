@@ -5,16 +5,15 @@ window.FKServiceRevisionData['water-heater'] = {
   heroPosition: 'center 45%',
   supportImage: 'images/dsc09358.webp',
   decisionImage: 'images/tech-andrew-vans-v16.jpg',
-  eyebrow: 'Tank and tankless water heater service',
-  h1: 'Get dependable hot water back—with a repair or replacement plan that fits the property.',
-  lead: 'Frost & Kretsch Plumbing diagnoses, repairs, replaces, and installs tank and tankless water heaters for homes and businesses throughout Macomb, Oakland, and Wayne counties.',
+  eyebrow: 'Tank & tankless water heaters',
+  h1: 'Water Heater Repair & Installation in Chesterfield and Macomb County.',
+  lead: 'No hot water, a leaking tank, or a tankless unit throwing error codes? Frost & Kretsch Plumbing repairs and replaces tank and tankless water heaters for homes and businesses across Macomb, Oakland, and Wayne counties.',
   introTitle: 'Hot-water problems are not all caused by the same part.',
   paragraphs: [
-    'No hot water may point to a failed heating element, burner, ignition component, control, power supply, gas supply, or safety device. Water that turns cold too quickly can involve capacity, demand, sediment, a damaged dip tube, or a unit that is no longer performing as designed.',
-    'Moisture near the equipment may come from a water connection, relief valve, drain, condensate system, or the tank itself. The location and timing of the water matter because a leaking storage tank calls for a different response than a serviceable valve or connection.',
-    'Frost & Kretsch Plumbing looks at the complete installation before recommending work. That includes the unit, visible water connections, shutoffs, drainage, venting, fuel or electrical supply, temperature controls, and the way the property uses hot water.'
+    'No hot water can be a bad element, burner, igniter, or gas valve. Hot water that runs out fast often points to sediment or a unit that\'s too small for the house. We find the actual cause before recommending a fix.',
+    'If repair makes sense, we fix it. If the tank is leaking or the unit is near the end of its life, we\'ll size the right replacement for your household and install it to code. That includes venting, gas or electric hookups, and the shutoff valves around it.'
   ],
-  callout: 'Call promptly if water is spreading around the unit, the equipment appears to be operating unsafely, or the problem may damage nearby walls, floors, stored belongings, or electrical equipment. If you smell gas, leave the area and contact the gas utility or emergency services from a safe location.',
+  callout: 'Water pooling around the heater? Shut off the cold-water valve on top if you can reach it safely, and call (586) 675-0097. If you smell gas, leave and call the gas utility.',
   warningSigns: [
     'No hot water or water that never reaches the expected temperature',
     'Hot water runs out much sooner than it used to',
@@ -25,8 +24,8 @@ window.FKServiceRevisionData['water-heater'] = {
     'Corrosion appears on the tank, valves, piping, venting, or connections'
   ],
   serviceOptions: [
-    ['Diagnosis and repair', 'Evaluate the reported symptom and accessible controls, burners or elements, ignition, thermostats, valves, visible piping, drainage, venting, and error codes. The repair should address the confirmed cause—not simply reset the equipment.'],
-    ['Tank water heater replacement', 'Plan fuel or power, storage capacity, recovery needs, dimensions, clearances, drainage, venting, shutoff condition, and access for future service. Matching the old tank size is not always the best answer when demand has changed.'],
+    ['Diagnosis and repair', 'Evaluate the reported symptom and accessible controls, burners or elements, ignition, thermostats, valves, visible piping, drainage, venting, and error codes.'],
+    ['Tank water heater replacement', 'Plan fuel or power, storage capacity, recovery needs, dimensions, clearances, drainage, venting, shutoff condition, and access for future service.'],
     ['Tankless water heater service', 'Review flow, fuel or electrical capacity, venting, water quality, inlet screens, condensate drainage, maintenance history, and fault codes before recommending repair or replacement.'],
     ['Commercial hot-water systems', 'Coordinate diagnosis and replacement around building use, recovery demand, equipment access, operating hours, and the effect an interruption may have on customers, tenants, or employees.']
   ],
@@ -39,7 +38,7 @@ window.FKServiceRevisionData['water-heater'] = {
   decisionTitle: 'Repair or replace? The answer depends on the evidence.',
   decisionParagraphs: [
     'A repair may make sense when the failure is limited, parts are available, the unit is otherwise in serviceable condition, and the system still fits the property’s demand.',
-    'Replacement may be more practical when the tank is leaking, corrosion is advanced, failures are becoming frequent, a major component has failed on an older system, or the existing installation no longer meets the property’s needs. The decision should include the failure, repair cost, parts availability, safety, energy use, remaining condition, and installation requirements—not age alone.'
+    'Replacement may be more practical when the tank is leaking, corrosion is advanced, failures are becoming frequent, a major component has failed on an older system, or the existing installation no longer meets the property’s needs.'
   ],
   decisionBullets: [
     'Condition of the tank or heat exchanger',
@@ -66,14 +65,14 @@ window.FKServiceRevisionData['water-heater'] = {
     ['Managed properties', 'Coordinate access, occupant communication, equipment standardization, shutoff planning, and a repair or replacement scope that can be documented clearly.']
   ],
   faqs: [
-    ['Do you work on both tank and tankless water heaters?', 'Yes. Frost & Kretsch Plumbing provides diagnosis, repair, replacement, and installation planning for tank and tankless systems. The available repair depends on the equipment, confirmed failure, parts, utilities, venting, and overall condition.'],
+    ['Do you work on both tank and tankless water heaters?', 'Yes. Frost & Kretsch Plumbing provides diagnosis, repair, replacement, and installation planning for tank and tankless systems.'],
     ['How do I know whether the unit should be repaired or replaced?', 'The decision depends on the failure, age, tank or heat-exchanger condition, safety, parts availability, repair history, installation quality, cost, and whether the system still meets the property’s demand.'],
     ['Can you help select the correct size?', 'Yes. Tank capacity and recovery, or tankless flow capacity, should be based on actual demand, simultaneous fixture use, incoming-water conditions, available utilities, space, and venting—not only the size of the old unit.'],
-    ['What should I do if the water heater is leaking?', 'Call promptly. If water is actively spreading and the correct shutoff can be reached safely, limiting the water supply may reduce damage. Do not enter standing water near electrical equipment, and do not handle gas or electrical components.'],
-    ['Does a tankless water heater need maintenance?', 'Yes. Maintenance varies by manufacturer and water conditions, but periodic inspection and descaling may be necessary. Water quality, inlet screens, condensate drainage, venting, and error history can also affect performance.']
+    ['What should I do if the water heater is leaking?', 'Call promptly. If water is actively spreading and the correct shutoff can be reached safely, limiting the water supply may reduce damage.'],
+    ['Does a tankless water heater need maintenance?', 'Yes. Maintenance varies by manufacturer and water conditions, but periodic inspection and descaling may be necessary.']
   ],
   related: ['leak-pipe', 'gas-line', 'water-treatment', 'fixtures'],
-  cta: 'Need help getting dependable hot water back?'
+  cta: 'No hot water? Call for same-day help.'
 };
 
 window.FKServiceRevisionData['sump-pump'] = {
@@ -81,16 +80,15 @@ window.FKServiceRevisionData['sump-pump'] = {
   heroPosition: 'center 48%',
   supportImage: 'images/dsc09538.webp',
   decisionImage: 'images/team-six-techs-v16.jpg',
-  eyebrow: 'Sump pumps and backup protection',
-  h1: 'Keep the sump system ready before the water starts rising.',
-  lead: 'Pump testing, repair, replacement, alarms, discharge corrections, and backup planning for basements and lower levels throughout Macomb, Oakland, and Wayne counties.',
+  eyebrow: 'Sump pumps · battery backups',
+  h1: 'Sump Pump Repair, Replacement & Battery Backup Installation.',
+  lead: 'Michigan storms don\'t wait. Frost & Kretsch Plumbing tests, repairs, and replaces sump pumps and installs battery backups so your basement stays dry when the power goes out.',
   introTitle: 'The pump is only one part of the system.',
   paragraphs: [
-    'A reliable sump setup depends on the basin, pump, float, check valve, electrical supply, discharge line, exterior outlet, alarm, and backup protection working together. A motor can make noise without moving enough water.',
-    'A new pump can still fail if the float sticks, the check valve is installed incorrectly, or the discharge line is restricted, disconnected, or frozen. The visit should begin with a functional test and inspection of the connected components.',
-    'Frost & Kretsch Plumbing coordinates sump service from 47212 Jefferson Ave, Chesterfield, MI 48047 and serves homes and businesses throughout Macomb, Oakland, and Wayne counties.'
+    'A sump pump is more than the pump. The float switch, check valve, discharge line, and power supply all have to work. We test the whole system, not just whether the motor turns on.',
+    'If your pump is old, runs constantly, or you\'ve lost power in a storm before, a battery backup and a high-water alarm are cheap insurance compared to a flooded basement.'
   ],
-  callout: 'Call promptly if water is rising near the basement floor, the pump will not start, or the system has stopped moving water during wet conditions. Stay away from electrical equipment in standing water.',
+  callout: 'Water rising in the pit and the pump isn\'t running? Call (586) 675-0097 now. Stay out of standing water near outlets or cords.',
   warningSigns: [
     'The pump hums but does not move water',
     'The pump cycles rapidly, runs continuously, or fails to start',
@@ -114,7 +112,7 @@ window.FKServiceRevisionData['sump-pump'] = {
   decisionTitle: 'Repair, replace, or add backup protection?',
   decisionParagraphs: [
     'Repair may be appropriate when a serviceable float, check valve, connection, or discharge component is causing the problem and the pump is otherwise operating correctly.',
-    'Replacement may be safer when the pump fails testing, has unreliable controls, cannot keep up with normal inflow, shows significant wear, or no longer fits the basin and discharge conditions. Backup equipment addresses a different risk: loss of power or loss of the primary pump.'
+    'Replacement may be safer when the pump fails testing, has unreliable controls, cannot keep up with normal inflow, shows significant wear, or no longer fits the basin and discharge conditions.'
   ],
   decisionBullets: [
     'Pump condition and tested flow',
@@ -142,12 +140,12 @@ window.FKServiceRevisionData['sump-pump'] = {
   faqs: [
     ['When should a sump pump be replaced?', 'Replacement may be appropriate when the pump fails testing, cannot keep up with normal inflow, has unreliable controls, shows significant wear, or no longer fits the system requirements.'],
     ['Why does the pump run constantly?', 'Continuous operation can result from heavy inflow, a stuck float, failed check valve, undersized equipment, a restricted discharge, or water returning toward the basin.'],
-    ['Can a sump pump prevent every basement water problem?', 'No. A sump system manages water that reaches the basin. Surface drainage, foundation openings, plumbing leaks, sewer backups, and other moisture sources require separate evaluation.'],
-    ['Will a battery backup run through a long outage?', 'Runtime varies with battery capacity and condition, pump demand, and how quickly water enters the basin. A backup is not unlimited protection.'],
+    ['Can a sump pump prevent every basement water problem?', 'No. A sump system manages water that reaches the basin.'],
+    ['Will a battery backup run through a long outage?', 'Runtime varies with battery capacity and condition, pump demand, and how quickly water enters the basin.'],
     ['How often should I test the system?', 'Test before wet seasons and after service, outages, or long idle periods. Follow the equipment instructions and keep the basin and discharge path safely accessible.']
   ],
   related: ['emergency', 'leak-pipe', 'sewer-camera', 'drain-cleaning'],
-  cta: 'Is your sump system ready for the next heavy rain?'
+  cta: 'Is your sump pump ready for the next storm?'
 };
 
 window.FKServiceRevisionData['leak-pipe'] = {
@@ -155,16 +153,15 @@ window.FKServiceRevisionData['leak-pipe'] = {
   heroPosition: 'center 48%',
   supportImage: 'images/leak-shutoff-v4.jpg',
   decisionImage: 'images/dsc09367.webp',
-  eyebrow: 'Leak detection and pipe repair',
-  h1: 'Find the source of hidden water and repair the pipe that failed.',
-  lead: 'Careful leak investigation and pipe repair for water appearing in walls, ceilings, floors, cabinets, utility areas, and below concrete slabs.',
+  eyebrow: 'Leak detection · pipe repair',
+  h1: 'Water Leak Detection, Slab Leak & Pipe Repair.',
+  lead: 'Wet ceiling, warm spot on the floor, or a water bill that suddenly jumped? Frost & Kretsch Plumbing tracks down hidden leaks and repairs the pipe, with as little cutting into walls and floors as possible.',
   introTitle: 'Visible water is not always directly below the failed pipe.',
   paragraphs: [
-    'Water can travel along framing, concrete, insulation, cabinets, and utility penetrations before it becomes visible. The investigation begins with timing, affected rooms, fixture use, meter behavior, system pressure, recent work, and construction around the suspected line.',
-    'Accessible piping and fixtures are inspected before finished surfaces are opened. Depending on the condition, the technician may isolate fixtures or branches, check pressure, review meter movement, map moisture, or use acoustic and thermal clues.',
-    'These tools can narrow the source, but no responsible company should promise that every hidden failure can be confirmed without limited access. The goal is to reduce unnecessary opening and create a repair plan based on the best available evidence.'
+    'Water travels. The stain you see is often several feet from the pipe that\'s actually leaking. We use meter checks, pressure tests, and moisture and thermal tools to narrow it down before opening anything.',
+    'Once we find it, we fix it. That might be a single section of pipe, a reroute around a slab leak, or replacing old galvanized or failing lines when patching no longer makes sense.'
   ],
-  callout: 'If water is actively spreading and the correct shutoff can be reached safely, limiting the supply may reduce damage. Do not enter standing water near electrical hazards, and call for guidance if the shutoff is unknown or inaccessible.',
+  callout: 'Active leak? Shut off the main water valve and call (586) 675-0097. Keep away from water near light fixtures or outlets.',
   warningSigns: [
     'The water meter moves when all known fixtures and water uses are off',
     'A wall, ceiling, cabinet, or floor stays damp without an obvious source',
@@ -215,29 +212,28 @@ window.FKServiceRevisionData['leak-pipe'] = {
   ],
   faqs: [
     ['Can every leak be found without opening a wall or floor?', 'No. Detection tools can narrow the source, but some failures require limited access to confirm the exact pipe and complete a durable repair.'],
-    ['Can a high water bill be caused by a hidden leak?', 'Yes, but usage changes, irrigation, fixtures, and meter issues can also affect a bill. Unexpected meter movement when known water uses are off is useful diagnostic information.'],
-    ['What are signs of a slab leak?', 'Possible signs include unexplained meter movement, warm or damp floor areas, reduced pressure, sound of running water, or moisture near the slab edge. These symptoms can have other causes and require diagnosis.'],
+    ['Can a high water bill be caused by a hidden leak?', 'Yes, but usage changes, irrigation, fixtures, and meter issues can also affect a bill.'],
+    ['What are signs of a slab leak?', 'Possible signs include unexplained meter movement, warm or damp floor areas, reduced pressure, sound of running water, or moisture near the slab edge.'],
     ['Will you repair the wall or floor after opening it?', 'The plumbing scope should identify the access required and the restoration included. Drywall, flooring, tile, cabinetry, concrete finishing, or water-damage restoration may require separate coordination.'],
     ['Do you repair the pipe after locating the leak?', 'Yes. Repair options depend on material, location, access, system condition, and whether a localized repair or reroute is more appropriate.']
   ],
   related: ['emergency', 'fixtures', 'water-heater', 'sump-pump'],
-  cta: 'Seeing water without an obvious source?'
+  cta: 'Seeing water and can\'t find the source? Call us.'
 };
 
 window.FKServiceRevisionData['gas-line'] = {
   hero: 'images/tech-navy-f350-v16.jpg',
   heroPosition: 'center 44%',
   supportImage: 'images/team-crew-van-close-v16.jpg',
-  eyebrow: 'Gas piping service',
-  h1: 'Gas piping work planned around safety, appliance demand, and the complete system.',
-  lead: 'Gas line evaluation, repair, replacement, and new-appliance piping for homes and businesses across Macomb, Oakland, and Wayne counties.',
+  eyebrow: 'Gas line service',
+  h1: 'Gas Line Installation & Gas Line Repair.',
+  lead: 'Adding a gas range, dryer, generator, or outdoor kitchen? Need a gas line repaired? Frost & Kretsch Plumbing installs, repairs, and pressure-tests gas piping for homes and businesses across Southeast Michigan.',
   introTitle: 'Suspected gas leak? Leave first and call from a safe location.',
   paragraphs: [
-    'If you smell gas or suspect an active release, leave the area immediately. Do not operate switches, flames, engines, phones, or anything that may create a spark near the suspected leak.',
-    'Call the gas utility or emergency services from a safe location and do not re-enter until the appropriate authority says it is safe. Routine plumbing scheduling comes after the immediate hazard has been addressed.',
-    'Planned gas work begins with the appliance demand, total connected load, pipe size and material, route, shutoffs, equipment requirements, venting coordination, access, testing, permits, and inspection.'
+    'A new appliance often needs more than a short extension off the nearest line. We size the pipe for the total gas load in the building so every appliance gets the pressure it needs.',
+    'We pull the permits, pressure-test the work, and coordinate inspection. You get gas work done by a licensed Michigan plumbing contractor, with no shortcuts.'
   ],
-  callout: 'Do not use a flame or a do-it-yourself test to search for a gas leak. Leave the area and contact the gas utility or emergency services from a safe location.',
+  callout: 'Smell gas? Don\'t flip switches or use your phone inside. Leave the building, then call the gas utility or 911 from outside.',
   warningSigns: [
     'A sulfur or rotten-egg odor is present near gas equipment or piping',
     'A gas appliance is being added, moved, or replaced with different demand',
@@ -260,7 +256,7 @@ window.FKServiceRevisionData['gas-line'] = {
   ],
   decisionTitle: 'Extend the existing system or modify it for the added load?',
   decisionParagraphs: [
-    'Adding a gas appliance is not only a matter of extending the nearest pipe. Pipe length, diameter, material, fittings, pressure, and every connected appliance affect available capacity.',
+    'Adding a gas appliance is not only a matter of extending the nearest pipe.',
     'The existing system may need modification when the added demand exceeds its capacity or when the proposed route, shutoffs, condition, testing, or inspection requirements cannot be satisfied by a simple extension.'
   ],
   decisionBullets: [
@@ -287,30 +283,29 @@ window.FKServiceRevisionData['gas-line'] = {
     ['Renovations and additions', 'Confirm routes and appliance specifications before walls, ceilings, cabinetry, or finishes make access more difficult.']
   ],
   faqs: [
-    ['What should I do if I smell gas?', 'Leave the area immediately, avoid flames and electrical switches, and call the gas utility or emergency services from a safe location. Do not attempt to locate the leak yourself.'],
+    ['What should I do if I smell gas?', 'Leave the area immediately, avoid flames and electrical switches, and call the gas utility or emergency services from a safe location.'],
     ['Can you install a gas line for a new appliance?', 'Yes, when the existing system has capacity and the route, pipe sizing, shutoffs, appliance requirements, permits, and inspection can be addressed correctly.'],
-    ['Can you connect a customer-supplied gas appliance?', 'The equipment, location, existing capacity, shutoff, connector, venting, manufacturer requirements, and permit needs must be reviewed first. Specialized startup may involve the appliance contractor.'],
-    ['Why does pipe sizing matter?', 'Gas piping must deliver enough fuel to all connected appliances at the required pressure. Pipe length, diameter, material, fittings, and total demand affect capacity.'],
+    ['Can you connect a customer-supplied gas appliance?', 'The equipment, location, existing capacity, shutoff, connector, venting, manufacturer requirements, and permit needs must be reviewed first.'],
+    ['Why does pipe sizing matter?', 'Gas piping must deliver enough fuel to all connected appliances at the required pressure.'],
     ['Does gas line work require a permit?', 'Requirements depend on location and scope. Frost & Kretsch Plumbing will identify permit and inspection needs for the planned work.']
   ],
   related: ['emergency', 'water-heater', 'fixtures', 'commercial'],
-  cta: 'Planning gas piping or dealing with a confirmed repair need?'
+  cta: 'Planning a new gas appliance? Let\'s get it piped right.'
 };
 
 window.FKServiceRevisionData['water-treatment'] = {
   hero: 'images/softener-service.jpg',
   heroPosition: 'center 48%',
   supportImage: 'images/water-heater-recovery-v4.png',
-  eyebrow: 'Water softening and filtration',
-  h1: 'Choose water treatment for the problem you actually have.',
-  lead: 'Water softener and whole-home filtration planning based on the water source, verified concern, household demand, available space, and ongoing maintenance.',
+  eyebrow: 'Water softeners · whole-home filtration',
+  h1: 'Water Softener Installation & Whole-Home Water Filtration.',
+  lead: 'Scale on your fixtures, spotty dishes, or water that smells or tastes off? Frost & Kretsch Plumbing installs and services water softeners and whole-home filters matched to what\'s actually in your water.',
   introTitle: 'Softening and filtration solve different problems.',
   paragraphs: [
-    'A conventional water softener primarily reduces hardness minerals such as calcium and magnesium. That can reduce scale and improve soap performance, but a softener is not designed to remove every contaminant, taste, odor, or particle.',
-    'Whole-home filters use selected media to address defined concerns such as sediment or chlorine taste and odor. Iron, sulfur odor, unusual discoloration, health-related concerns, and private-well water may require appropriate laboratory testing before equipment is selected.',
-    'Treatment should follow the available evidence instead of relying on a generic equipment package. The system must also support the property’s flow demand without creating an unnecessary pressure drop.'
+    'Softeners and filters solve different problems. A softener removes the hardness minerals that leave scale. A filter targets sediment, chlorine taste, or odor. Well water and iron often need testing first.',
+    'We\'ll recommend the simplest setup that fixes the problem, size it for your household, and explain the upkeep (salt, filters, service) before you decide.'
   ],
-  callout: 'Water treatment equipment should never be presented as a cure-all. Health or safety concerns require appropriate testing and a system selected for the identified condition.',
+  callout: 'If you\'re worried about health-related contaminants, get the water tested first. A softener alone doesn\'t make water safe to drink.',
   warningSigns: [
     'White scale returns quickly on fixtures, glass, or water-heating equipment',
     'Soap performs poorly or laundry feels affected by hard water',
@@ -334,7 +329,7 @@ window.FKServiceRevisionData['water-treatment'] = {
   decisionTitle: 'Softener, filter, combined system, or no whole-home equipment?',
   decisionParagraphs: [
     'The correct answer depends on the actual water concern. Hardness, sediment, chlorine taste, iron, odor, and health-related contaminants are different problems and do not use one interchangeable device.',
-    'Some concerns may be handled at one drinking-water fixture, while others justify treatment at the main supply. The decision should balance evidence, flow, pressure, maintenance, space, drainage, and the owner’s goals.'
+    'Some concerns may be handled at one drinking-water fixture, while others justify treatment at the main supply.'
   ],
   decisionBullets: [
     'Municipal water or private-well source',
@@ -368,23 +363,22 @@ window.FKServiceRevisionData['water-treatment'] = {
     ['What maintenance should I expect?', 'Maintenance depends on the system. It may include adding salt, replacing cartridges, cleaning components, replenishing media, monitoring pressure, and following manufacturer service intervals.']
   ],
   related: ['water-heater', 'fixtures', 'leak-pipe', 'commercial'],
-  cta: 'Want a water-treatment plan based on the actual concern?'
+  cta: 'Want better water? Let\'s figure out what you need.'
 };
 
 window.FKServiceRevisionData.fixtures = {
   hero: 'images/residential-uniform-v3.png',
   heroPosition: 'center 48%',
   supportImage: 'images/residential-service.jpg',
-  eyebrow: 'Kitchen and bathroom fixture plumbing',
-  h1: 'Repair unreliable fixtures and install replacements without overlooking the plumbing behind them.',
-  lead: 'Toilet, faucet, sink, vanity, kitchen, bathroom, shutoff, supply, and drain work for everyday repairs and planned fixture upgrades.',
+  eyebrow: 'Toilets · faucets · kitchens · bathrooms',
+  h1: 'Toilet Repair, Faucet Repair & Fixture Installation.',
+  lead: 'Running toilet, dripping faucet, leak under the sink, or a new vanity to put in? Frost & Kretsch Plumbing handles everyday fixture repairs and replacements in kitchens and bathrooms.',
   introTitle: 'A fixture problem may begin at the visible part—or in the connections below and behind it.',
   paragraphs: [
-    'A running toilet may involve the fill valve, flapper, flush valve, float, or water level. Moisture at the base can come from the seal, flange, tank, supply, shutoff, condensation, or nearby plumbing.',
-    'Faucet problems may involve cartridges, stems, seals, aerators, mounting hardware, supply lines, or shutoff valves. Water below a sink may come from the faucet body, supplies, drain assembly, disposal connection, dishwasher connection, trap, or sink seal.',
-    'The fixture and its accessible connections should be checked before repair or replacement is chosen. That helps prevent a new toilet, faucet, sink, or vanity from being installed over an unresolved drain, shutoff, flange, or alignment problem.'
+    'Many fixture problems start behind or under the fixture: a worn shutoff valve, a cracked supply line, or a bad wax ring. We fix the fixture and check the connections around it so you\'re not calling back next month.',
+    'We repair and install toilets, faucets, sinks, garbage disposals, and vanities. Old shutoffs and supply lines can be replaced during the same visit.'
   ],
-  callout: 'Call promptly when water is spreading into a cabinet, wall, floor, or room below. Stop using a fixture that is actively leaking, unstable, or backing up until the source can be evaluated.',
+  callout: 'Toilet overflowing or a supply line spraying? Turn the shutoff valve behind or under the fixture clockwise and call (586) 675-0097.',
   warningSigns: [
     'A toilet runs, rocks, leaks at the base, refills slowly, or clogs repeatedly',
     'A faucet drips, becomes difficult to operate, loses flow, or leaks below the cabinet',
@@ -435,11 +429,11 @@ window.FKServiceRevisionData.fixtures = {
   ],
   faqs: [
     ['Should I repair or replace a leaking toilet?', 'The answer depends on the leak source, bowl and tank condition, flange, available parts, water use, appearance, and whether the fixture has recurring problems.'],
-    ['Why does my toilet keep clogging?', 'Recurring clogs can involve the fixture trapway, an object, drain condition, venting, low flush performance, or a larger branch or sewer problem. The pattern and other affected fixtures help determine the next step.'],
+    ['Why does my toilet keep clogging?', 'Recurring clogs can involve the fixture trapway, an object, drain condition, venting, low flush performance, or a larger branch or sewer problem.'],
     ['Can you install a customer-supplied faucet or toilet?', 'Often, yes. Confirm the model, included parts, compatibility, condition, and any warranty limitations when scheduling.'],
     ['Can old shutoff valves and supply lines be replaced during installation?', 'Yes, when included in the agreed scope and access allows. Corroded, seized, leaking, or incompatible shutoffs and supplies should be discussed before the new fixture is connected.'],
-    ['Do you install garbage disposals?', 'Fixture-plumbing work can include disposal replacement or connection when the sink, drain arrangement, electrical provision, equipment, and local requirements are suitable. Electrical changes may require a qualified electrician.']
+    ['Do you install garbage disposals?', 'Fixture-plumbing work can include disposal replacement or connection when the sink, drain arrangement, electrical provision, equipment, and local requirements are suitable.']
   ],
   related: ['leak-pipe', 'drain-cleaning', 'water-treatment', 'sewer-camera'],
-  cta: 'Need a fixture repaired or a replacement installed correctly?'
+  cta: 'Fixture acting up? We\'ll fix it right.'
 };
