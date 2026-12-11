@@ -66,13 +66,13 @@
           .replace(/Chesterfield headquarters/gi,'Chesterfield location')
           .replace(/ across Macomb, Oakland, and Wayne counties from its Chesterfield location/gi,' across Macomb, Oakland, and Wayne counties')
           .replace(/Chesterfield-based plumbing company/gi,'local plumbing company')
-          .replace(/A Chesterfield-based plumbing team\./gi,'A local plumbing team.')
+          .replace(/A Tri-County plumbing team\./gi,'A local plumbing team.')
           .replace(/the Chesterfield team/gi,'the plumbing team')
           .replace(/All calls are coordinated through Frost & Kretsch Plumbing at 47212 Jefferson Ave, Chesterfield, MI 48047\. Call \(586\) 675-0097/gi,'Call (586) 675-0097');
       });
       root.querySelectorAll('.sidebar-card').forEach(card=>{
         const heading=card.querySelector('h2,h3')?.textContent.trim()||'';
-        if(/^(Company headquarters|Service base|Chesterfield dispatch base)$/i.test(heading))card.remove();
+        if(/^(Company headquarters|Service base|Our locations)$/i.test(heading))card.remove();
       });
       root.querySelectorAll('aside.sidebar').forEach(sidebar=>{
         if(!sidebar.children.length)sidebar.remove();
