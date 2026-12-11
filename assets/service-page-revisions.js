@@ -222,7 +222,7 @@
       if(['reviews','financing-coupons'].includes(new URL(card.href).searchParams.get('slug')))card.remove();
     });
     const statusCount=document.querySelector('.review-status-summary .status-changed');
-    if(statusCount)statusCount.textContent='33 pages ready for review';
+    if(statusCount)statusCount.textContent=`${document.querySelectorAll('#review-grid .review-card').length} pages ready for review`;
     const revisions={
       emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.4'],
       'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.4'],

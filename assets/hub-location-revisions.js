@@ -31,9 +31,9 @@
 
   const urgentCallout = () => `<div class="callout"><strong>Call now for an urgent condition:</strong> active water release, sewage entering the property, burst piping, a failed sump system during rising water, or loss of essential plumbing. Avoid electrical hazards, contaminated water, and unsafe access while you wait.</div>`;
 
-  const allCoreSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'sump-pump', 'leak-pipe', 'gas-line', 'water-treatment', 'fixtures', 'commercial'];
+  const allCoreSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'sump-pump', 'leak-pipe', 'gas-line', 'water-treatment', 'fixtures', 'backflow', 'commercial'];
   const residentialSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'sump-pump', 'leak-pipe', 'gas-line', 'water-treatment', 'fixtures'];
-  const commercialSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'leak-pipe', 'gas-line', 'water-treatment', 'fixtures'];
+  const commercialSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'leak-pipe', 'gas-line', 'water-treatment', 'fixtures', 'backflow'];
   const locationServiceSlugs = ['emergency', 'drain-cleaning', 'sewer-camera', 'sewer-line', 'water-heater', 'sump-pump', 'leak-pipe', 'fixtures'];
 
   function websitePagesOverview() {
@@ -48,13 +48,13 @@
         ['Sewer Cleaning & Camera Inspection', 'sewer-camera'], ['Sewer Line Repair & Replacement', 'sewer-line'],
         ['Water Heater Service', 'water-heater'], ['Sump Pump & Battery Backup', 'sump-pump'],
         ['Leak Detection & Pipe Repair', 'leak-pipe'], ['Gas Line Service', 'gas-line'],
-        ['Water Softener & Filtration', 'water-treatment'], ['Kitchen, Bath, Toilet & Fixture Plumbing', 'fixtures']
+        ['Water Softener & Filtration', 'water-treatment'], ['Kitchen, Bath, Toilet & Fixture Plumbing', 'fixtures'], ['Backflow Testing & Prevention', 'backflow']
       ]],
       ['Service areas', [
         ['Service Area Overview', 'service-areas'], ['Chesterfield', 'chesterfield'], ['Warren', 'warren'],
         ['Sterling Heights', 'sterling-heights'], ['Clinton Township', 'clinton-township'], ['St. Clair Shores', 'st-clair-shores'],
         ['Troy', 'troy'], ['Rochester Hills', 'rochester-hills'], ['Southfield', 'southfield'], ['Grosse Pointe', 'grosse-pointe']
-      ]],
+      ].concat((window.FKNewCitySlugs || []).map(slug => [locationPages[slug].city, slug]))],
       ['Website information', [
         ['Privacy Policy', 'privacy'], ['Terms & Conditions', 'terms'], ['Careers & Application', 'application']
       ]]
@@ -85,7 +85,7 @@
 
   function serviceAreaRevision() {
     const countyGroups = [
-      ['Macomb County', [['Chesterfield', 'chesterfield'], ['Warren', 'warren'], ['Sterling Heights', 'sterling-heights'], ['Clinton Township', 'clinton-township'], ['St. Clair Shores', 'st-clair-shores']]],
+      ['Macomb County', [['Chesterfield', 'chesterfield'], ['Warren', 'warren'], ['Sterling Heights', 'sterling-heights'], ['Clinton Township', 'clinton-township'], ['St. Clair Shores', 'st-clair-shores']].concat((window.FKNewCitySlugs || []).map(slug => [locationPages[slug].city, slug]))],
       ['Oakland County', [['Troy', 'troy'], ['Rochester Hills', 'rochester-hills'], ['Southfield', 'southfield']]],
       ['Wayne County', [['Grosse Pointe coverage', 'grosse-pointe']]]
     ];
@@ -195,6 +195,7 @@
       ]
     }
   };
+  Object.assign(cityExtras, window.FKCityExtras || {});
   function cityExtraSection(city) {
     const extra = cityExtras[city];
     if (!extra) return '';
@@ -229,6 +230,9 @@
     'Grosse Pointe': ['st-clair-shores', 'warren']
   };
   const cityNames = {'chesterfield':'Chesterfield','warren':'Warren','sterling-heights':'Sterling Heights','clinton-township':'Clinton Township','st-clair-shores':'St. Clair Shores','troy':'Troy','rochester-hills':'Rochester Hills','southfield':'Southfield','grosse-pointe':'Grosse Pointe'};
+  Object.assign(nearbyCities, window.FKNearby ? Object.fromEntries(Object.entries(window.FKNearby).map(([slug, list]) => [(window.FKCityNames || {})[slug], list])) : {});
+  Object.entries(window.FKNearbyAdd || {}).forEach(([city, list]) => { nearbyCities[city] = (nearbyCities[city] || []).concat(list); });
+  Object.assign(cityNames, window.FKCityNames || {});
   function nearbyCitiesCard(city) {
     const list = nearbyCities[city] || [];
     if (!list.length) return '';
@@ -236,7 +240,7 @@
   }
 
   function richerLocationPage(data) {
-    return `${header()}<main id="main"><section class="hero" style="--hero:url('${data.hero}');--hero-position:${data.position}"><div class="wrap"><div class="hero-content"><div class="eyebrow">${esc(data.eyebrow)}</div><h1>${esc(data.h1)}</h1><p>${esc(data.intro)}</p><div class="hero-actions"><a class="btn btn-primary phone-cta" href="${business.phoneHref}">Call ${business.phoneDisplay}</a><a class="btn btn-secondary" href="${pageUrl('contact')}">Request service</a></div></div></div></section>${trustBar()}<section class="section"><div class="wrap content-grid"><article class="article-copy"><div class="eyebrow">Local plumbing notes for ${esc(data.city)}</div><h2>Property age, access, and drainage history shape the right response.</h2><p>${esc(data.local)}</p><p>When you call, tell us what you are seeing, when it started, and whether it gets worse in heavy rain or heavy use. Our plumbers serve ${esc(data.city)} homes and businesses 24/7.</p><h2>Common reasons customers call from ${esc(data.city)}</h2><ul>${data.calls.map(item => `<li>${esc(item)}</li>`).join('')}</ul>${urgentCallout()}</article><aside class="sidebar"><div class="sidebar-card"><h3>Plumbing services</h3>${serviceLinks(locationServiceSlugs)}</div>${nearbyCitiesCard(data.city)}<div class="sidebar-card"><h3>Serving the Tri-County area</h3><p>Frost &amp; Kretsch Plumbing<br>${business.address}</p><a href="${business.phoneHref}">${business.phoneDisplay}</a>${data.city === 'Warren' ? '' : `<p><small>This service-area page does not represent a separate ${esc(data.city)} office.</small></p>`}</div></aside></div></section>${cityExtraSection(data.city)}<section class="section section-alt"><div class="wrap"><div class="section-head"><div><div class="eyebrow">${esc(data.city)} property context</div><h2 class="section-title">Local details worth sharing when you call.</h2></div><p class="lead">These notes help customers describe the property and help the plumbing team prepare the visit.</p></div><div class="principle-grid">${data.issues.map(([title, copy]) => `<article class="principle-card"><h3>${esc(title)}</h3><p>${esc(copy)}</p></article>`).join('')}</div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What to expect</div><h2 class="section-title">Service prepared around the address and the condition.</h2></div></div>${processCards([['Confirm the property', 'Share the exact address, property type, on-site contact, and any association or access requirements.'], ['Describe the full problem', 'Identify every fixture, room, or system affected and whether the symptoms are active, recurring, or related to weather or heavy use.'], ['Inspect before larger work', 'The technician evaluates the connected system and gathers evidence before recommending replacement, excavation, or extensive opening.'], ['Review the completed service', 'Understand what was found, what was completed, and any maintenance, monitoring, restoration, or future work that remains.']])}</div></section><section class="section section-alt"><div class="wrap content-grid"><article class="article-copy"><div class="eyebrow">Homes and commercial properties</div><h2>Service for different building types.</h2><p>Frost &amp; Kretsch Plumbing serves eligible homes, condominiums, multifamily buildings, businesses, facilities, and managed properties in ${esc(data.city)}. Access, shared piping, finished areas, operating hours, and shutdown requirements can affect the service plan.</p><p>All ${esc(data.city)} calls are handled from the headquarters at ${business.address}. No separate office or street address is represented in ${esc(data.city)}.</p></article><aside class="sidebar"><div class="sidebar-card"><h3>Need help choosing a service?</h3><p>Call with the complete symptoms and the team will help identify the appropriate first step.</p><a class="btn btn-primary btn-small" href="${business.phoneHref}">${business.phoneDisplay}</a></div></aside></div></section>${faq(cityFaqs(data))}${reviewProof()}${cta(`Request plumbing service for a ${data.city} property`)}</main>${footer()}`;
+    return `${header()}<main id="main"><section class="hero" style="--hero:url('${data.hero}');--hero-position:${data.position}"><div class="wrap"><div class="hero-content"><div class="eyebrow">${esc(data.eyebrow)}</div><h1>${esc(data.h1)}</h1><p>${esc(data.intro)}</p><div class="hero-actions"><a class="btn btn-primary phone-cta" href="${business.phoneHref}">Call ${business.phoneDisplay}</a><a class="btn btn-secondary" href="${pageUrl('contact')}">Request service</a></div></div></div></section>${trustBar()}<section class="section"><div class="wrap content-grid"><article class="article-copy"><div class="eyebrow">Local plumbing notes for ${esc(data.city)}</div><h2>Property age, access, and drainage history shape the right response.</h2><p>${esc(data.local)}</p><p>When you call, tell us what you are seeing, when it started, and whether it gets worse in heavy rain or heavy use. Our plumbers serve ${esc(data.city)} homes and businesses 24/7.</p><h2>Common reasons customers call from ${esc(data.city)}</h2><ul>${data.calls.map(item => `<li>${esc(item)}</li>`).join('')}</ul>${urgentCallout()}</article><aside class="sidebar"><div class="sidebar-card"><h3>Plumbing services</h3>${serviceLinks(locationServiceSlugs)}</div>${nearbyCitiesCard(data.city)}<div class="sidebar-card"><h3>Serving the Tri-County area</h3><p>Frost &amp; Kretsch Plumbing<br>${business.address}</p><a href="${business.phoneHref}">${business.phoneDisplay}</a></div></aside></div></section>${cityExtraSection(data.city)}<section class="section section-alt"><div class="wrap"><div class="section-head"><div><div class="eyebrow">${esc(data.city)} property context</div><h2 class="section-title">Local details worth sharing when you call.</h2></div><p class="lead">These notes help customers describe the property and help the plumbing team prepare the visit.</p></div><div class="principle-grid">${data.issues.map(([title, copy]) => `<article class="principle-card"><h3>${esc(title)}</h3><p>${esc(copy)}</p></article>`).join('')}</div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What to expect</div><h2 class="section-title">Service prepared around the address and the condition.</h2></div></div>${processCards([['Confirm the property', 'Share the exact address, property type, on-site contact, and any association or access requirements.'], ['Describe the full problem', 'Identify every fixture, room, or system affected and whether the symptoms are active, recurring, or related to weather or heavy use.'], ['Inspect before larger work', 'The technician evaluates the connected system and gathers evidence before recommending replacement, excavation, or extensive opening.'], ['Review the completed service', 'Understand what was found, what was completed, and any maintenance, monitoring, restoration, or future work that remains.']])}</div></section><section class="section section-alt"><div class="wrap content-grid"><article class="article-copy"><div class="eyebrow">Homes and commercial properties</div><h2>Service for different building types.</h2><p>Frost &amp; Kretsch Plumbing serves eligible homes, condominiums, multifamily buildings, businesses, facilities, and managed properties in ${esc(data.city)}. Access, shared piping, finished areas, operating hours, and shutdown requirements can affect the service plan.</p><p>All ${esc(data.city)} calls are handled from the headquarters at ${business.address}. No separate office or street address is represented in ${esc(data.city)}.</p></article><aside class="sidebar"><div class="sidebar-card"><h3>Need help choosing a service?</h3><p>Call with the complete symptoms and the team will help identify the appropriate first step.</p><a class="btn btn-primary btn-small" href="${business.phoneHref}">${business.phoneDisplay}</a></div></aside></div></section>${faq(cityFaqs(data))}${reviewProof()}${cta(`Request plumbing service for a ${data.city} property`)}</main>${footer()}`;
   }
 
   function grossePointeCoveragePage(data) {
@@ -257,6 +261,7 @@
   renderers['rochester-hills'] = () => richerLocationPage(locationPages['rochester-hills']);
   renderers.southfield = () => richerLocationPage(locationPages.southfield);
   renderers['grosse-pointe'] = () => grossePointeCoveragePage(locationPages['grosse-pointe']);
+  (window.FKNewCitySlugs || []).forEach(slug => { renderers[slug] = () => richerLocationPage(locationPages[slug]); });
 
   ['architecture', 'services', 'residential', 'commercial', 'service-areas', 'chesterfield', 'warren', 'sterling-heights', 'clinton-township', 'st-clair-shores', 'troy', 'rochester-hills', 'southfield', 'grosse-pointe'].forEach(slug => {
     const render = renderers[slug];
@@ -347,7 +352,7 @@
 }());
 
 (function cleanHubAndLocationBoilerplate(){
-  const slugs=['architecture','services','residential','commercial','service-areas','chesterfield','warren','sterling-heights','clinton-township','st-clair-shores','troy','rochester-hills','southfield','grosse-pointe'];
+  const slugs=['architecture','services','residential','commercial','service-areas','chesterfield','warren','sterling-heights','clinton-township','st-clair-shores','troy','rochester-hills','southfield','grosse-pointe'].concat(window.FKNewCitySlugs || []);
   const boilerplateCard=/^(Chesterfield headquarters|Headquarters|Our locations|Service base|Serving the Tri-County area|Need help choosing\??|Need help choosing a service\??|Urgent commercial condition\??)$/i;
   const boilerplateParagraph=/does not represent a separate|no separate office or street address|handled from the headquarters|additional offices or street addresses|there is no Frost & Kretsch Plumbing office represented/i;
 

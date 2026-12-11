@@ -32,3 +32,4 @@
 .city-extra{padding-top:0}
 .city-extra .article-copy{max-width:860px;margin:0 auto}
 .city-extra .article-copy h2{margin-top:0}
+.city-extra .article-copy h2{overflow-wrap:break-word}
