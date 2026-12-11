@@ -16,7 +16,7 @@
   }
 
   reviewsSection=function ghlReviewWidgetSection(){
-    return `<section class="section review-section review-widget-section"><div class="wrap"><h2 class="sr-only">Recent customer reviews</h2>${reviewWidgetMarkup()}</div></section>`;
+    return `<section class="section review-section review-widget-section"><div class="wrap"><div class="review-band"><div class="review-band-head"><div class="review-score" aria-label="Rated 4.7 out of 5 from 271 Google reviews"><strong>4.7</strong><span class="review-stars" aria-hidden="true">★★★★★</span><small>271 Google reviews</small></div><div class="review-band-copy"><div class="eyebrow">What customers say</div><h2>Trusted by homeowners and businesses across the Tri-County area.</h2></div></div>${reviewWidgetMarkup()}</div></div></section>`;
   };
 
   requestFormSection=function ghlServiceRequestSection(){
@@ -33,6 +33,10 @@
     document.querySelectorAll('.review-section').forEach(section=>{
       if(!section.querySelector('.lc_reviews_widget'))section.outerHTML=reviewsSection();
     });
+    // Move customer reviews up: right after the trust bar, or after the first section on pages without one.
+    const reviewSection=document.querySelector('#app .review-section');
+    const anchor=document.querySelector('#app main > .trust-bar')||document.querySelector('#app main > section:first-of-type');
+    if(reviewSection&&anchor&&anchor!==reviewSection)anchor.after(reviewSection);
     if(slug==='contact'){
       document.querySelectorAll('.contact-form-panel').forEach(panel=>{
         if(panel.querySelector('.contact-form'))panel.outerHTML=serviceFormMarkup();
