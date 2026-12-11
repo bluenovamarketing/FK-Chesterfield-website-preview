@@ -22,7 +22,7 @@
   };
 
   footer=function customerFooter(){
-    return `<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><div class="footer-logo-panel"><img src="assets/images/official-primary-horizontal-transparent.png" alt="Frost &amp; Kretsch Plumbing"></div><p>Residential, commercial, drain, sewer, water-heater, and emergency plumbing across Macomb, Oakland, and Wayne counties.</p><a class="footer-phone" href="${business.phoneHref}">${business.phoneDisplay}</a></div><nav class="footer-col" aria-label="Footer services"><h3>Services</h3><a href="${pageUrl('services')}">All plumbing services</a><a href="${pageUrl('emergency')}">24-hour emergency plumbing</a><a href="${pageUrl('drain-cleaning')}">Drain cleaning &amp; hydro jetting</a><a href="${pageUrl('sewer-camera')}">Sewer &amp; camera inspection</a><a href="${pageUrl('commercial')}">Commercial plumbing</a></nav><nav class="footer-col" aria-label="Footer company links"><h3>Company</h3><a href="${pageUrl('about')}">About</a><a href="${pageUrl('service-areas')}">Service area</a><a href="${pageUrl('financing-coupons')}">Financing &amp; coupons</a><a href="${pageUrl('faq')}">FAQ</a><a href="${pageUrl('blog')}">Blog</a><a href="${pageUrl('contact')}">Contact</a></nav></div><div class="footer-legal"><span>© 2026 Frost &amp; Kretsch Plumbing</span><span class="footer-policy-links"><a href="${pageUrl('privacy')}">Privacy</a><a href="${pageUrl('terms')}">Terms &amp; Conditions</a></span><span>Serving Macomb, Oakland, and Wayne counties</span><span>Designed by Blue Nova Marketing</span></div></div></footer>`;
+    return `<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><div class="footer-logo-panel"><img src="assets/images/official-primary-horizontal-transparent.png" alt="Frost &amp; Kretsch Plumbing"></div><p>Residential, commercial, drain, sewer, water-heater, and emergency plumbing across Macomb, Oakland, and Wayne counties.</p><a class="footer-phone" href="${business.phoneHref}">${business.phoneDisplay}</a></div><nav class="footer-col" aria-label="Footer services"><h3>Services</h3><a href="${pageUrl('services')}">All plumbing services</a><a href="${pageUrl('emergency')}">24-hour emergency plumbing</a><a href="${pageUrl('drain-cleaning')}">Drain cleaning &amp; hydro jetting</a><a href="${pageUrl('sewer-camera')}">Sewer &amp; camera inspection</a><a href="${pageUrl('commercial')}">Commercial plumbing</a></nav><nav class="footer-col" aria-label="Footer company links"><h3>Company</h3><a href="${pageUrl('about')}">About</a><a href="${pageUrl('service-areas')}">Service area</a><a href="${pageUrl('faq')}">FAQ</a><a href="${pageUrl('blog')}">Blog</a><a href="${pageUrl('contact')}">Contact</a></nav></div><div class="footer-legal"><span>© 2026 Frost &amp; Kretsch Plumbing</span><span class="footer-policy-links"><a href="${pageUrl('privacy')}">Privacy</a><a href="${pageUrl('terms')}">Terms &amp; Conditions</a></span><span>Serving Macomb, Oakland, and Wayne counties</span><span>Designed by Blue Nova Marketing</span></div></div></footer>`;
   };
 
   function paragraphList(items){
@@ -219,10 +219,10 @@
   renderReviewHubV4=function renderClientReviewHub(){
     originalReviewHub();
     document.querySelectorAll('#review-grid .review-card').forEach(card=>{
-      if(new URL(card.href).searchParams.get('slug')==='reviews')card.remove();
+      if(['reviews','financing-coupons'].includes(new URL(card.href).searchParams.get('slug')))card.remove();
     });
     const statusCount=document.querySelector('.review-status-summary .status-changed');
-    if(statusCount)statusCount.textContent='34 pages ready for review';
+    if(statusCount)statusCount.textContent='33 pages ready for review';
     const revisions={
       emergency:['Emergency Plumbing','24/7 help for active leaks, backups, failed sump systems, burst piping, and other urgent plumbing problems.','v1.4'],
       'drain-cleaning':['Drain Cleaning & Hydro Jetting','Practical guidance on cabling, hydro jetting, recurring clogs, camera inspection, and repair decisions.','v1.4'],

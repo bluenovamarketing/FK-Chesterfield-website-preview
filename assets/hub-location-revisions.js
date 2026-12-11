@@ -40,7 +40,7 @@
     const pageGroups = [
       ['Main pages', [
         ['Home', 'home'], ['About', 'about'], ['Contact Us', 'contact'],
-        ['Financing & Coupons', 'financing-coupons'], ['Frequently Asked Questions', 'faq'], ['Plumbing Blog', 'blog']
+        ['Frequently Asked Questions', 'faq'], ['Plumbing Blog', 'blog']
       ]],
       ['Choose a plumbing service', [
         ['All Plumbing Services', 'services'], ['Residential Plumbing', 'residential'], ['Commercial Plumbing', 'commercial'],
