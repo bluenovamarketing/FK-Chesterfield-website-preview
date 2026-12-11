@@ -10,7 +10,9 @@ window.FKServiceRevisionData['sewer-camera'] = {
   introTitle: 'One slow drain and a whole-building backup are different problems.',
   paragraphs: [
     'Roots, grease, a sagging section, or a cracked pipe can all cause repeat backups. A camera inspection lets you see the inside of the line yourself, so any repair decision is based on proof, not a guess.',
-    'Most of the time a good cleaning and an inspection are all you need. When the footage shows real damage, we locate it from the surface and walk you through your repair options.'
+    'Most of the time a good cleaning and an inspection are all you need. When the footage shows real damage, we locate it from the surface and walk you through your repair options.',
+    'Many homes in Macomb, Oakland, and Wayne counties still have clay tile or cast iron sewer lines that are 50 to 70 years old. Roots find the joints, cast iron scales and cracks, and sections can sag over time. A camera inspection shows which of these you are dealing with.',
+    'Buying a home? A sewer camera inspection before closing can catch a failing line that a standard home inspection does not cover. We can walk you through the footage and what it means.'
   ],
   warningSigns: [
     'Several drains become slow at about the same time.',
@@ -72,7 +74,9 @@ window.FKServiceRevisionData['sewer-camera'] = {
     ['Can a camera see through a complete blockage?', 'No. A camera needs a passable line and reasonably clear view.'],
     ['Is hydro jetting always better than cabling?', 'No. Cabling and hydro jetting solve different conditions.'],
     ['Does a camera inspection tell me whether the whole sewer needs replacement?', 'Not by itself. The decision should consider the visible defect, location, pipe material, recurring history, cleaning results, access, and condition of the rest of the line.'],
-    ['What should I do while sewage is backing up?', 'Stop using water and fixtures, keep people and pets away from the affected area, and call for service.']
+    ['What should I do while sewage is backing up?', 'Stop using water and fixtures, keep people and pets away from the affected area, and call for service.'],
+    ['Should I get a sewer inspection before buying a house?', 'It is a smart move, especially for older homes. A standard home inspection usually does not look inside the sewer line, and a sewer repair can be one of the most expensive surprises after closing.'],
+    ['Can you tell me where the problem is in my yard?', 'Yes. Our camera has a locator so we can mark the problem section from the surface, including its approximate depth.']
   ],
   related: ['drain-cleaning', 'sewer-line', 'emergency', 'commercial'],
   callout: 'Sewage coming up through a floor drain or toilet? Stop using water in the building and call (586) 675-0097 right away.',
@@ -89,7 +93,9 @@ window.FKServiceRevisionData['sewer-line'] = {
   introTitle: 'A recurring backup does not automatically mean the entire sewer must be replaced.',
   paragraphs: [
     'We start by finding and marking the problem section with a camera and locator. Then we lay out your options, from a spot repair to trenchless lining or pipe bursting to traditional excavation, with what each one involves.',
-    'Our crew does its own digging, so you\'re not juggling a plumber and a separate excavation company. You\'ll know what work is included, what permits are needed, and what the yard or driveway will look like when we\'re done.'
+    'Our crew does its own digging, so you\'re not juggling a plumber and a separate excavation company. You\'ll know what work is included, what permits are needed, and what the yard or driveway will look like when we\'re done.',
+    'Signs your sewer line may need repair include repeated backups after cleaning, sewage smells in the basement or yard, soggy or sunken spots over the line, and gurgling drains throughout the house. Older clay and cast iron lines common in the Tri-County area are the usual suspects.',
+    'Trenchless options can save driveways, landscaping, and sidewalks when the pipe condition allows it. When it does not, traditional excavation gives direct access to the failed pipe. Either way, the camera footage drives the plan.'
   ],
   warningSigns: [
     'Backups return soon after professional cleaning.',
@@ -156,7 +162,9 @@ window.FKServiceRevisionData['sewer-line'] = {
     ['Is trenchless sewer repair always possible?', 'No. Trenchless work depends on pipe material, diameter, alignment, degree of collapse, access points, utilities, bends, connections, and local requirements.'],
     ['Can only the damaged section be repaired?', 'Often, yes, when the failure is localized and the surrounding pipe remains serviceable. Camera evidence, locating, access, and the condition of the full accessible line help determine whether a spot repair is responsible.'],
     ['How disruptive is sewer replacement?', 'Disruption depends on the repair method, depth, route, access, utilities, and surfaces above the line.'],
-    ['Do you handle excavation?', 'Yes. Frost & Kretsch Plumbing can connect sewer diagnosis with planned excavation and underground repair when direct access is the appropriate method.']
+    ['Do you handle excavation?', 'Yes. Frost & Kretsch Plumbing can connect sewer diagnosis with planned excavation and underground repair when direct access is the appropriate method.'],
+    ['How long does a sewer line replacement take?', 'Many residential replacements are completed in one to three days. The timeline depends on the length and depth of the line, the method, permits, and surface restoration.'],
+    ['Will my yard or driveway be torn up?', 'Not always. Trenchless methods need only small access points. When excavation is necessary, we explain exactly where we will dig and what restoration is included.']
   ],
   related: ['sewer-camera', 'drain-cleaning', 'emergency', 'commercial'],
   callout: 'Repeated backups, sewage smells, or soggy spots in the yard can mean a broken sewer line. Call (586) 675-0097 before it gets worse.',

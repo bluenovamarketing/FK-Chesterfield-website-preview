@@ -11,7 +11,9 @@ window.FKServiceRevisionData['water-heater'] = {
   introTitle: 'Hot-water problems are not all caused by the same part.',
   paragraphs: [
     'No hot water can be a bad element, burner, igniter, or gas valve. Hot water that runs out fast often points to sediment or a unit that\'s too small for the house. We find the actual cause before recommending a fix.',
-    'If repair makes sense, we fix it. If the tank is leaking or the unit is near the end of its life, we\'ll size the right replacement for your household and install it to code. That includes venting, gas or electric hookups, and the shutoff valves around it.'
+    'If repair makes sense, we fix it. If the tank is leaking or the unit is near the end of its life, we\'ll size the right replacement for your household and install it to code. That includes venting, gas or electric hookups, and the shutoff valves around it.',
+    'Most tank water heaters last around 8 to 12 years. If yours is in that range and starting to leak, rumble, or run out of hot water quickly, replacement usually makes more sense than repair. Tankless units can last longer but need regular descaling, especially with the hard water common in parts of Southeast Michigan.',
+    'Thinking about going tankless? We will check your gas line size, venting, and electrical before recommending it, so you know the full cost of the switch, not just the unit.'
   ],
   callout: 'Water pooling around the heater? Shut off the cold-water valve on top if you can reach it safely, and call (586) 675-0097. If you smell gas, leave and call the gas utility.',
   warningSigns: [
@@ -69,7 +71,9 @@ window.FKServiceRevisionData['water-heater'] = {
     ['How do I know whether the unit should be repaired or replaced?', 'The decision depends on the failure, age, tank or heat-exchanger condition, safety, parts availability, repair history, installation quality, cost, and whether the system still meets the property’s demand.'],
     ['Can you help select the correct size?', 'Yes. Tank capacity and recovery, or tankless flow capacity, should be based on actual demand, simultaneous fixture use, incoming-water conditions, available utilities, space, and venting—not only the size of the old unit.'],
     ['What should I do if the water heater is leaking?', 'Call promptly. If water is actively spreading and the correct shutoff can be reached safely, limiting the water supply may reduce damage.'],
-    ['Does a tankless water heater need maintenance?', 'Yes. Maintenance varies by manufacturer and water conditions, but periodic inspection and descaling may be necessary.']
+    ['Does a tankless water heater need maintenance?', 'Yes. Maintenance varies by manufacturer and water conditions, but periodic inspection and descaling may be necessary.'],
+    ['How long does it take to replace a water heater?', 'A standard tank swap is often completed in a few hours. Tankless conversions or installs that need new venting, gas piping, or electrical take longer.'],
+    ['Why is my water heater making popping or rumbling noises?', 'That is usually sediment built up in the bottom of the tank. Flushing can help on a newer unit. On an older tank it is often a sign the heater is near the end of its life.']
   ],
   related: ['leak-pipe', 'gas-line', 'water-treatment', 'fixtures'],
   cta: 'No hot water? Call for same-day help.'
@@ -86,7 +90,9 @@ window.FKServiceRevisionData['sump-pump'] = {
   introTitle: 'The pump is only one part of the system.',
   paragraphs: [
     'A sump pump is more than the pump. The float switch, check valve, discharge line, and power supply all have to work. We test the whole system, not just whether the motor turns on.',
-    'If your pump is old, runs constantly, or you\'ve lost power in a storm before, a battery backup and a high-water alarm are cheap insurance compared to a flooded basement.'
+    'If your pump is old, runs constantly, or you\'ve lost power in a storm before, a battery backup and a high-water alarm are cheap insurance compared to a flooded basement.',
+    'Heavy spring rains and summer storms in Macomb and Oakland counties are when sump pumps fail, and that is often when the power goes out too. A pump that has not run in months can seize, and a stuck float switch can keep it from turning on at all.',
+    'We install primary pumps, battery backup systems, and high-water alarms, and we can check that the discharge line carries water far enough from the foundation and is not frozen or blocked in winter.'
   ],
   callout: 'Water rising in the pit and the pump isn\'t running? Call (586) 675-0097 now. Stay out of standing water near outlets or cords.',
   warningSigns: [
@@ -142,7 +148,9 @@ window.FKServiceRevisionData['sump-pump'] = {
     ['Why does the pump run constantly?', 'Continuous operation can result from heavy inflow, a stuck float, failed check valve, undersized equipment, a restricted discharge, or water returning toward the basin.'],
     ['Can a sump pump prevent every basement water problem?', 'No. A sump system manages water that reaches the basin.'],
     ['Will a battery backup run through a long outage?', 'Runtime varies with battery capacity and condition, pump demand, and how quickly water enters the basin.'],
-    ['How often should I test the system?', 'Test before wet seasons and after service, outages, or long idle periods. Follow the equipment instructions and keep the basin and discharge path safely accessible.']
+    ['How often should I test the system?', 'Test before wet seasons and after service, outages, or long idle periods. Follow the equipment instructions and keep the basin and discharge path safely accessible.'],
+    ['How long does a sump pump last?', 'Many sump pumps last around 7 to 10 years, depending on how often they run. If yours is older or runs constantly, it is worth having it tested before the next storm.'],
+    ['What does a sump pump alarm do?', 'A high-water alarm sounds when water rises above a safe level in the pit, giving you warning before the basement floods.']
   ],
   related: ['emergency', 'leak-pipe', 'sewer-camera', 'drain-cleaning'],
   cta: 'Is your sump pump ready for the next storm?'
@@ -159,7 +167,9 @@ window.FKServiceRevisionData['leak-pipe'] = {
   introTitle: 'Visible water is not always directly below the failed pipe.',
   paragraphs: [
     'Water travels. The stain you see is often several feet from the pipe that\'s actually leaking. We use meter checks, pressure tests, and moisture and thermal tools to narrow it down before opening anything.',
-    'Once we find it, we fix it. That might be a single section of pipe, a reroute around a slab leak, or replacing old galvanized or failing lines when patching no longer makes sense.'
+    'Once we find it, we fix it. That might be a single section of pipe, a reroute around a slab leak, or replacing old galvanized or failing lines when patching no longer makes sense.',
+    'Signs of a hidden leak include a water meter that moves when nothing is running, a sudden jump in your water bill, warm spots on a slab floor, musty smells, stains on ceilings or walls, and the sound of running water when everything is off.',
+    'Many older homes in Warren, St. Clair Shores, Southfield, and Grosse Pointe still have galvanized steel supply lines that corrode from the inside. When leaks keep coming back, repiping those lines with copper or PEX can be the more reliable long-term fix.'
   ],
   callout: 'Active leak? Shut off the main water valve and call (586) 675-0097. Keep away from water near light fixtures or outlets.',
   warningSigns: [
@@ -215,7 +225,9 @@ window.FKServiceRevisionData['leak-pipe'] = {
     ['Can a high water bill be caused by a hidden leak?', 'Yes, but usage changes, irrigation, fixtures, and meter issues can also affect a bill.'],
     ['What are signs of a slab leak?', 'Possible signs include unexplained meter movement, warm or damp floor areas, reduced pressure, sound of running water, or moisture near the slab edge.'],
     ['Will you repair the wall or floor after opening it?', 'The plumbing scope should identify the access required and the restoration included. Drywall, flooring, tile, cabinetry, concrete finishing, or water-damage restoration may require separate coordination.'],
-    ['Do you repair the pipe after locating the leak?', 'Yes. Repair options depend on material, location, access, system condition, and whether a localized repair or reroute is more appropriate.']
+    ['Do you repair the pipe after locating the leak?', 'Yes. Repair options depend on material, location, access, system condition, and whether a localized repair or reroute is more appropriate.'],
+    ['How do you find a leak behind a wall?', 'We combine meter tests, pressure tests, moisture meters, and thermal imaging to narrow the area before opening anything, so the opening is as small as possible.'],
+    ['Should I repipe my house?', 'If you have old galvanized pipe, recurring leaks, low water pressure, or rusty water, repiping may be more cost-effective than repeated repairs. We can inspect your lines and give you an honest recommendation.']
   ],
   related: ['emergency', 'fixtures', 'water-heater', 'sump-pump'],
   cta: 'Seeing water and can\'t find the source? Call us.'
@@ -231,7 +243,9 @@ window.FKServiceRevisionData['gas-line'] = {
   introTitle: 'Suspected gas leak? Leave first and call from a safe location.',
   paragraphs: [
     'A new appliance often needs more than a short extension off the nearest line. We size the pipe for the total gas load in the building so every appliance gets the pressure it needs.',
-    'We pull the permits, pressure-test the work, and coordinate inspection. You get gas work done by a licensed Michigan plumbing contractor, with no shortcuts.'
+    'We pull the permits, pressure-test the work, and coordinate inspection. You get gas work done by a licensed Michigan plumbing contractor, with no shortcuts.',
+    'Common gas line jobs include running a line for a new gas range or dryer, hooking up a whole-home generator, adding a line to an outdoor grill, fire pit, or pool heater, and replacing old or corroded gas piping.',
+    'Gas line sizing depends on the total demand of every gas appliance in the building, not just the new one. We check the whole system so your furnace, water heater, and new appliance all get the gas they need.'
   ],
   callout: 'Smell gas? Don\'t flip switches or use your phone inside. Leave the building, then call the gas utility or 911 from outside.',
   warningSigns: [
@@ -287,7 +301,9 @@ window.FKServiceRevisionData['gas-line'] = {
     ['Can you install a gas line for a new appliance?', 'Yes, when the existing system has capacity and the route, pipe sizing, shutoffs, appliance requirements, permits, and inspection can be addressed correctly.'],
     ['Can you connect a customer-supplied gas appliance?', 'The equipment, location, existing capacity, shutoff, connector, venting, manufacturer requirements, and permit needs must be reviewed first.'],
     ['Why does pipe sizing matter?', 'Gas piping must deliver enough fuel to all connected appliances at the required pressure.'],
-    ['Does gas line work require a permit?', 'Requirements depend on location and scope. Frost & Kretsch Plumbing will identify permit and inspection needs for the planned work.']
+    ['Does gas line work require a permit?', 'Requirements depend on location and scope. Frost & Kretsch Plumbing will identify permit and inspection needs for the planned work.'],
+    ['Can you run a gas line for a generator?', 'Yes. We install gas piping for standby generators, sized for the generator and every other gas appliance on the system.'],
+    ['Can you run a gas line to an outdoor grill or fire pit?', 'Yes. Outdoor gas lines for grills, fire pits, pool heaters, and patio heaters are common jobs, installed and tested to code.']
   ],
   related: ['emergency', 'water-heater', 'fixtures', 'commercial'],
   cta: 'Planning a new gas appliance? Let\'s get it piped right.'
@@ -303,7 +319,9 @@ window.FKServiceRevisionData['water-treatment'] = {
   introTitle: 'Softening and filtration solve different problems.',
   paragraphs: [
     'Softeners and filters solve different problems. A softener removes the hardness minerals that leave scale. A filter targets sediment, chlorine taste, or odor. Well water and iron often need testing first.',
-    'We\'ll recommend the simplest setup that fixes the problem, size it for your household, and explain the upkeep (salt, filters, service) before you decide.'
+    'We\'ll recommend the simplest setup that fixes the problem, size it for your household, and explain the upkeep (salt, filters, service) before you decide.',
+    'Much of Southeast Michigan has moderately hard to hard water. That shows up as white scale on faucets and showerheads, spots on dishes, and shorter life for water heaters and dishwashers. A properly sized softener can help with all of it.',
+    'Homes on well water in the outer parts of Macomb and Oakland counties often deal with iron, sulfur smell, or sediment. Those usually need testing and a filter system designed for the specific problem.'
   ],
   callout: 'If you\'re worried about health-related contaminants, get the water tested first. A softener alone doesn\'t make water safe to drink.',
   warningSigns: [
@@ -360,7 +378,9 @@ window.FKServiceRevisionData['water-treatment'] = {
     ['Will a water softener make water safe to drink?', 'A softener addresses hardness; it is not a universal purification system. Drinking-water safety questions require appropriate testing and treatment selected for the identified concern.'],
     ['Do I need a water test before whole-home filtration?', 'Testing is strongly recommended when the concern is not already documented, especially for private wells, health-related questions, iron, odor, or unusual discoloration.'],
     ['Can a softener and filter be installed together?', 'Yes, when both are justified. Equipment order, flow, pressure, drainage, maintenance, and the specific media must be planned as one system.'],
-    ['What maintenance should I expect?', 'Maintenance depends on the system. It may include adding salt, replacing cartridges, cleaning components, replenishing media, monitoring pressure, and following manufacturer service intervals.']
+    ['What maintenance should I expect?', 'Maintenance depends on the system. It may include adding salt, replacing cartridges, cleaning components, replenishing media, monitoring pressure, and following manufacturer service intervals.'],
+    ['How big a water softener do I need?', 'Sizing depends on how hard your water is and how much water your household uses. We size the unit so it is not regenerating constantly or running out between cycles.'],
+    ['Can you fix or replace my old softener?', 'Yes. We service existing softeners and filters, and when an old unit is beyond repair, we replace it with one sized for your home.']
   ],
   related: ['water-heater', 'fixtures', 'leak-pipe', 'commercial'],
   cta: 'Want better water? Let\'s figure out what you need.'
@@ -376,7 +396,9 @@ window.FKServiceRevisionData.fixtures = {
   introTitle: 'A fixture problem may begin at the visible part—or in the connections below and behind it.',
   paragraphs: [
     'Many fixture problems start behind or under the fixture: a worn shutoff valve, a cracked supply line, or a bad wax ring. We fix the fixture and check the connections around it so you\'re not calling back next month.',
-    'We repair and install toilets, faucets, sinks, garbage disposals, and vanities. Old shutoffs and supply lines can be replaced during the same visit.'
+    'We repair and install toilets, faucets, sinks, garbage disposals, and vanities. Old shutoffs and supply lines can be replaced during the same visit.',
+    'A running toilet can waste a lot of water every day, and a slow drip under a sink can rot a cabinet floor before you notice. Small fixture problems are usually quick, inexpensive fixes when caught early.',
+    'Remodeling a kitchen or bathroom? We can move or update supply and drain lines, set new fixtures, and replace old shutoff valves while the walls and cabinets are open.'
   ],
   callout: 'Toilet overflowing or a supply line spraying? Turn the shutoff valve behind or under the fixture clockwise and call (586) 675-0097.',
   warningSigns: [
@@ -432,7 +454,8 @@ window.FKServiceRevisionData.fixtures = {
     ['Why does my toilet keep clogging?', 'Recurring clogs can involve the fixture trapway, an object, drain condition, venting, low flush performance, or a larger branch or sewer problem.'],
     ['Can you install a customer-supplied faucet or toilet?', 'Often, yes. Confirm the model, included parts, compatibility, condition, and any warranty limitations when scheduling.'],
     ['Can old shutoff valves and supply lines be replaced during installation?', 'Yes, when included in the agreed scope and access allows. Corroded, seized, leaking, or incompatible shutoffs and supplies should be discussed before the new fixture is connected.'],
-    ['Do you install garbage disposals?', 'Fixture-plumbing work can include disposal replacement or connection when the sink, drain arrangement, electrical provision, equipment, and local requirements are suitable.']
+    ['Why does my toilet keep running?', 'Usually a worn flapper, fill valve, or float. These are quick repairs. If the toilet also rocks or leaks at the base, the wax ring or flange may need attention too.'],
+    ['Do you install garbage disposals?', 'Yes. We repair and replace garbage disposals and make sure the drain and dishwasher connections are right.']
   ],
   related: ['leak-pipe', 'drain-cleaning', 'water-treatment', 'sewer-camera'],
   cta: 'Fixture acting up? We\'ll fix it right.'

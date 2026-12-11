@@ -10,7 +10,9 @@ window.FKServiceRevisionData.emergency = {
   introTitle: 'The first priority is protecting people and property.',
   paragraphs: [
     'Plumbing emergencies get more expensive by the hour. Our first job is to stop the damage: shut off the water, contain the backup, and get your home or business safe and usable again.',
-    'Once things are stable, we find what actually failed and tell you straight whether it needs a permanent repair now or can be scheduled. Owner Dave Kretsch has run the company since 2009, and our trucks carry the drain, sewer, and repair equipment most emergencies need.'
+    'Once things are stable, we find what actually failed and tell you straight whether it needs a permanent repair now or can be scheduled. Owner Dave Kretsch has run the company since 2009, and our trucks carry the drain, sewer, and repair equipment most emergencies need.',
+    'Common emergency calls include burst or frozen pipes in winter, sewage backing up through a basement floor drain, a water heater leaking from the tank, a sump pump that quits during a storm, and a main line that stops every drain in the house. Commercial customers call us for restaurant drain backups, restroom failures, and water leaks that threaten inventory or force a closure.',
+    'We answer emergency calls across Macomb, Oakland, and Wayne counties, with locations in Chesterfield, Warren, and Grosse Pointe. That puts our plumbers close to Warren, Sterling Heights, Clinton Township, St. Clair Shores, Troy, Rochester Hills, Southfield, and the Grosse Pointes.'
   ],
   warningSigns: [
     'Water is actively flowing from a pipe, valve, fixture, appliance connection, or water heater.',
@@ -80,7 +82,10 @@ window.FKServiceRevisionData.emergency = {
     ['Can I get help the same day if the problem is not actively flooding?', 'Call and describe the full condition. A leaking fixture, clogged drain, failed water heater, or loss of essential plumbing may still need prompt service even when water is not actively spreading.'],
     ['Should I shut off water to the whole building?', 'Only use a shutoff you can reach safely and understand. A local fixture valve may control the problem without interrupting the entire property.'],
     ['What should I do during a sewage backup?', 'Stop using water and fixtures, keep people and pets away, and call for service.'],
-    ['Will the emergency visit include a permanent repair?', 'Many failures can be repaired during the visit. Others require additional access, special materials, camera inspection, excavation, equipment replacement, or restoration work.']
+    ['Will the emergency visit include a permanent repair?', 'Many failures can be repaired during the visit. Others require additional access, special materials, camera inspection, excavation, equipment replacement, or restoration work.'],
+    ['Do you charge more for nights, weekends, or holidays?', 'After-hours rates can differ from daytime rates. Ask when you call and we will explain the pricing before a plumber is dispatched.'],
+    ['What counts as a plumbing emergency?', 'Anything that is actively causing damage or makes the building unusable: spreading water, sewage backing up, no water at all, a burst pipe, or a failed sump pump with water rising. If you are not sure, call and describe it.'],
+    ['Can you help commercial properties after hours?', 'Yes. We handle after-hours calls for restaurants, offices, retail spaces, and multifamily buildings, including backups and leaks that would otherwise force a closure.']
   ],
   relatedSlugs: ['drain-cleaning', 'sewer-camera', 'leak-pipe', 'sump-pump', 'water-heater'],
   callout: 'If water or sewage is spreading, call (586) 675-0097 now. If you smell gas, leave the building first and call the gas utility from outside.',
@@ -97,7 +102,9 @@ window.FKServiceRevisionData['drain-cleaning'] = {
   introTitle: 'One slow fixture or a problem deeper in the system?',
   paragraphs: [
     'One slow sink is usually a local clog. Several drains gurgling or backing up at once usually means the problem is deeper, in the main line. We check which fixtures are affected before we pick a method.',
-    'Our technicians carry drain cables, hydro jetters, and sewer cameras. Cabling opens most everyday clogs. Hydro jetting scours grease, sludge, and roots off the pipe walls. If the same drain keeps failing, a camera shows us what is really going on.'
+    'Our technicians carry drain cables, hydro jetters, and sewer cameras. Cabling opens most everyday clogs. Hydro jetting scours grease, sludge, and roots off the pipe walls. If the same drain keeps failing, a camera shows us what is really going on.',
+    'Kitchen sinks clog from grease and food scraps. Bathroom drains clog from hair and soap. Basement floor drains and main lines back up from roots, grease buildup, and older clay or cast iron pipe, which is common in homes across Warren, St. Clair Shores, and the older parts of the Tri-County area.',
+    'If a drain keeps clogging, we can follow a cleaning with a camera inspection to show you whether there is a belly, a crack, or roots coming in at a joint. That way you know whether you need regular maintenance or a repair.'
   ],
   warningSigns: [
     'Water drains slowly even after the trap or stopper has been cleaned.',
@@ -166,7 +173,9 @@ window.FKServiceRevisionData['drain-cleaning'] = {
     ['Why does the same drain keep clogging?', 'Recurring clogs can come from remaining buildup, roots, foreign material, poor slope, offsets, damaged pipe, a problem farther downstream, or use patterns that continue to load the line.'],
     ['Do chemical drain cleaners work?', 'They may produce limited temporary movement in some small clogs, but they can create chemical exposure risks, damage certain materials, and make professional service more hazardous.'],
     ['When is a camera inspection useful?', 'A camera is useful after recurring stoppages, when cleaning reveals roots or heavy debris, before a major sewer repair, or when the technician needs to locate a suspected defect.'],
-    ['Can you clean commercial kitchen and floor drains?', 'Yes. Share the property type, affected fixtures, access points, operating schedule, and prior cleaning history.']
+    ['Can you clean commercial kitchen and floor drains?', 'Yes. Share the property type, affected fixtures, access points, operating schedule, and prior cleaning history.'],
+    ['How often should a main sewer line be cleaned?', 'It depends on the cause. A line with tree roots or heavy grease may need cleaning every one to two years. A line that clogged once from a flushed object may never need it again. A camera inspection helps set the right schedule.'],
+    ['Can you clear a clog the same day?', 'In most cases, yes. Call (586) 675-0097 and we will get a plumber out as soon as possible, including evenings and weekends for backups.']
   ],
   relatedSlugs: ['sewer-camera', 'sewer-line', 'emergency', 'fixtures', 'commercial'],
   callout: 'Water backing up into a tub, floor drain, or basement? Stop running water and call (586) 675-0097. Skip the chemical drain cleaners.',
