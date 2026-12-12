@@ -38,3 +38,5 @@
 
 .review-band-links{margin:0;padding:14px 32px 22px;text-align:right}.review-band-links a{font-weight:700;color:var(--navy)}
 @media(max-width:700px){.review-band-links{text-align:left;padding:12px 22px 20px}}
+.review-location-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.review-location-cards .btn{margin-top:12px}
+@media(max-width:700px){.review-location-cards{grid-template-columns:1fr}}
